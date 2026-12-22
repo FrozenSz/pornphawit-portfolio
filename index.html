@@ -383,9 +383,16 @@ footer{background:rgba(5,7,13,.85)!important}
 .sk>div{background:rgba(18,24,22,.88)!important}
 h1{text-shadow:0 0 40px #c6f36b33}
 
-.glance{max-width:1100px;margin:0 auto;padding:40px 24px 24px}.glance h2{margin:0 0 8px}.lead{color:#bcc6ba;margin-bottom:16px}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:760px;background:rgba(18,24,22,.88)}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #2a312c;vertical-align:top;font-size:15px}
-th{color:#c6f36b;font-size:13px;text-transform:uppercase;letter-spacing:.06em}td:first-child{font-weight:600}
+.glance{max-width:1100px;margin:0 auto;padding:40px 24px 24px}.glance h2{margin:0 0 8px}.lead{max-width:760px;color:#bcc6ba;margin-bottom:20px}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.project-card{background:rgba(18,24,22,.88);border:1px solid #2a312c;border-top:3px solid #c6f36b;padding:18px 20px}
+.project-card h3{font-size:1.35rem;margin:0 0 14px}
+.project-card h3 span{display:block;color:#bcc6ba;font-family:"IBM Plex Sans Thai",system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1.4;margin-top:5px}
+.project-card dl{display:grid;gap:10px;margin:0}
+.project-card dl div{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:start}
+.project-card dt{color:#c6f36b;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.project-card dd{margin:0;color:#edf1ec;font-size:15px;line-height:1.5}
+@media (max-width:700px){.project-grid{grid-template-columns:1fr}.project-card dl div{grid-template-columns:1fr;gap:2px}.glance{padding-inline:18px}}
 .brief{padding:24px;background:rgba(10,14,12,.55);border-top:1px solid #2a312c}.feat .brief{padding:28px max(24px,calc(50% - 480px))}
 .brief .what{font-size:1.1rem;margin:0 0 16px}.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
 .brief b{display:block;color:#c6f36b;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}.brief p{margin:0;font-size:15px}
@@ -406,7 +413,60 @@ th{color:#c6f36b;font-size:13px;text-transform:uppercase;letter-spacing:.06em}td
       <p class="pill">Seeking an internship in 2027 · 344+ hours</p>
       <p><b>NSC game development grant recipient, Date my cars!</b></p>
     </header>
-    <section id="work"><section class="glance"><h2>How I managed each project</h2><p class="lead">Every project below pairs the work with the management approach behind it: scale, method, coordination, and one problem solved.</p><div class="scroll"><table><tr><th>Project</th><th>Scale</th><th>Method</th><th>Coordination</th><th>Tools</th></tr><tr><td>Date my cars!</td><td>5 people · 3 months</td><td>Department-specific Google Sheets schedules, plus an art asset tracker</td><td>Progress tracking in Sheets, Mixamo as a visual reference</td><td>Google Sheets</td></tr><tr><td>ThisOrder</td><td>5 people · 4 months · Unreal</td><td>Art on Kanban, programming on Scrum</td><td>Team meeting every 3 days, morning meetings for programmers</td><td>Google Sheets, Fork</td></tr><tr><td>Midnight Four</td><td>4 months</td><td>Art on Kanban, programming on Scrum</td><td>Shared Kanban tracker, detailed GDD</td><td>Google Sheets, Twine</td></tr><tr><td>my PET</td><td>2-day game jam</td><td>Fast-paced Scrum</td><td>Short meeting at every meal</td><td>n/a</td></tr><tr><td>Nang Talung</td><td>2-day game jam · 2 people</td><td>Full Scrum with art and programming sprints</td><td>Three daily check-ins at meals</td><td>n/a</td></tr></table></div></section>
+    <section id="work">
+      <section class="glance">
+        <h2>How I managed each project</h2>
+        <p class="lead">
+          A quick view of each project's size, workflow, team coordination, and tools.
+        </p>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Date my cars! <span>5 people · 3 months</span></h3>
+            <dl>
+              <div><dt>Method</dt><dd>Department-specific Google Sheets schedules and an art asset tracker</dd></div>
+              <div><dt>Coordination</dt><dd>Progress tracking in Sheets; Mixamo used as a visual reference</dd></div>
+              <div><dt>Tools</dt><dd>Google Sheets</dd></div>
+            </dl>
+          </article>
+
+          <article class="project-card">
+            <h3>ThisOrder <span>5 people · 4 months · Unreal</span></h3>
+            <dl>
+              <div><dt>Method</dt><dd>Art on Kanban; programming on Scrum,Google Sheets schedules</dd></div>
+              <div><dt>Coordination</dt><dd>Team meeting every 3 days; morning meetings for programmers</dd></div>
+              <div><dt>Tools</dt><dd>Google Sheets, Fork</dd></div>
+            </dl>
+          </article>
+
+          <article class="project-card">
+            <h3>Midnight Four <span>4 months</span></h3>
+            <dl>
+              <div><dt>Method</dt><dd>Art on Kanban; programming on Scrum ,Google Sheets schedules</dd></div>
+              <div><dt>Coordination</dt><dd>Shared Kanban tracker and detailed GDD</dd></div>
+              <div><dt>Tools</dt><dd>Google Sheets, Twine</dd></div>
+            </dl>
+          </article>
+
+          <article class="project-card">
+            <h3>my PET <span>2-day game jam</span></h3>
+            <dl>
+              <div><dt>Method</dt><dd>Fast-paced Scrum</dd></div>
+              <div><dt>Coordination</dt><dd>Short meeting at every meal</dd></div>
+              <div><dt>Tools</dt><dd>-</dd></div>
+            </dl>
+          </article>
+
+          <article class="project-card">
+            <h3>Nang Talung <span>2-day game jam · 2 people</span></h3>
+            <dl>
+              <div><dt>Method</dt><dd>Scrum-inspired with separate art and programming sprints</dd></div>
+              <div><dt>Coordination</dt><dd>Three daily check-ins at meals</dd></div>
+              <div><dt>Tools</dt><dd>-</dd></div>
+            </dl>
+          </article>
+        </div>
+      </section>
       <article class="feat">
         <div class="top">
           <img
