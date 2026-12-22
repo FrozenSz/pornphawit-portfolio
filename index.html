@@ -382,7 +382,15 @@ article{background:rgba(18,24,22,.88)!important}
 footer{background:rgba(5,7,13,.85)!important}
 .sk>div{background:rgba(18,24,22,.88)!important}
 h1{text-shadow:0 0 40px #c6f36b33}
-</style>
+
+.glance{max-width:1100px;margin:0 auto;padding:40px 24px 24px}.glance h2{margin:0 0 8px}.lead{color:#bcc6ba;margin-bottom:16px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:760px;background:rgba(18,24,22,.88)}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #2a312c;vertical-align:top;font-size:15px}
+th{color:#c6f36b;font-size:13px;text-transform:uppercase;letter-spacing:.06em}td:first-child{font-weight:600}
+.brief{padding:24px;background:rgba(10,14,12,.55);border-top:1px solid #2a312c}.feat .brief{padding:28px max(24px,calc(50% - 480px))}
+.brief .what{font-size:1.1rem;margin:0 0 16px}.bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.brief b{display:block;color:#c6f36b;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}.brief p{margin:0;font-size:15px}
+.bgrid>div,.car>div{background:rgba(27,32,29,.9);padding:12px 14px;border-left:3px solid #c6f36b}
+.car{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}.car>div{border-left-color:#ff8a4c}.car>div:last-child{border-left-color:#c6f36b}</style>
   </head>
   <body>
     <nav>
@@ -398,7 +406,7 @@ h1{text-shadow:0 0 40px #c6f36b33}
       <p class="pill">Seeking an internship in 2027 · 344+ hours</p>
       <p><b>NSC game development grant recipient, Date my cars!</b></p>
     </header>
-    <section id="work">
+    <section id="work"><section class="glance"><h2>How I managed each project</h2><p class="lead">Every project below pairs the work with the management approach behind it: scale, method, coordination, and one problem solved.</p><div class="scroll"><table><tr><th>Project</th><th>Scale</th><th>Method</th><th>Coordination</th><th>Tools</th></tr><tr><td>Date my cars!</td><td>5 people · 3 months</td><td>Department-specific Google Sheets schedules, plus an art asset tracker</td><td>Progress tracking in Sheets, Mixamo as a visual reference</td><td>Google Sheets</td></tr><tr><td>ThisOrder</td><td>5 people · 4 months · Unreal</td><td>Art on Kanban, programming on Scrum</td><td>Team meeting every 3 days, morning meetings for programmers</td><td>Google Sheets, Fork</td></tr><tr><td>Midnight Four</td><td>4 months</td><td>Art on Kanban, programming on Scrum</td><td>Shared Kanban tracker, detailed GDD</td><td>Google Sheets, Twine</td></tr><tr><td>my PET</td><td>2-day game jam</td><td>Fast-paced Scrum</td><td>Short meeting at every meal</td><td>n/a</td></tr><tr><td>Nang Talung</td><td>2-day game jam · 2 people</td><td>Full Scrum with art and programming sprints</td><td>Three daily check-ins at meals</td><td>n/a</td></tr></table></div></section>
       <article class="feat">
         <div class="top">
           <img
@@ -423,8 +431,8 @@ h1{text-shadow:0 0 40px #c6f36b33}
             </p>
           </div>
         </div>
-        <details>
-          <summary>อ่านรายละเอียด / Read more</summary>
+        <div class="brief"><p class="what">A racing and dating game with physics-based vehicle driving. Released as a free playable demo on itch.io.</p><div class="bgrid"><div><b>Scale</b><p>5 people: 3 art, 2 programming · 3 months (Dec to Mar) · Unity</p></div><div><b>My role</b><p>Main programmer, sound designer, project coordinator</p></div><div><b>How I managed it</b><p>Google Sheets schedules with task breakdown and department-specific plans. Later added a dedicated asset schedule for the art team.</p></div><div><b>Coordination</b><p>Progress tracked in the sheets. Mixamo used as a shared visual reference so art and programming worked toward the same look.</p></div></div><div class="car"><div><b>Challenge</b><p>Art assets were hard to track, and teammates pictured the game differently.</p></div><div><b>Action</b><p>Built an asset schedule that divides tasks, assigns owners and tracks progress.</p></div><div><b>Result</b><p>Clear overview of who owns each asset. Playable demo shipped and selected for an NSC development grant.</p></div></div></div><details>
+          <summary>Read the full case study</summary>
           <div class="d">
             <h4>Date my cars! Trailer</h4>
             <div class="video-wrap">
@@ -667,8 +675,8 @@ h1{text-shadow:0 0 40px #c6f36b33}
             </p>
           </div>
         </div>
-        <details>
-          <summary>อ่านรายละเอียด / Read more</summary>
+        <div class="brief"><p class="what">A team-based multiplayer strategy game with capture points and territory control, played over LAN (host and clients).</p><div class="bgrid"><div><b>Scale</b><p>5 people: 3 art, 2 programming · 4 months (Aug to Nov 2026) · Unreal Engine, first time</p></div><div><b>My role</b><p>Programmer, sound designer, project coordinator (working with the main programmer)</p></div><div><b>How I managed it</b><p>Google Sheets as the main planner. Art team on a Kanban board; programming team on a Scrum-inspired routine with sprint planning and progress reviews.</p></div><div><b>Coordination</b><p>Full-team meeting every three days in the evening to review done work, ongoing tasks and next steps. Short morning meetings for programmers.</p></div></div><div class="car"><div><b>Challenge</b><p>After moving to Unreal, programmers edited the same files and Git uploads failed.</p></div><div><b>Action</b><p>Added daily task descriptions and the files each programmer would touch. Introduced morning meetings and moved the team to Fork for clearer commit visibility.</p></div><div><b>Result</b><p>File conflicts and lost work dropped significantly. Playable LAN multiplayer demo, tested with Radmin VPN.</p></div></div></div><details>
+          <summary>Read the full case study</summary>
           <div class="d">
             <img
               loading="lazy"
@@ -945,8 +953,8 @@ h1{text-shadow:0 0 40px #c6f36b33}
             </p>
           </div>
         </div>
-        <details>
-          <summary>อ่านรายละเอียด / Read more</summary>
+        <div class="brief"><p class="what">A narrative game where player choices lead to a good or bad ending.</p><div class="bgrid"><div><b>Scale</b><p>4 months (Jul to Oct 2025) · Unity</p></div><div><b>My role</b><p>Main programmer, assistant project coordinator, writer</p></div><div><b>How I managed it</b><p>Art team on a shared Google Sheets Kanban board that the project coordinator and I set up. Programming team used a Scrum-based approach.</p></div><div><b>Coordination</b><p>Wrote a detailed Game Design Document as the single reference for mechanics, features and vision.</p></div></div><div class="car"><div><b>Challenge</b><p>I could not playtest the game myself.</p></div><div><b>Action</b><p>Relied on teammates to playtest, then used their feedback to adjust the systems.</p></div><div><b>Result</b><p>Learned to plan playtest support into the process and to consider each member’s limits when assigning work.</p></div></div></div><details>
+          <summary>Read the full case study</summary>
           <div class="d">
             <img
               loading="lazy"
@@ -1102,8 +1110,8 @@ h1{text-shadow:0 0 40px #c6f36b33}
             </p>
           </div>
         </div>
-        <details>
-          <summary>อ่านรายละเอียด / Read more</summary>
+        <div class="brief"><p class="what">A point-and-click game where feeding the character triggers hidden stat changes and evolution.</p><div class="bgrid"><div><b>Scale</b><p>2-day game jam (Dec 2025) · my first jam at university</p></div><div><b>My role</b><p>Programmer, sound designer, project coordinator</p></div><div><b>How I managed it</b><p>A fast-paced Scrum workflow built for two days.</p></div><div><b>Coordination</b><p>A short meeting at every meal: progress, completed tasks, issues and plan changes.</p></div></div><div class="car"><div><b>Challenge</b><p>Only two days to build the game.</p></div><div><b>Action</b><p>Prioritised quick task execution and re-planned at each meal meeting.</p></div><div><b>Result</b><p>Kept everyone aligned on the project goals throughout the jam.</p></div></div></div><details>
+          <summary>Read the full case study</summary>
           <div class="d">
             <img
               loading="lazy"
@@ -1187,8 +1195,8 @@ h1{text-shadow:0 0 40px #c6f36b33}
             </p>
           </div>
         </div>
-        <details>
-          <summary>อ่านรายละเอียด / Read more</summary>
+        <div class="brief"><p class="what">An audio-driven horror game inspired by Thai shadow puppetry. Players repeat NPC phrases by voice.</p><div class="bgrid"><div><b>Scale</b><p>2-day game jam (Dec 2026) · team of 2 · Unity</p></div><div><b>My role</b><p>Main programmer</p></div><div><b>How I managed it</b><p>Full Scrum workflow adapted to a game jam. Planned, checked feasibility, then split work into art and programming sprints.</p></div><div><b>Coordination</b><p>Three daily check-ins at breakfast, lunch and dinner to review progress and reprioritise.</p></div></div><div class="car"><div><b>Challenge</b><p>Tiny team and a two-day deadline.</p></div><div><b>Action</b><p>Cut non-essential features to keep a realistic scope and built voice input on Windows Speech-to-Text.</p></div><div><b>Result</b><p>A working voice-driven horror concept without external API risks.</p></div></div></div><details>
+          <summary>Read the full case study</summary>
           <div class="d">
              
             <img
@@ -1312,7 +1320,7 @@ h1{text-shadow:0 0 40px #c6f36b33}
           <div><h3>AI Behaviour Tree – Team-based AI</h3></div>
         </div>
         <details>
-          <summary>อ่านรายละเอียด / Read more</summary>
+          <summary>Read the full case study</summary>
           
           <div class="d">
             <div class="video-wrap">
