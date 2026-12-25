@@ -435,17 +435,17 @@ footer{
 }
 
 
-/* Multi-depth Gecko Editorial parallax */
+/* Natural Leopard Gecko habitat parallax */
 html{background:#171411}
-body{background:#171411 url("assets/gecko-editorial-base.svg") center center / cover fixed no-repeat;isolation:isolate}
+body{background:#21180f url("assets/gecko-editorial-base.svg") center center / cover fixed no-repeat;isolation:isolate}
 body:before,body:after{content:none!important;display:none!important}
 body > :not(.parallax-layer){position:relative;z-index:1}
 body > .top{position:sticky;top:0;z-index:10}
 .parallax-layer{position:fixed;inset:-18vh 0;z-index:0;pointer-events:none;background-position:center top;background-repeat:repeat-y;will-change:transform;transform:translate3d(0,0,0)}
-.parallax-pattern{background-image:url("assets/gecko-editorial-pattern.svg");background-size:100% 1250px;opacity:.92}
-.parallax-mid{background-image:url("assets/gecko-editorial-mid.svg");background-size:100% 1120px;opacity:.96}
-.parallax-orbits{background-image:url("assets/gecko-editorial-orbits.svg");background-size:100% 980px;opacity:1}
-.parallax-front{background-image:url("assets/gecko-editorial-foreground.svg");background-size:100% 880px;opacity:1}
+.parallax-pattern{background-image:url("assets/gecko-editorial-pattern.svg");background-size:100% 1250px;opacity:.72;mix-blend-mode:screen}
+.parallax-mid{background-image:url("assets/gecko-editorial-mid.svg");background-size:100% 1120px;opacity:.82;mix-blend-mode:normal}
+.parallax-orbits{background-image:url("assets/gecko-editorial-orbits.svg");background-size:100% 980px;opacity:.78}
+.parallax-front{background-image:url("assets/gecko-editorial-foreground.svg");background-size:100% 880px;opacity:.68}
 @media(max-width:700px){body{background-attachment:scroll}.parallax-layer{inset:-10vh 0;opacity:.78}}
 @media(prefers-reduced-motion:reduce){.parallax-layer{transform:none!important;will-change:auto}}
 
