@@ -2321,37 +2321,24 @@
         gap: 11px;
       }
       .logo-image-placeholder {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
+        display: block;
         flex: none;
         width: 34px;
         height: 34px;
-        border: 1px dashed rgba(243, 154, 69, 0.7);
+        object-fit: cover;
+        border: 1px solid rgba(243, 154, 69, 0.7);
         background: #211c17;
-        color: #c9a17f;
         border-radius: 3px;
-      }
-      .logo-image-placeholder span {
-        font-size: 7px;
-        letter-spacing: 0.12em;
-        font-weight: 600;
       }
       .footer-image-placeholder {
+        display: block;
         width: clamp(82px, 9vw, 118px);
         height: clamp(82px, 9vw, 118px);
-        display: flex;
-        align-items: center;
-        justify-content: center;
         flex: none;
-        border: 1px dashed rgba(243, 154, 69, 0.55);
+        object-fit: cover;
+        border: 1px solid rgba(243, 154, 69, 0.55);
         background: #211c17;
-        color: #b99575;
         border-radius: 3px;
-      }
-      .footer-image-placeholder span {
-        font-size: 9px;
-        letter-spacing: 0.16em;
       }
       body {
         background: #171411;
@@ -2588,12 +2575,11 @@
     <div class="top">
       <div class="bar">
         <a class="logo" href="#top"
-          ><span
+          ><img
             class="logo-image-placeholder"
-            role="img"
-            aria-label="Logo image placeholder"
-            ><span>LOGO</span></span
-          ><span>Pornphawit<span class="logo-dot">.</span></span></a
+            src="assets/leopard-gecko-hero.jpg"
+            alt="Leopard Gecko"
+          /><span>Pornphawit<span class="logo-dot">.</span></span></a
         ><input
           id="q"
           type="search"
@@ -3165,13 +3151,11 @@
             >Contact Me <span>→</span></a
           >
         </div>
-        <div
+        <img
           class="footer-image-placeholder"
-          role="img"
-          aria-label="Footer image placeholder"
-        >
-          <span>IMAGE</span>
-        </div>
+          src="assets/leopard-gecko-hero.jpg"
+          alt="Leopard Gecko"
+        />
       </div>
       <div class="wrap footer-bottom">
         <span>Pornphawit Phueakphian · Game Production Portfolio</span
