@@ -3199,6 +3199,101 @@
         }
       }
 
+    
+      /* FEATURED PROJECTS — restore the two showcase games to full-screen banners */
+      #projects .spots {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+        width: 100vw;
+        margin: 34px calc(50% - 50vw) 44px;
+        padding: 0;
+        border: 0;
+      }
+      #projects .spots .banner {
+        position: relative;
+        display: flex;
+        width: 100%;
+        height: clamp(560px, 78svh, 820px);
+        min-height: clamp(560px, 78svh, 820px);
+        border: 0;
+        border-bottom: 1px solid rgba(190, 137, 94, .28);
+        border-radius: 0;
+        overflow: hidden;
+        background: #171411;
+      }
+      #projects .spots .banner > img {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        object-fit: cover;
+        opacity: .9;
+        transition: transform .45s ease, opacity .25s ease;
+      }
+      #projects .spots .banner:hover > img {
+        transform: scale(1.015);
+        opacity: 1;
+      }
+      #projects .spots .banner:before {
+        display: block;
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        pointer-events: none;
+        background:
+          linear-gradient(90deg, rgba(17, 12, 9, .94) 0%, rgba(17, 12, 9, .76) 38%, rgba(17, 12, 9, .22) 76%, rgba(17, 12, 9, .08) 100%),
+          linear-gradient(0deg, rgba(17, 12, 9, .42), transparent 46%);
+      }
+      #projects .spots .bn {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: clamp(34px, 6vw, 82px) clamp(24px, 7vw, 108px);
+      }
+      #projects .spots .bn .in {
+        width: 100%;
+        max-width: 650px;
+      }
+      #projects .spots .banner h3 {
+        max-width: 620px;
+        font-size: clamp(2.8rem, 5.4vw, 5rem);
+        line-height: 1.02;
+      }
+      #projects .spots .banner .what {
+        max-width: 540px;
+        font-size: clamp(14px, 1.25vw, 17px);
+        line-height: 1.75;
+      }
+      #projects .spots .banner .line {
+        max-width: 600px;
+        font-size: 12px;
+        line-height: 1.8;
+      }
+      @media (max-width: 620px) {
+        #projects .spots {
+          margin-top: 24px;
+          margin-bottom: 32px;
+        }
+        #projects .spots .banner {
+          height: 74svh;
+          min-height: 540px;
+        }
+        #projects .spots .bn {
+          padding: 30px 22px;
+        }
+        #projects .spots .banner h3 {
+          font-size: clamp(2.5rem, 10vw, 3.6rem);
+        }
+      }
+
     </style>
   </head>
   <body>
