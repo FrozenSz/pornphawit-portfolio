@@ -4883,6 +4883,108 @@
         .about-panel::before { inset:7px; }
       }
 
+
+      /* PRIMARY TRIO: RED + PURPLE + YELLOW */
+      :root {
+        --bg:#170d27; --card:#29163e; --line:rgba(255,211,72,.3);
+        --ink:#fff5e8; --mute:#d5c5df; --ac:#ff334f;
+        --habitat:#35165a; --leaf:#8d35c7; --bark:#ffca35;
+      }
+      body { background:#170d27; color:#fff5e8; }
+      .top { background:rgba(20,10,34,.94); border-bottom:1px solid rgba(255,202,53,.38); }
+      .logo { color:#fff5e8; }
+      .logo::before { border-color:#ffca35; background:radial-gradient(ellipse at 36% 34%,#ff334f 0 10%,transparent 12%),radial-gradient(ellipse at 68% 66%,#8d35c7 0 12%,transparent 14%),radial-gradient(ellipse at 50% 50%,rgba(255,202,53,.24),transparent 68%); }
+      #q { background:rgba(12,5,22,.72); border-color:rgba(255,202,53,.34); color:#fff5e8; }
+      nav a { color:#f5eaff; }
+      nav .btn,.hero-cta { background:#ff334f; color:#fff!important; }
+
+      .hero-gecko-section {
+        background:
+          radial-gradient(ellipse at 78% 42%,rgba(255,51,79,.42),transparent 32%),
+          radial-gradient(ellipse at 9% 0%,rgba(141,53,199,.58),transparent 40%),
+          radial-gradient(ellipse at 88% 100%,rgba(255,202,53,.17),transparent 34%),
+          linear-gradient(120deg,#210d37 0%,#4b176f 48%,#260d36 100%);
+        border-bottom:1px solid rgba(255,202,53,.42);
+      }
+      .hero-gecko-section::before { content:"WILD / VIVID"; color:rgba(255,245,220,.075); }
+      .hero-gecko-section::after { color:#ffca35; }
+      .hero-gecko-section .hero-content .eyebrow { color:#ffca35; }
+      .hero-content h1 { text-shadow:0 12px 60px rgba(0,0,0,.5); }
+      .hero-content h1 span { color:#ff334f; }
+      .hero-copy { color:#f0e4f8; }
+      .hero-note,.hero-index { color:rgba(235,215,247,.78); }
+      .hero-orbit { border-color:rgba(255,202,53,.4); box-shadow:0 0 0 44px rgba(141,53,199,.08),0 0 0 90px rgba(255,51,79,.045); }
+      .hero-image-placeholder::before { background:radial-gradient(ellipse at 58% 62%,rgba(255,202,53,.2),transparent 58%); }
+      .hero-gecko-image { filter:drop-shadow(0 35px 60px rgba(0,0,0,.62)) saturate(1.12) contrast(1.05); }
+
+      .about-panel {
+        border:1px solid rgba(255,202,53,.4);
+        background:linear-gradient(105deg,rgba(67,24,100,.98),rgba(39,15,62,.98)),#35165a;
+        box-shadow:0 24px 65px rgba(0,0,0,.32);
+      }
+      .about-panel::before { border-color:rgba(255,202,53,.2); }
+      .about-panel::after { color:rgba(255,51,79,.55); }
+      .about-copy h2 { color:#fff5e8; }
+      .about-copy h2 span { color:#ffca35; }
+      .about-facts span { border-color:rgba(255,202,53,.5); }
+      .about-facts b { color:#ffca35; }
+      .about-skills > div { border-color:rgba(177,119,224,.28); }
+
+      main > section:not(.profile)::before {
+        opacity:.24;
+        background-image:
+          radial-gradient(ellipse 160px 90px at 8% 8%,rgba(141,53,199,.24),transparent 72%),
+          radial-gradient(ellipse 190px 110px at 94% 88%,rgba(255,51,79,.19),transparent 72%),
+          repeating-linear-gradient(118deg,transparent 0 47px,rgba(255,202,53,.025) 48px,transparent 49px 96px);
+      }
+      main > section:not(.profile) h2 { color:#fff5e8; }
+      main > section:not(.profile) h2::after { background:#ffca35; }
+      .section-code { color:#ffca35; }
+      .sub { color:#d3c0e2; }
+
+      #skills { background:linear-gradient(120deg,#481078,#25103d 55%,#5a123e); }
+      #skills .sgrid > div { border-top-color:rgba(255,202,53,.42); }
+      #skills .sgrid h4 { color:#fff5e8; }
+      #skills .sgrid p { color:#ddcce9; }
+      #skills .sgrid .used { color:#ffca35; }
+      #skills .chipl a { border-color:rgba(255,202,53,.42); color:#ffda68; }
+
+      #projects { background:linear-gradient(180deg,#170d27,#2c1644 52%,#170d27); }
+      #projects .spots .banner { border-color:rgba(255,202,53,.45); box-shadow:0 22px 55px rgba(0,0,0,.3); background:#29163e; }
+      #projects .spots .banner::after {
+        background:linear-gradient(90deg,rgba(24,10,39,.94),rgba(55,18,73,.7) 44%,rgba(55,18,73,.12)),linear-gradient(0deg,rgba(24,10,39,.6),transparent 60%);
+      }
+      #projects .spots .bn::before { color:#ffca35; }
+      #projects .spots .banner h3 { color:#fff5e8; }
+      #projects .spots .what { color:#ddcce9; }
+      #projects .banner-metrics { border-color:rgba(255,202,53,.42); }
+      #projects .grid .card { border-top-color:rgba(255,202,53,.4); }
+      #projects .grid .card:hover { background:rgba(141,53,199,.15); border-top-color:#ff334f; }
+      #projects .grid .cimg { background:#35165a; }
+      #projects .grid .record-tag { color:#ffca35; }
+      #projects .grid .role { color:#d3c0e2; }
+
+      #tools { background:linear-gradient(125deg,#301744,#21112f); }
+      #tools table { background:rgba(12,5,22,.4); border-color:rgba(255,202,53,.3); }
+      #tools thead th,#tools tr:first-child th { background:#481b69; color:#ffda68; }
+      #tools th,#tools td { border-color:rgba(255,202,53,.2); }
+      #freelance { background:linear-gradient(120deg,#4a173e,#29143d); }
+      #freelance .bgrid > div { border-top-color:rgba(255,202,53,.42); }
+      #freelance .bgrid p { color:#ddcce9; }
+      #contact {
+        background:radial-gradient(ellipse at 82% 32%,rgba(255,51,79,.22),transparent 38%),linear-gradient(120deg,#3c1760,#170d27);
+        border-top-color:rgba(255,202,53,.38);
+      }
+      #contact::after { color:rgba(255,202,53,.5); }
+      .contact-panel h2 span { color:#ff334f; }
+      .footer-bottom { border-color:rgba(255,202,53,.28); }
+
+      @media(max-width:620px) {
+        .hero-gecko-section { background-position:center; }
+        .hero-gecko-section::before { color:rgba(255,245,220,.045); }
+        .about-panel::before { inset:7px; }
+      }
+
 </style>
   </head>
   <body>
