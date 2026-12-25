@@ -1162,4 +1162,14 @@ footer{
   })();
 })();
 </script><!-- gecko-editorial-pages-refresh-2026-12-25 -->
+<script>
+/* Load the approved Gecko Editorial artwork as the exact site background. */
+(function(){
+  fetch("assets/gecko-editorial-bg.webp.b64").then(function(r){if(!r.ok)throw new Error("Background asset unavailable");return r.text();}).then(function(data){
+    var encoded=data.trim();
+    document.body.style.background="linear-gradient(rgba(23,20,17,.18),rgba(23,20,17,.18)),url(data:image/webp;base64,"+encoded+") center center / cover fixed no-repeat";
+    document.documentElement.style.background="#171411";
+  }).catch(function(error){console.warn("Gecko Editorial background could not load:",error);});
+})();
+</script>
 </body></html>
