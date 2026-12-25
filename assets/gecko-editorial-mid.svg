@@ -1,15 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
-<defs><linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d58c4f" stop-opacity=".28"/><stop offset="1" stop-color="#a45c30" stop-opacity="0"/></linearGradient>
-<g id="gecko" fill="none" stroke="#d7955d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
- <path d="M0 0C-35 -34 -70 -45 -110 -32C-146 -20 -176 12 -220 8C-252 4 -267 -14 -282 -35"/>
- <ellipse cx="0" cy="0" rx="54" ry="32" fill="url(#fade)" stroke="#d7955d"/>
- <path d="M-40 -16Q-72 -54 -108 -68L-132 -90M-108 -68L-145 -62M-108 -68L-113 -105"/>
- <path d="M-38 18Q-72 58 -108 70L-130 96M-108 70L-148 65M-108 70L-112 108"/>
- <path d="M38 -17Q72 -52 110 -63L137 -84M110 -63L150 -56M110 -63L118 -101"/>
- <path d="M40 17Q76 54 112 67L138 91M112 67L151 61M112 67L118 105"/>
- <path d="M42 -4Q68 -18 83 -36Q99 -52 118 -49Q135 -45 140 -29Q145 -13 128 -4Q111 5 92 -6"/>
- <circle cx="42" cy="-8" r="5" fill="#e9ae76" stroke="none"/>
-</g></defs>
-<g opacity=".35"><use href="#gecko" transform="translate(390 300) scale(.85) rotate(-13)"/><use href="#gecko" transform="translate(1510 790) scale(1.05) rotate(166)"/></g>
-<g fill="#d7955d" opacity=".18"><circle cx="260" cy="170" r="5"/><circle cx="310" cy="205" r="3"/><circle cx="1650" cy="670" r="5"/><circle cx="1710" cy="710" r="3"/></g>
+<defs><pattern id="bodyspots" width="130" height="100" patternUnits="userSpaceOnUse"><g fill="#d2a06c" opacity=".48"><path d="M20 18q12-15 26-4t-2 25q-17 8-24-5Z"/><ellipse cx="83" cy="28" rx="8" ry="5" transform="rotate(28 83 28)"/><path d="M57 68q9-12 20-3t-1 19q-13 6-19-4Z"/></g></pattern></defs>
+<!-- A softly shaded, natural leopard gecko silhouette -->
+<g opacity=".24" transform="translate(980 510) rotate(-13)">
+ <path d="M-120 18C-250 5-350-48-455-22C-535-2-590 65-660 42C-700 29-721 1-744-24C-712 39-680 91-620 100C-530 117-470 53-397 39C-300 21-225 74-130 78Z" fill="#bd8d5b"/>
+ <path d="M-140-4C-102-77-27-105 61-82C126-65 164-28 178 10C197 60 152 107 74 115C-10 124-106 83-143 38Z" fill="#c99b68"/>
+ <path d="M95-42C153-105 222-122 267-95C306-71 301-24 263 2C225 27 169 18 139 50L105 35Z" fill="#c99b68"/>
+ <path d="M-77-35Q-150-102-225-117L-268-153Q-244-104-219-75L-166-13Z" fill="#bd8d5b"/>
+ <path d="M-72 48Q-152 103-202 158L-253 177Q-225 124-198 91L-133 29Z" fill="#bd8d5b"/>
+ <path d="M90-37Q150-102 211-132L253-163Q239-113 209-83L143-12Z" fill="#bd8d5b"/>
+ <path d="M112 56Q178 105 229 153L279 172Q257 125 220 92L148 31Z" fill="#bd8d5b"/>
+ <path d="M-140 18C-250 5-350-48-455-22C-535-2-590 65-660 42C-700 29-721 1-744-24C-712 39-680 91-620 100C-530 117-470 53-397 39C-300 21-225 74-130 78Z" fill="none" stroke="#e1bd91" stroke-width="3" opacity=".25"/>
+ <path d="M-130-5C-35-75 76-65 148-9C190 27 148 88 74 93C-8 98-89 62-130-5Z" fill="url(#bodyspots)"/>
+ <circle cx="270" cy="-62" r="7" fill="#34251a"/><circle cx="273" cy="-64" r="2.5" fill="#e7c99f"/>
+</g>
 </svg>
