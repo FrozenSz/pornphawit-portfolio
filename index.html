@@ -59,20 +59,29 @@
         max-width: 1140px;
         margin: auto;
         padding: 10px 20px;
-        display: flex;
-        gap: 16px;
+        display: grid;
+        grid-template-columns: minmax(180px, 1fr) auto minmax(0, 1fr);
+        gap: 20px;
         align-items: center;
       }
       .logo {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: center;
         font-weight: 700;
         color: var(--ink);
         text-decoration: none;
         white-space: nowrap;
+        font-size: 18px;
+        letter-spacing: 0.01em;
       }
       #q {
-        flex: 1;
-        min-width: 120px;
-        max-width: 420px;
+        grid-column: 1;
+        grid-row: 1;
+        justify-self: start;
+        width: 100%;
+        min-width: 0;
+        max-width: 280px;
         padding: 8px 12px;
         border: 1px solid var(--line);
         border-radius: 6px;
@@ -81,7 +90,10 @@
         background: #100c09;
       }
       nav {
-        margin-left: auto;
+        grid-column: 3;
+        grid-row: 1;
+        justify-self: end;
+        margin-left: 0;
         display: flex;
         gap: 16px;
         align-items: center;
@@ -1840,9 +1852,13 @@
       }
       @media (max-width: 900px) {
         .bar {
-          flex-wrap: wrap;
+          grid-template-columns: minmax(140px, 1fr) auto;
+          row-gap: 12px;
         }
         .bar nav {
+          grid-column: 1 / -1;
+          grid-row: 2;
+          justify-self: center;
           gap: 12px;
         }
         .about-panel {
@@ -1866,9 +1882,17 @@
       }
       @media (max-width: 620px) {
         .bar {
+          grid-template-columns: 1fr;
+          justify-items: center;
           padding: 10px 16px;
         }
+        .logo {
+          grid-column: 1;
+          grid-row: 1;
+        }
         .bar nav {
+          grid-column: 1;
+          grid-row: 2;
           width: 100%;
           justify-content: space-between;
           gap: 7px;
@@ -2320,16 +2344,6 @@
       .logo {
         gap: 11px;
       }
-      .logo-image-placeholder {
-        display: block;
-        flex: none;
-        width: 34px;
-        height: 34px;
-        object-fit: cover;
-        border: 1px solid rgba(243, 154, 69, 0.7);
-        background: #211c17;
-        border-radius: 3px;
-      }
       .footer-image-placeholder {
         display: block;
         width: clamp(82px, 9vw, 118px);
@@ -2393,10 +2407,6 @@
         background: #14110e;
       }
       @media (max-width: 620px) {
-        .logo-image-placeholder {
-          width: 30px;
-          height: 30px;
-        }
         .footer-image-placeholder {
           width: 72px;
           height: 72px;
@@ -2575,11 +2585,7 @@
     <div class="top">
       <div class="bar">
         <a class="logo" href="#top"
-          ><img
-            class="logo-image-placeholder"
-            src="assets/leopard-gecko-hero.jpg"
-            alt="Leopard Gecko"
-          /><span>Pornphawit<span class="logo-dot">.</span></span></a
+          >Pornphawit<span class="logo-dot">.</span></a
         ><input
           id="q"
           type="search"
