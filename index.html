@@ -434,7 +434,56 @@ footer{
   #skills:before,#tools:before,#freelance:before{margin-bottom:26px}
 }
 
+
+/* CLEAR GECKO EDITORIAL BACKGROUND + TRUE MULTI-LAYER PARALLAX */
+html{background:#171411}
+body{background:#171411!important;position:relative;isolation:isolate}
+body:before,body:after{display:none!important}
+.parallax-scene{
+  position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 50%,#2b190f 0%,#171411 100%);
+}
+.parallax-layer{
+  position:absolute;inset:-5%;
+  background-repeat:no-repeat;background-position:center center;background-size:cover;
+  will-change:transform;transform:translate3d(0,0,0);
+}
+.parallax-base{
+  inset:-2%;
+  filter:brightness(1.13) contrast(1.22) saturate(1.16);
+}
+.parallax-upper{
+  clip-path:polygon(0 0,100% 0,100% 27%,0 36%);
+  filter:brightness(1.2) contrast(1.2) saturate(1.18);
+  opacity:.98;
+}
+.parallax-lower{
+  clip-path:polygon(0 64%,100% 73%,100% 100%,0 100%);
+  filter:brightness(1.22) contrast(1.2) saturate(1.2);
+  opacity:1;
+}
+.parallax-detail{
+  inset:-3%;
+  opacity:.24;
+  background-image:repeating-linear-gradient(135deg,rgba(255,218,181,.035) 0 1px,transparent 1px 8px);
+  background-size:auto;
+  mix-blend-mode:screen;
+}
+@media(prefers-reduced-motion:reduce){
+  .parallax-layer{transform:none!important}
+}
+@media(max-width:700px){
+  .parallax-layer{background-size:auto 100%;background-position:center center}
+  .parallax-upper{clip-path:polygon(0 0,100% 0,100% 25%,0 32%)}
+  .parallax-lower{clip-path:polygon(0 68%,100% 75%,100% 100%,0 100%)}
+}
 </style></head><body>
+<div class="parallax-scene" aria-hidden="true">
+  <div class="parallax-layer parallax-base"></div>
+  <div class="parallax-layer parallax-upper"></div>
+  <div class="parallax-layer parallax-lower"></div>
+  <div class="parallax-layer parallax-detail"></div>
+</div>
 <div class="top"><div class="bar"><a class="logo" href="#top"><span class="logo-image-placeholder" role="img" aria-label="Logo image placeholder"><span>LOGO</span></span><span>Pornphawit<span class="logo-dot">.</span></span></a><input id="q" type="search" placeholder="Search projects…" aria-label="Search projects"><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Let’s Connect ↗</a></nav></div></div>
 <main id="top"><section class="profile" id="about">
 <div class="hero-gecko-section">
@@ -1163,12 +1212,37 @@ footer{
 })();
 </script><!-- gecko-editorial-pages-refresh-2026-12-25 -->
 <script>
-/* Load the approved Gecko Editorial artwork as the exact site background. */
+/* Preserve the approved artwork and give its decorative planes separate scroll depths. */
 (function(){
-  fetch("assets/gecko-editorial-bg.webp.b64").then(function(r){if(!r.ok)throw new Error("Background asset unavailable");return r.text();}).then(function(data){
-    var encoded=data.trim();
-    document.body.style.background="linear-gradient(rgba(23,20,17,.18),rgba(23,20,17,.18)),url(data:image/webp;base64,"+encoded+") center center / cover fixed no-repeat";
-    document.documentElement.style.background="#171411";
+  var scene=document.querySelector(".parallax-scene");
+  if(!scene)return;
+  fetch("assets/gecko-editorial-bg.webp.b64").then(function(r){
+    if(!r.ok)throw new Error("Background asset unavailable");
+    return r.text();
+  }).then(function(data){
+    var image='url("data:image/webp;base64,'+data.trim()+'")';
+    scene.querySelectorAll(".parallax-base,.parallax-upper,.parallax-lower").forEach(function(layer){
+      layer.style.backgroundImage=image;
+    });
+    var base=scene.querySelector(".parallax-base");
+    var upper=scene.querySelector(".parallax-upper");
+    var lower=scene.querySelector(".parallax-lower");
+    var detail=scene.querySelector(".parallax-detail");
+    var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if(reduced)return;
+    var ticking=false;
+    function update(){
+      var y=Math.min(window.scrollY||0,2600);
+      base.style.transform="translate3d(0,"+(y*.018)+"px,0) scale(1.025)";
+      upper.style.transform="translate3d(0,"+(-y*.045)+"px,0) scale(1.035)";
+      lower.style.transform="translate3d(0,"+(y*.065)+"px,0) scale(1.04)";
+      detail.style.transform="translate3d(0,"+(-y*.022)+"px,0)";
+      ticking=false;
+    }
+    window.addEventListener("scroll",function(){
+      if(!ticking){window.requestAnimationFrame(update);ticking=true;}
+    },{passive:true});
+    update();
   }).catch(function(error){console.warn("Gecko Editorial background could not load:",error);});
 })();
 </script>
