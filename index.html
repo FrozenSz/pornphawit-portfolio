@@ -4360,6 +4360,86 @@
         }
       }
 
+
+      /* HERO AMBIENCE — layered motion behind the gecko, fading into the site canvas. */
+      .hero-gecko-section {
+        isolation: isolate;
+        background: #15110e;
+      }
+      .hero-ambient-video {
+        position: absolute;
+        z-index: 0;
+        top: 0;
+        right: 0;
+        width: 58%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        object-position: center;
+        opacity: .34;
+        filter: saturate(.72) contrast(1.04) brightness(.78);
+        pointer-events: none;
+        -webkit-mask-image:
+          linear-gradient(to right, #000 0%, #000 66%, transparent 100%),
+          linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+        -webkit-mask-composite: source-in;
+        mask-image:
+          linear-gradient(to right, #000 0%, #000 66%, transparent 100%),
+          linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+        mask-composite: intersect;
+      }
+      .hero-image-placeholder {
+        z-index: 1;
+        background: transparent;
+      }
+      .hero-image-placeholder::after {
+        background:
+          linear-gradient(90deg, #15110e 0%, rgba(21,17,14,.78) 8%, rgba(21,17,14,.16) 34%, transparent 58%),
+          linear-gradient(0deg, #15110e 0%, rgba(21,17,14,.72) 8%, transparent 38%),
+          linear-gradient(270deg, #15110e 0%, rgba(21,17,14,.5) 5%, transparent 26%);
+      }
+      .hero-gecko-image {
+        -webkit-mask-image:
+          linear-gradient(to right, transparent 0%, #000 18%, #000 76%, transparent 100%),
+          linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+        -webkit-mask-composite: source-in;
+        mask-image:
+          linear-gradient(to right, transparent 0%, #000 18%, #000 76%, transparent 100%),
+          linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+        mask-composite: intersect;
+      }
+      @media (max-width: 900px) {
+        .hero-ambient-video {
+          width: 56%;
+          opacity: .28;
+        }
+      }
+      @media (max-width: 620px) {
+        .hero-ambient-video {
+          top: auto;
+          bottom: 0;
+          width: 100%;
+          height: 48%;
+          opacity: .30;
+          -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 58%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, #000 58%, transparent 100%);
+        }
+        .hero-image-placeholder::after {
+          background:
+            linear-gradient(180deg, #15110e 0%, rgba(21,17,14,.25) 18%, transparent 48%, rgba(21,17,14,.42) 78%, #15110e 100%),
+            linear-gradient(90deg, rgba(21,17,14,.2), transparent 24%, transparent 78%, rgba(21,17,14,.2));
+        }
+        .hero-gecko-image {
+          -webkit-mask-image:
+            linear-gradient(to bottom, transparent 0%, #000 16%, #000 70%, transparent 100%);
+          mask-image:
+            linear-gradient(to bottom, transparent 0%, #000 16%, #000 70%, transparent 100%);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-ambient-video { display: none; }
+      }
+
     </style>
   </head>
   <body>
@@ -4384,6 +4464,10 @@
     <main id="top">
       <section class="profile" id="about">
         <div class="hero-gecko-section">
+          <!-- Replace this file with your own seamless ambient loop: assets/hero-ambient.mp4 -->
+          <video class="hero-ambient-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+            <source src="assets/hero-ambient.mp4" type="video/mp4" />
+          </video>
           <div class="wrap hero-content">
             <p class="eyebrow">GAME PRODUCTION / PROJECT COORDINATION</p>
             <h1>Turning<br />plans into<br /><span>progress.</span></h1>
