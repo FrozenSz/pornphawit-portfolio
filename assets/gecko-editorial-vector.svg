@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="48%" r="78%"><stop offset="0" stop-color="#2b190f"/><stop offset=".58" stop-color="#21150f"/><stop offset="1" stop-color="#120e0b"/></radialGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a85d32"/><stop offset=".52" stop-color="#704027"/><stop offset="1" stop-color="#382117"/></linearGradient>
+  <linearGradient id="amber2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bd7444"/><stop offset="1" stop-color="#63391f"/></linearGradient>
+  <pattern id="spots" width="76" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+    <ellipse cx="15" cy="15" rx="8" ry="5" fill="#d18a58" opacity=".34"/>
+    <ellipse cx="53" cy="39" rx="11" ry="7" fill="#d18a58" opacity=".22"/>
+    <circle cx="31" cy="57" r="3" fill="#e1a16d" opacity=".25"/>
+  </pattern>
+  <pattern id="micro" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#d49a6b" opacity=".17"/></pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="1.4"/></filter>
+</defs>
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<!-- upper-left flowing gecko-scale terrain -->
+<path d="M0 0H760C682 60 604 105 509 132C390 166 302 151 215 211C136 265 76 292 0 298Z" fill="#160f0b"/>
+<path d="M0 0H690C616 58 555 94 467 121C354 156 270 143 188 198C115 247 65 266 0 275Z" fill="url(#amber)"/>
+<path d="M0 0H650C575 54 518 83 435 107C330 137 246 130 168 179C100 221 53 241 0 246Z" fill="url(#spots)"/>
+<path d="M0 0H700C624 59 558 94 470 119" fill="none" stroke="#d18a55" stroke-width="5" opacity=".65"/>
+<path d="M0 292C105 272 151 236 226 190C308 139 388 157 485 130" fill="none" stroke="#8b4e2d" stroke-width="2" opacity=".55"/>
+<!-- lower-right flowing terrain -->
+<path d="M1920 1080H1190C1285 1010 1368 975 1467 946C1596 909 1679 930 1765 867C1835 815 1883 794 1920 788Z" fill="#140e0a"/>
+<path d="M1920 1080H1242C1324 1025 1392 993 1490 963C1607 927 1691 947 1777 887C1844 840 1888 819 1920 814Z" fill="url(#amber2)"/>
+<path d="M1920 1080H1295C1371 1032 1437 1005 1521 979C1631 945 1704 961 1790 907C1848 870 1890 847 1920 840Z" fill="url(#spots)"/>
+<path d="M1920 788C1845 807 1800 845 1735 884C1653 934 1572 912 1473 949" fill="none" stroke="#d18a55" stroke-width="5" opacity=".65"/>
+<path d="M1920 1080H1242" fill="none" stroke="#8b4e2d" stroke-width="2" opacity=".55"/>
+<!-- faint top-right / left orbital rings -->
+<g fill="none" stroke="#9a613d" opacity=".22"><circle cx="1855" cy="180" r="150" stroke-width="2"/><circle cx="1855" cy="180" r="118" stroke-width="1"/><circle cx="105" cy="760" r="128" stroke-width="2"/><circle cx="105" cy="760" r="96" stroke-width="1"/></g>
+<!-- subtle gecko toe-pad motifs -->
+<g fill="#8d5535" opacity=".13">
+ <path d="M1660 80c-25-30-17-65 6-71 22-6 37 18 31 42-5 18-18 28-37 29zm45 22c-8-34 12-61 36-55 22 6 25 35 10 54-12 15-29 17-46 1zm42 43c10-33 41-45 57-27 15 18 1 44-22 52-19 7-33-1-35-25z"/>
+ <path d="M245 885c-25-30-17-65 6-71 22-6 37 18 31 42-5 18-18 28-37 29zm45 22c-8-34 12-61 36-55 22 6 25 35 10 54-12 15-29 17-46 1zm42 43c10-33 41-45 57-27 15 18 1 44-22 52-19 7-33-1-35-25z"/>
+</g>
+<!-- tiny editorial stars -->
+<g fill="#d58c55" opacity=".78"><path d="M178 252l5 16 16 5-16 5-5 16-5-16-16-5 16-5z"/><path d="M1580 850l4 13 13 4-13 4-4 13-4-13-13-4 13-4z"/><path d="M1510 185l3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/></g>
+<g stroke="#c68a5d" opacity=".24" stroke-width="2"><path d="M85 380h44m-22-22v44"/><path d="M1765 670h44m-22-22v44"/></g>
+<rect width="1920" height="1080" fill="url(#micro)" opacity=".18"/>
+</svg>
