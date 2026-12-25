@@ -2641,7 +2641,59 @@
         }
       }
 
-    </style>
+    
+      /* CONTACT — open layout with transparent PNG artwork aligned to the right */
+      footer { background: #191613; }
+      .contact-panel {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        min-height: 320px;
+        margin: 25px 0 0;
+        padding: 34px 0 0 max(20px, calc((100vw - 1100px) / 2));
+        gap: 28px;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        overflow: hidden;
+      }
+      .contact-panel > div {
+        position: relative;
+        z-index: 1;
+        flex: 1 1 auto;
+        min-width: 0;
+        padding-bottom: 34px;
+      }
+      .footer-image-placeholder {
+        display: block;
+        flex: 0 0 auto;
+        align-self: stretch;
+        width: clamp(190px, 30vw, 390px);
+        height: 320px;
+        margin: 0;
+        padding: 0;
+        object-fit: contain;
+        object-position: right bottom;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+      }
+      @media (max-width: 620px) {
+        .contact-panel {
+          min-height: 0;
+          padding: 30px 0 0 20px;
+          gap: 8px;
+          align-items: flex-end;
+        }
+        .contact-panel > div { padding-bottom: 24px; }
+        .footer-image-placeholder {
+          width: 38vw;
+          max-width: 180px;
+          height: 210px;
+          object-position: right bottom;
+        }
+      }
+</style>
   </head>
   <body>
     <div class="top">
@@ -3221,7 +3273,7 @@
         </div>
         <img
           class="footer-image-placeholder"
-          src="assets/leopard-gecko-hero.jpg"
+          src="assets/contact-gecko.png"
           alt="Leopard Gecko"
         />
       </div>
