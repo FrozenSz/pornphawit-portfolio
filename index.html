@@ -222,12 +222,123 @@ footer{background:#1b100b;border:0;padding:0}
 .detail{background:#120c08}.dwrap{max-width:1240px}.side{background:#241811;border:1px solid #543824;border-radius:14px;padding:18px}.dcover{border-radius:12px}.tech{border-color:#543824}
 @media(max-width:900px){.bar{flex-wrap:wrap}.bar nav{gap:12px}.about-panel{grid-template-columns:1fr 1fr}.about-photo{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sgrid{grid-template-columns:repeat(2,1fr)}#projects .spots{grid-template-columns:1fr}.hero-gecko-section{height:500px}}
 @media(max-width:620px){.bar{padding:10px 16px}.bar nav{width:100%;justify-content:space-between;gap:7px}.bar nav a{font-size:11px}.bar nav a.btn{padding:7px 10px}#q{display:none}.wrap{padding:0 17px}.hero-gecko-section{height:510px}.hero-bg{object-position:62% center}.hero-shade{background:linear-gradient(90deg,rgba(20,12,8,.95),rgba(20,12,8,.68) 65%,rgba(20,12,8,.2))}.hero-content{padding:48px 20px}.hero-content h1{font-size:3.1rem}.about-panel{grid-template-columns:1fr;padding:24px 22px;border-radius:22px;gap:20px}.about-skills{border-left:0;border-top:1px solid #67432d;padding:18px 0 0}.about-meta{grid-template-columns:1fr;gap:10px;padding:18px 4px}.sgrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:10px}.grid .cbody{padding:10px}.grid .cbody h3{font-size:14px}#projects .spots{padding:0 17px}.banner .bn{padding:18px}.banner .line{display:none}.contact-panel{padding:26px 22px;min-height:220px}.contact-panel h2{font-size:28px}.footer-gecko{font-size:70px}.footer-bottom{flex-direction:column;align-items:flex-start;gap:10px}.detail .dgrid{grid-template-columns:1fr}}
+
+/* FINAL CONCEPT MATCH — editorial gecko portfolio; keep project content and archive behaviour intact */
+.hero-gecko-section{
+  min-height: min(760px, calc(100svh - 76px));
+  height: min(760px, calc(100svh - 76px));
+  display:grid;
+  grid-template-columns:minmax(0,1.02fr) minmax(360px,.98fr);
+  align-items:stretch;
+  background:linear-gradient(135deg,#1a100b 0%,#2c190f 55%,#3a2113 100%);
+  padding:0;
+}
+.hero-image-placeholder{
+  grid-column:2;grid-row:1;position:relative;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;
+  min-width:0;margin:34px 34px 34px 0;padding:24px;
+  border:1px dashed rgba(243,154,69,.58);border-radius:3px;
+  background:
+    radial-gradient(ellipse at 68% 42%,rgba(243,154,69,.13),transparent 48%),
+    repeating-linear-gradient(135deg,rgba(243,154,69,.035) 0 1px,transparent 1px 13px),
+    #21150f;
+}
+.hero-image-placeholder:before{
+  content:"";position:absolute;width:62%;aspect-ratio:1;border:1px solid rgba(243,154,69,.22);
+  border-radius:50%;right:9%;top:14%;box-shadow:0 0 0 24px rgba(243,154,69,.025),0 0 0 48px rgba(243,154,69,.02);
+}
+.hero-image-placeholder:after{
+  content:"";position:absolute;inset:12px;border:1px solid rgba(243,154,69,.09);pointer-events:none;
+}
+.hero-image-placeholder .placeholder-index,.hero-image-placeholder small{
+  position:relative;z-index:1;color:#c8a58a;font-size:10px;letter-spacing:.16em;
+}
+.hero-image-placeholder strong{
+  position:relative;z-index:1;align-self:center;margin:auto 0 auto 8%;
+  color:rgba(243,154,69,.72);font-size:clamp(2rem,4vw,4rem);line-height:.92;letter-spacing:.06em;
+}
+.hero-content{
+  grid-column:1;grid-row:1;align-self:center;max-width:none;width:100%;
+  padding:72px clamp(24px,5vw,76px);margin:0;
+}
+.hero-content h1{font-size:clamp(3.2rem,5.5vw,5.7rem);max-width:660px}
+.hero-orbit,.hero-spark{display:none}
+.about-wrap{margin-top:-1px}
+.about-panel{
+  grid-template-columns:minmax(0,1.12fr) minmax(220px,.78fr) minmax(210px,.82fr);
+  gap:clamp(20px,3vw,42px);padding:clamp(24px,3vw,42px);
+  border-radius:4px;box-shadow:0 18px 55px #08050355;
+}
+.about-photo:before,.about-photo:after{border-width:5px}
+.about-photo img{height:220px}
+.about-meta{padding:24px 8px 0;gap:22px}
+section:not(.profile){padding:64px 0}
+#skills .sgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 34px}
+#skills .sgrid>div{padding:22px 14px 22px 0}
+#projects .spots{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:0;
+  margin:32px calc(50% - 50vw) 42px;padding:0;
+}
+#projects .spots .banner{
+  display:flex;width:100%;height:clamp(560px,78vh,820px);min-height:clamp(560px,78vh,820px);
+  border:0;border-bottom:1px solid #70472d;border-radius:0;overflow:hidden;
+}
+#projects .spots .banner>img{inset:0;width:100%;height:100%;object-fit:cover;opacity:.88}
+#projects .spots .banner:before{
+  background:linear-gradient(90deg,rgba(15,9,6,.92) 0%,rgba(15,9,6,.68) 42%,rgba(15,9,6,.08) 100%),
+             linear-gradient(0deg,rgba(15,9,6,.28),transparent 45%);
+}
+#projects .spots .bn{max-width:1240px;width:100%;padding:clamp(30px,6vw,78px) 28px}
+#projects .spots .bn .in{max-width:620px}
+#projects .spots .banner h3{font-size:clamp(2.7rem,5.5vw,5rem);line-height:1.03;max-width:600px}
+#projects .spots .banner .what{font-size:clamp(14px,1.3vw,17px);line-height:1.7;max-width:540px}
+#projects .spots .banner .line{font-size:12px;line-height:1.8;max-width:600px}
+#projects .spots .banner .bb{border-radius:3px;padding:11px 22px}
+#projects .catalog-head{margin-top:38px}
+#projects .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;border:0}
+#projects .grid .card{display:flex;flex-direction:column;grid-template-columns:none;gap:0;
+  background:#211610;border:1px solid #543824;border-radius:5px;overflow:hidden;padding:0}
+#projects .grid .cimg img{aspect-ratio:16/10}
+#projects .grid .cbody{padding:16px;gap:9px}
+#projects .grid dl{display:none}
+#tools table{border:1px solid #503522}
+#freelance .bgrid>div{border-radius:4px}
+.contact-panel{border-radius:4px;min-height:260px}
+.footer-gecko{font-size:clamp(70px,10vw,130px)}
+@media(max-width:900px){
+ .hero-gecko-section{height:auto;min-height:0;grid-template-columns:1fr 1fr}
+ .hero-content{padding:52px 26px}
+ .hero-image-placeholder{margin:24px 24px 24px 0;min-height:420px}
+ .about-panel{grid-template-columns:1fr 1fr}
+ .about-photo{display:block}
+ #projects .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .hero-gecko-section{grid-template-columns:1fr;height:auto;min-height:0}
+ .hero-content{grid-column:1;grid-row:1;padding:68px 22px 38px}
+ .hero-content h1{font-size:clamp(3rem,13vw,4.4rem)}
+ .hero-image-placeholder{grid-column:1;grid-row:2;margin:0 18px 22px;min-height:270px}
+ .about-panel{grid-template-columns:1fr;padding:24px 20px;gap:22px}
+ .about-photo{display:block}
+ .about-photo img{height:190px}
+ .about-skills{border-left:0;border-top:1px solid #67432d;padding:18px 0 0}
+ .about-meta{grid-template-columns:1fr;gap:12px}
+ section:not(.profile){padding:42px 0}
+ #projects .spots{margin:24px calc(50% - 50vw) 30px}
+ #projects .spots .banner{height:74svh;min-height:520px}
+ #projects .spots .bn{padding:28px 20px}
+ #projects .spots .banner h3{font-size:clamp(2.4rem,10vw,3.5rem)}
+ #projects .spots .banner .line{font-size:11px}
+ #projects .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ #projects .grid .cbody{padding:11px}
+ #projects .grid .cbody h3{font-size:14px}
+}
+
 </style></head><body>
 <div class="top"><div class="bar"><a class="logo" href="#top"><span class="logo-mark">🦎</span><span>Pornphawit<span class="logo-dot">.</span></span></a><input id="q" type="search" placeholder="Search projects…" aria-label="Search projects"><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Let’s Connect ↗</a></nav></div></div>
 <main id="top"><section class="profile" id="about">
 <div class="hero-gecko-section">
-<img class="hero-bg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Leopardgecko_Sunny.jpg/960px-Leopardgecko_Sunny.jpg" alt="Leopard gecko">
-<div class="hero-shade"></div>
+<div class="hero-image-placeholder" role="img" aria-label="Placeholder for a Leopard Gecko hero photograph"><span class="placeholder-index">01 / HERO IMAGE</span><strong>LEOPARD<br>GECKO</strong><small>IMAGE PLACEHOLDER · REPLACE WITH YOUR PHOTO</small></div>
 <div class="wrap hero-content">
 <p class="eyebrow">GAME PRODUCTION · PROJECT COORDINATION</p>
 <h1>Turning plans<br>into <span>progress.</span></h1>
