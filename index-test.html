@@ -4332,6 +4332,160 @@
         #contact::after { top: 16px; right: 18px; font-size: 7px; }
       }
 
+
+      /* GECKO WORLD — second pass: stronger art direction and section rhythm */
+      main > section:not(.profile) {
+        border-top: 1px solid rgba(211,169,132,.12);
+        background-color: rgba(17,14,11,.42);
+      }
+      #skills { background: linear-gradient(110deg, #17130f 0%, #1b1711 52%, #15120e 100%); }
+      #projects { background: linear-gradient(110deg, #100e0b 0%, #17120e 52%, #120f0c 100%); }
+      #tools { background: linear-gradient(105deg, #1a1711 0%, #17130f 58%, #21170f 100%); }
+      #freelance { background: linear-gradient(110deg, #15120e 0%, #1d1711 100%); }
+
+      /* Replace generic dots with subtle, irregular leopard-gecko rosettes. */
+      main > section:not(.profile)::before {
+        opacity: .19;
+        background-image:
+          radial-gradient(ellipse 8px 6px at 50% 50%, transparent 42%, rgba(218,174,132,.34) 48% 57%, transparent 64%),
+          radial-gradient(ellipse 3px 2px at 50% 50%, rgba(218,174,132,.24) 0 55%, transparent 70%),
+          radial-gradient(ellipse 5px 4px at 50% 50%, transparent 40%, rgba(218,174,132,.2) 48% 58%, transparent 68%);
+        background-size: 74px 61px, 74px 61px, 113px 91px;
+        background-position: 0 0, 23px 17px, 48px 36px;
+        mask-image: linear-gradient(115deg, transparent 0%, #000 24%, #000 74%, transparent 100%);
+      }
+
+      /* A quiet animal silhouette appears as atmosphere, not a repeated sticker. */
+      #skills::after,
+      #tools::after {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        top: 8%;
+        right: -3%;
+        width: min(34vw, 430px);
+        height: 82%;
+        background: url("assets/leopard-gecko-hero.png") center / contain no-repeat;
+        opacity: .045;
+        filter: grayscale(1) sepia(.45);
+        pointer-events: none;
+      }
+
+      main > section:not(.profile) > .wrap {
+        padding-top: 8px;
+      }
+      main > section:not(.profile) .section-code {
+        margin-bottom: 13px;
+      }
+      main > section:not(.profile) h2 {
+        margin-bottom: 14px;
+      }
+
+      /* Make project rows feel like curated entries in a natural-history journal. */
+      #projects .spots .banner {
+        position: relative;
+      }
+      #projects .spots .banner::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background: var(--gecko-amber);
+        opacity: .8;
+      }
+      #projects .spots .banner > img {
+        min-height: 250px;
+      }
+      #projects .spots .bn {
+        padding-left: clamp(24px, 4vw, 58px);
+      }
+      #projects .spots .banner h3 {
+        max-width: 720px;
+      }
+      #projects .grid .card {
+        position: relative;
+        padding-top: 17px;
+      }
+      #projects .grid .card::before {
+        content: "PROJECT ARCHIVE";
+        position: absolute;
+        top: 3px;
+        right: 0;
+        color: rgba(218,190,163,.36);
+        font-size: 7px;
+        letter-spacing: .18em;
+      }
+
+      /* Tool rows and capability blocks share a fine specimen-label treatment. */
+      #skills .sgrid > div h4,
+      #freelance .bgrid > div > p:first-child {
+        color: #f0dfce;
+        letter-spacing: -.015em;
+      }
+      #skills .sgrid > div .used {
+        display: inline-block;
+        margin-top: 8px;
+        padding: 4px 8px;
+        border: 1px solid rgba(217,154,85,.24);
+        color: #d7a36e;
+        font-size: 9px;
+        letter-spacing: .08em;
+      }
+      #tools table th {
+        color: #d9b38e;
+        font-size: 10px;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+      #tools table td {
+        border-color: rgba(205,166,130,.13);
+      }
+
+      /* Footer: a final close-up of the gecko identity, balanced with contact info. */
+      footer#contact {
+        position: relative;
+        overflow: hidden;
+        border-top: 1px solid rgba(217,154,85,.25);
+        background:
+          radial-gradient(ellipse at 82% 48%, rgba(131,91,55,.18), transparent 34%),
+          linear-gradient(115deg, #100e0b, #1d1711 70%, #17120e);
+      }
+      .contact-panel {
+        position: relative;
+        min-height: 340px;
+        align-items: center;
+      }
+      .contact-panel > div {
+        position: relative;
+        z-index: 2;
+      }
+      .footer-image-placeholder {
+        max-height: 330px;
+        object-fit: contain;
+        filter: drop-shadow(0 20px 34px rgba(0,0,0,.4)) saturate(.86);
+      }
+      .footer-bottom {
+        border-top-color: rgba(205,166,130,.18);
+        color: rgba(218,190,163,.58);
+      }
+
+      @media (max-width: 820px) {
+        #projects .spots .banner > img { min-height: 0; }
+        #projects .spots .bn { padding-left: 4px; }
+        #skills::after, #tools::after { width: 46vw; right: -12%; opacity: .035; }
+        .contact-panel { min-height: 280px; }
+      }
+      @media (max-width: 620px) {
+        main > section:not(.profile)::before { opacity: .12; }
+        #skills::after, #tools::after { width: 70vw; right: -22%; opacity: .025; }
+        #projects .spots .banner::after { width: 2px; }
+        #projects .grid .card::before { font-size: 6px; }
+        .contact-panel { min-height: 0; }
+        .footer-image-placeholder { max-height: 210px; }
+      }
+
     </style>
   </head>
   <body>
