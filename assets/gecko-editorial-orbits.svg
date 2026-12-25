@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
-<g fill="none" stroke="#d18a50" stroke-width="2" opacity=".24">
- <path d="M-80 250C90 80 290 70 430 210S650 390 810 260" stroke-width="3"/>
- <path d="M-60 285C110 115 290 110 410 240S640 420 790 300" stroke-dasharray="5 16"/>
- <path d="M1130 870C1300 700 1510 680 1650 820S1840 1000 2010 860" stroke-width="3"/>
- <path d="M1150 900C1320 730 1510 720 1630 850S1840 1030 1990 900" stroke-dasharray="5 16"/>
+<!-- Natural stone strata and small dryland plants; no technical or sci-fi motifs -->
+<g fill="none" stroke="#a7835e" stroke-width="3" opacity=".22">
+ <path d="M-80 230Q140 130 330 210T720 190"/><path d="M-70 265Q150 165 340 245T730 225" stroke-width="1.5"/>
+ <path d="M1190 910Q1400 790 1580 865T2000 820"/><path d="M1180 950Q1400 830 1590 905T2010 860" stroke-width="1.5"/>
+ <path d="M80 760Q190 690 300 740T520 730"/><path d="M1450 300Q1580 230 1710 280T1940 265"/>
 </g>
-<g fill="#d7955d" opacity=".23">
- <path d="M310 120c12-20 31-22 43-6 12 16 1 36-18 39-19 2-35-15-25-33Zm-7 8c7-7 15-8 22-2 5 5 3 13-4 16-8 3-18-5-18-14Z"/>
- <path d="M1510 790c12-20 31-22 43-6 12 16 1 36-18 39-19 2-35-15-25-33Z"/>
+<g fill="#8c704f" opacity=".2">
+ <path d="M180 620q-20-60 2-112q6 54 20 76q-3-56 22-92q-10 58-2 92q19-38 54-53q-39 38-45 75q-9 31-51 14Z"/>
+ <path d="M1660 500q-18-58 4-108q5 50 18 72q-2-54 23-87q-10 54-2 88q18-36 50-50q-36 36-42 70q-9 29-51 15Z"/>
+ <path d="M920 960q-16-48 4-88q4 42 15 59q-1-44 19-70q-8 44-1 72q15-29 40-40q-29 29-34 57q-8 24-43 10Z"/>
 </g>
-<g fill="none" stroke="#d18a50" opacity=".2" stroke-width="1.5">
- <path d="M80 650q55-45 110 0t110 0t110 0"/><path d="M1440 260q55-45 110 0t110 0t110 0"/>
-</g>
+<g fill="#c29b70" opacity=".2"><ellipse cx="470" cy="470" rx="18" ry="9" transform="rotate(-24 470 470)"/><ellipse cx="510" cy="500" rx="10" ry="6"/><ellipse cx="1390" cy="640" rx="18" ry="9" transform="rotate(22 1390 640)"/><ellipse cx="1430" cy="670" rx="10" ry="6"/></g>
 </svg>
