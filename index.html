@@ -4268,6 +4268,98 @@
         .motion-item { opacity:1 !important; transform:none !important; }
       }
 
+
+      /* HERO GECKO — blend the photograph into the environment, not a framed sticker. */
+      .hero-gecko-section {
+        isolation: isolate;
+        background:
+          radial-gradient(ellipse at 78% 48%, rgba(170, 100, 48, .20), transparent 43%),
+          linear-gradient(105deg, #1a100b 0%, #24150e 54%, #2c190f 100%);
+      }
+      .hero-image-placeholder {
+        grid-column: 2;
+        grid-row: 1;
+        position: relative;
+        min-width: 0;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        border: 0;
+        border-radius: 0;
+        background:
+          radial-gradient(ellipse at 62% 48%, rgba(201, 127, 65, .16), transparent 55%);
+      }
+      .hero-image-placeholder::before {
+        content: "";
+        display: block;
+        position: absolute;
+        z-index: 0;
+        inset: 8% 2% 5% 8%;
+        background: radial-gradient(ellipse, rgba(193, 119, 59, .18), transparent 66%);
+        filter: blur(28px);
+        pointer-events: none;
+      }
+      .hero-image-placeholder::after {
+        content: "";
+        display: block;
+        position: absolute;
+        z-index: 2;
+        inset: 0;
+        pointer-events: none;
+        background:
+          linear-gradient(90deg, #1d120c 0%, rgba(29,18,12,.82) 7%, rgba(29,18,12,.22) 28%, transparent 52%),
+          linear-gradient(0deg, rgba(25,16,11,.62) 0%, transparent 22%, transparent 82%, rgba(25,16,11,.18) 100%),
+          linear-gradient(180deg, rgba(38,23,14,.12), transparent 38%);
+      }
+      .hero-gecko-image {
+        position: relative;
+        z-index: 1;
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 54% center;
+        filter: saturate(.84) contrast(1.06) brightness(.91);
+        -webkit-mask-image:
+          linear-gradient(to right, transparent 0%, #000 18%, #000 100%),
+          linear-gradient(to bottom, transparent 0%, #000 10%, #000 88%, transparent 100%);
+        -webkit-mask-composite: source-in;
+        mask-image:
+          linear-gradient(to right, transparent 0%, #000 18%, #000 100%),
+          linear-gradient(to bottom, transparent 0%, #000 10%, #000 88%, transparent 100%);
+        mask-composite: intersect;
+      }
+      @media (max-width: 900px) {
+        .hero-image-placeholder {
+          margin: 0;
+          min-height: 100%;
+        }
+        .hero-gecko-image {
+          object-position: 58% center;
+        }
+      }
+      @media (max-width: 620px) {
+        .hero-image-placeholder {
+          grid-column: 1;
+          grid-row: 2;
+          min-height: 300px;
+          height: 300px;
+          margin: -8px 0 0;
+          background: radial-gradient(ellipse at 58% 48%, rgba(201,127,65,.15), transparent 64%);
+        }
+        .hero-image-placeholder::after {
+          background:
+            linear-gradient(180deg, #1a100b 0%, rgba(26,16,11,.48) 13%, transparent 42%, rgba(25,16,11,.28) 82%, #1a100b 100%),
+            linear-gradient(90deg, rgba(26,16,11,.18), transparent 28%, transparent 82%, rgba(26,16,11,.18));
+        }
+        .hero-gecko-image {
+          object-position: center 44%;
+          -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 16%, #000 82%, transparent 100%);
+          mask-image: linear-gradient(to bottom, transparent 0%, #000 16%, #000 82%, transparent 100%);
+        }
+      }
+
     </style>
   </head>
   <body>
