@@ -2328,9 +2328,31 @@
   background: #21150f;
 }
 
-.hero-image-placeholder::before,
-.hero-image-placeholder::after {
+.hero-image-placeholder::before {
   display: none;
+}
+
+/* Soft edge fade: blend the gecko photo into the dark editorial layout. */
+.hero-image-placeholder::after {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(25, 22, 19, 0.72) 0%,
+      rgba(25, 22, 19, 0.38) 22%,
+      rgba(25, 22, 19, 0.08) 52%,
+      transparent 76%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(25, 22, 19, 0.34) 0%,
+      transparent 38%
+    );
 }
 
 .hero-gecko-image {
