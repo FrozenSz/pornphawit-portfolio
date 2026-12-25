@@ -4781,7 +4781,109 @@
         .about-panel::before { inset:7px; }
       }
 
-    </style>
+    
+      /* PLUM CONSERVATORY — wine red, aubergine and botanical dusk */
+      :root {
+        --bg:#1b101b; --card:#2b1b2b; --line:rgba(205,157,181,.25);
+        --ink:#f3e9ed; --mute:#c8b3c2; --ac:#d69ab0;
+        --habitat:#39243a; --leaf:#80617c; --bark:#70424f;
+      }
+      body { background:#1b101b; color:#f3e9ed; }
+      .top { background:rgba(26,13,25,.9); border-bottom-color:rgba(205,157,181,.24); }
+      .logo { color:#f3e9ed; }
+      .logo::before { border-color:#bd829b; background:radial-gradient(ellipse at 36% 34%,#e4b5c4 0 9%,transparent 11%),radial-gradient(ellipse at 68% 66%,rgba(155,105,143,.9) 0 10%,transparent 12%),radial-gradient(ellipse at 50% 50%,rgba(155,105,143,.22),transparent 68%); }
+      #q { background:rgba(17,8,17,.55); border-color:rgba(205,157,181,.25); color:var(--ink); }
+      nav a { color:#eee0e8; }
+      nav .btn,.hero-cta { background:#d69ab0; color:#281522!important; }
+
+      .hero-gecko-section {
+        background:
+          radial-gradient(ellipse at 78% 42%,rgba(190,112,151,.24),transparent 31%),
+          radial-gradient(ellipse at 9% 0%,rgba(111,65,105,.42),transparent 39%),
+          radial-gradient(ellipse at 90% 100%,rgba(104,47,67,.48),transparent 43%),
+          linear-gradient(120deg,#211322 0%,#40263d 48%,#241321 100%);
+        border-bottom-color:rgba(205,157,181,.3);
+      }
+      .hero-gecko-section::before { content:"NOCTURNE"; color:rgba(245,220,233,.055); }
+      .hero-gecko-section::after { color:rgba(225,174,197,.72); }
+      .hero-gecko-section .hero-content .eyebrow { color:#dfabc0; }
+      .hero-content h1 { text-shadow:0 12px 60px rgba(0,0,0,.4); }
+      .hero-content h1 span { color:#dfa0b8; }
+      .hero-copy { color:#e7d9e2; }
+      .hero-note,.hero-index { color:rgba(226,199,215,.7); }
+      .hero-orbit { border-color:rgba(220,170,198,.22); box-shadow:0 0 0 44px rgba(220,170,198,.035),0 0 0 90px rgba(220,170,198,.02); }
+      .hero-image-placeholder::before { background:radial-gradient(ellipse at 58% 62%,rgba(190,112,151,.2),transparent 58%); }
+      .hero-gecko-image { filter:drop-shadow(0 35px 60px rgba(0,0,0,.58)) saturate(.94) contrast(1.04); }
+
+      .about-panel {
+        border-color:rgba(205,157,181,.3);
+        background:linear-gradient(90deg,rgba(58,34,55,.97),rgba(37,22,38,.97)),#39243a;
+        box-shadow:0 24px 65px rgba(0,0,0,.25);
+      }
+      .about-panel::before { border-color:rgba(222,166,192,.15); }
+      .about-panel::after { color:rgba(222,166,192,.42); }
+      .about-copy h2 { color:#f3e9ed; }
+      .about-copy h2 span { color:#d99bb5; }
+      .about-facts span { border-color:rgba(205,157,181,.45); }
+      .about-facts b { color:#e2afc4; }
+      .about-skills > div { border-color:rgba(205,157,181,.2); }
+
+      main > section:not(.profile)::before {
+        opacity:.24;
+        background-image:
+          radial-gradient(ellipse 160px 90px at 8% 8%,rgba(139,91,128,.22),transparent 72%),
+          radial-gradient(ellipse 190px 110px at 94% 88%,rgba(133,66,83,.18),transparent 72%),
+          repeating-linear-gradient(118deg,transparent 0 47px,rgba(225,177,200,.02) 48px,transparent 49px 96px);
+      }
+      main > section:not(.profile) h2 { color:#f3e9ed; }
+      main > section:not(.profile) h2::after { background:#d69ab0; }
+      .section-code { color:#dfabc0; }
+      .sub { color:#cbb8c7; }
+
+      #skills { background:linear-gradient(120deg,#38243a,#241626 55%,#402538); }
+      #skills .sgrid > div { border-top-color:rgba(205,157,181,.35); }
+      #skills .sgrid h4 { color:#f0e3eb; }
+      #skills .sgrid p { color:#cfbdca; }
+      #skills .sgrid .used { color:#dfa8bf; }
+      #skills .chipl a { border-color:rgba(214,154,176,.38); color:#e3b2c6; }
+
+      #projects { background:linear-gradient(180deg,#1b101b,#2c1b2c 52%,#1b101b); }
+      #projects .spots .banner { border-color:rgba(205,157,181,.38); box-shadow:0 22px 55px rgba(0,0,0,.28); background:#2b1b2b; }
+      #projects .spots .banner::after {
+        background:linear-gradient(90deg,rgba(25,12,25,.93),rgba(39,19,37,.68) 44%,rgba(39,19,37,.12)),linear-gradient(0deg,rgba(25,12,25,.58),transparent 60%);
+      }
+      #projects .spots .bn::before { color:#dfabc0; }
+      #projects .spots .banner h3 { color:#f6eaf0; }
+      #projects .spots .what { color:#d9c8d4; }
+      #projects .banner-metrics { border-color:rgba(205,157,181,.4); }
+      #projects .grid .card { border-top-color:rgba(205,157,181,.38); }
+      #projects .grid .card:hover { background:rgba(139,91,128,.13); border-top-color:#d69ab0; }
+      #projects .grid .cimg { background:#39243a; }
+      #projects .grid .record-tag { color:#dfabc0; }
+      #projects .grid .role { color:#cbb8c7; }
+
+      #tools { background:linear-gradient(125deg,#302033,#211522); }
+      #tools table { background:rgba(17,8,17,.36); border-color:rgba(205,157,181,.28); }
+      #tools thead th,#tools tr:first-child th { background:#452d43; color:#e9c9d7; }
+      #tools th,#tools td { border-color:rgba(205,157,181,.2); }
+      #freelance { background:linear-gradient(120deg,#402638,#281a2c); }
+      #freelance .bgrid > div { border-top-color:rgba(205,157,181,.4); }
+      #freelance .bgrid p { color:#d8c5d2; }
+      #contact {
+        background:radial-gradient(ellipse at 82% 32%,rgba(153,83,125,.24),transparent 38%),linear-gradient(120deg,#382239,#1b101b);
+        border-top-color:rgba(205,157,181,.32);
+      }
+      #contact::after { color:rgba(225,177,200,.4); }
+      .contact-panel h2 span { color:#d69ab0; }
+      .footer-bottom { border-color:rgba(205,157,181,.25); }
+
+      @media(max-width:620px) {
+        .hero-gecko-section { background-position:center; }
+        .hero-gecko-section::before { color:rgba(245,220,233,.045); }
+        .about-panel::before { inset:7px; }
+      }
+
+</style>
   </head>
   <body>
     <div class="top">
