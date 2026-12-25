@@ -159,40 +159,100 @@ h2{border-bottom-color:var(--line)}
  .profile .pcard{grid-template-columns:112px minmax(0,1fr);align-items:start}
  .profile .pcard>.hero-gecko{grid-column:1/-1;height:210px;object-position:center 38%}
 }
+ 
+/* GECKO EDITORIAL — full portfolio visual redesign */
+:root{--bg:#17100d;--card:#241811;--line:#553522;--ink:#f7e9dc;--mute:#c0a894;--ac:#f39a45;--acw:#422719}
+body{background:radial-gradient(ellipse at 80% 8%,#382013 0,transparent 34%),var(--bg);color:var(--ink)}
+.top{background:rgba(23,16,13,.92);backdrop-filter:blur(14px);border-color:#493020}
+.bar{max-width:1240px;min-height:76px;padding:12px 28px;gap:22px}
+.logo{display:flex;align-items:center;gap:9px;font-size:18px;font-weight:700}.logo-mark{font-size:27px;filter:saturate(1.2)}.logo-dot{color:var(--ac)}
+#q{max-width:190px;border-radius:20px;background:#21150f;border-color:#5b3a26;color:var(--ink);font-size:12px}
+nav{gap:24px}nav a{font-size:13px}nav a.btn,.btn{background:var(--ac);border-radius:30px;padding:10px 19px;color:#21130b!important}
+section{padding:58px 0}
+.profile{padding:0 0 34px}
+.hero-gecko-section{height:560px;position:relative;overflow:hidden;background:#1a100b;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 43%;opacity:.94}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,12,8,.98) 0%,rgba(25,14,9,.88) 34%,rgba(25,14,9,.22) 70%,rgba(25,14,9,.05) 100%),linear-gradient(0deg,rgba(20,12,8,.35),transparent 40%)}
+.hero-content{position:relative;z-index:2;max-width:1240px;padding:70px 28px}
+.eyebrow{font-size:13px;letter-spacing:.06em;color:var(--ac);text-transform:none}
+.hero-content h1{font-size:clamp(3rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.045em;margin:12px 0 18px;max-width:620px}
+.hero-content h1 span,.about-copy h2 span,.contact-panel h2 span{color:var(--ac)}
+.hero-copy{font-size:15px;line-height:1.8;max-width:430px;color:#f1dfcf;margin:0 0 24px}
+.hero-cta{display:inline-flex;align-items:center;gap:18px;border:1px solid var(--ac);border-radius:30px;padding:10px 19px;color:var(--ac);text-decoration:none;font-size:13px;font-weight:600}
+.hero-cta span{font-size:18px}.hero-orbit{position:absolute;width:620px;height:620px;border:1px solid rgba(243,154,69,.35);border-radius:50%;right:3%;top:-20%;pointer-events:none}
+.hero-spark{position:absolute;right:18%;top:19%;color:#ffc078;font-size:34px}
+.about-wrap{position:relative;margin-top:-5px;z-index:3}
+.about-panel{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:32px;align-items:center;background:linear-gradient(135deg,rgba(45,28,18,.97),rgba(27,17,12,.98));border:1px solid #70472d;border-radius:30px;padding:30px 38px;box-shadow:0 20px 60px #09060466}
+.about-copy h2{border:0;margin:0 0 10px;padding:0;font-size:30px}.about-copy>p:not(.section-code){color:#dfc8b4;font-size:14px;line-height:1.75}.about-copy .section-code{margin-bottom:8px}.about-secondary{margin-top:8px}
+.about-facts{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px}.about-facts span{font-size:11px;color:var(--mute);border-top:1px solid #67432d;padding-top:7px}.about-facts b{display:inline;color:var(--ac);font-size:15px;margin:0 4px 0 0}
+.about-skills{border-left:1px solid #67432d;padding-left:28px;display:grid;gap:12px;color:var(--ac);font-size:18px}.about-skills div span{font-size:13px;color:#ead9ca;margin-left:8px}.about-link{display:inline-block;color:var(--ac);font-size:12px;text-decoration:none;border:1px solid var(--ac);border-radius:24px;padding:8px 15px;margin-top:3px;width:max-content}
+.about-photo{position:relative}.about-photo:before,.about-photo:after{content:"";position:absolute;width:55%;height:70%;border:7px solid #f1dfce;background:#3a2418;box-shadow:0 10px 25px #0008;z-index:0}.about-photo:before{right:3%;top:-12px;transform:rotate(7deg)}.about-photo:after{left:-8px;bottom:-12px;transform:rotate(-7deg)}.about-photo img{position:relative;z-index:1;width:100%;height:180px;object-fit:cover;border-radius:3px}
+.about-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 12px 0}.about-meta>div{border-top:1px solid #583a27;padding-top:10px}.about-meta b{color:var(--ac);font-size:11px;letter-spacing:.08em}.about-meta p{font-size:12px;color:var(--mute);margin:3px 0}
+.wrap{max-width:1240px;padding:0 28px}
+section:not(.profile){padding:54px 0}
+h2{font-size:2rem;border:0;margin-bottom:8px;padding:0;letter-spacing:-.025em}
+.sub{color:var(--mute);font-size:14px}
+.section-code{color:var(--ac);font-size:10px;letter-spacing:.16em}
+.sgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}.sgrid>div{border-top:1px solid #553824;padding:18px 8px 18px 0}.sgrid h4{font-size:16px}.sgrid p{color:#d2bba7;font-size:13px}
+#projects .spots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px calc(50% - 50vw) 34px;padding:0 28px}
+#projects .spots .banner{min-height:300px;height:300px;border:1px solid #70472d;border-radius:22px;overflow:hidden}
+#projects .spots .banner>img{opacity:.85;transition:transform .6s}
+#projects .spots .banner:hover>img{transform:scale(1.04)}
+#projects .spots .banner:before{background:linear-gradient(90deg,rgba(15,10,7,.85),rgba(15,10,7,.22))}
+#projects .spots .bn{padding:28px}.banner h3{font-size:clamp(1.8rem,3vw,2.6rem)}.banner .what{font-size:13px}.banner .line{font-size:11px;color:#e4cdb9}.bb{border-radius:24px;background:var(--ac);color:#21130b}.bb.ghost{border-radius:24px}
+#projects .wrap>h2{font-size:28px}
+.filters{gap:9px;border:0;padding:0;margin:20px 0 8px}.chip{border:1px solid #67432d;border-radius:24px;padding:7px 15px;color:#e7d5c5;font-size:12px}.chip.on{border:1px solid var(--ac);border-radius:24px;padding:7px 15px;background:var(--ac);color:#21130b}
+.count{font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;border:0}
+.grid .card{display:flex;flex-direction:column;gap:0;background:#211610;border:1px solid #543824;border-radius:16px;overflow:hidden;padding:0;transition:transform .2s,border-color .2s}
+.grid .card:hover{transform:translateY(-4px);border-color:var(--ac)}
+.grid .cimg img{aspect-ratio:16/10;filter:none}.grid .cbody{padding:14px;gap:8px}.grid .cbody h3{font-size:16px}.grid .cbody h3 a{color:var(--ink)}
+.grid .record-tag{font-size:9px}.grid .role{font-size:12px}.grid dl{display:none}.grid .more{margin-top:auto}
+.grid .badge{background:#1b100b;color:var(--ac)}
+#skills .used{color:var(--ac)}
+#tools table{background:#211610;border-radius:12px;overflow:hidden}#tools th,#tools td{border-color:#503522}#tools thead th,#tools tr:first-child th{background:#382317;color:#f0b77f}
+#freelance .bgrid{grid-template-columns:repeat(4,1fr);gap:12px}
+#freelance .bgrid>div{background:#211610;border:1px solid #543824;border-radius:12px;padding:16px}
+#freelance img{max-width:48%;height:auto;border-radius:12px;margin:10px 10px 10px 0}
+footer{background:#1b100b;border:0;padding:0}
+.contact-panel{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between;min-height:230px;margin:25px auto 0;padding:35px 40px;border:1px solid #70472d;border-radius:26px;background:radial-gradient(ellipse at 85% 70%,#63391f 0,transparent 40%),linear-gradient(110deg,#21140e,#2d1a10)}
+.contact-panel h2{font-size:34px;margin:6px 0}.contact-panel p:not(.section-code){font-size:14px;color:#e0c8b3}.contact-panel .hero-cta{margin-top:14px;background:var(--ac);color:#21130b}
+.footer-gecko{font-size:120px;transform:rotate(-18deg);filter:saturate(1.4);opacity:.85}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px;font-size:11px;color:var(--mute)}.footer-bottom .links{margin:0;gap:18px}.footer-bottom .links a{color:var(--mute);text-decoration:none;font-size:11px}
+.detail{background:#120c08}.dwrap{max-width:1240px}.side{background:#241811;border:1px solid #543824;border-radius:14px;padding:18px}.dcover{border-radius:12px}.tech{border-color:#543824}
+@media(max-width:900px){.bar{flex-wrap:wrap}.bar nav{gap:12px}.about-panel{grid-template-columns:1fr 1fr}.about-photo{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sgrid{grid-template-columns:repeat(2,1fr)}#projects .spots{grid-template-columns:1fr}.hero-gecko-section{height:500px}}
+@media(max-width:620px){.bar{padding:10px 16px}.bar nav{width:100%;justify-content:space-between;gap:7px}.bar nav a{font-size:11px}.bar nav a.btn{padding:7px 10px}#q{display:none}.wrap{padding:0 17px}.hero-gecko-section{height:510px}.hero-bg{object-position:62% center}.hero-shade{background:linear-gradient(90deg,rgba(20,12,8,.95),rgba(20,12,8,.68) 65%,rgba(20,12,8,.2))}.hero-content{padding:48px 20px}.hero-content h1{font-size:3.1rem}.about-panel{grid-template-columns:1fr;padding:24px 22px;border-radius:22px;gap:20px}.about-skills{border-left:0;border-top:1px solid #67432d;padding:18px 0 0}.about-meta{grid-template-columns:1fr;gap:10px;padding:18px 4px}.sgrid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:10px}.grid .cbody{padding:10px}.grid .cbody h3{font-size:14px}#projects .spots{padding:0 17px}.banner .bn{padding:18px}.banner .line{display:none}.contact-panel{padding:26px 22px;min-height:220px}.contact-panel h2{font-size:28px}.footer-gecko{font-size:70px}.footer-bottom{flex-direction:column;align-items:flex-start;gap:10px}.detail .dgrid{grid-template-columns:1fr}}
 </style></head><body>
-<div class="top"><div class="bar"><a class="logo" href="#top"><span>Pornphawit P.</span><small>GAME PRODUCTION / INDEX</small></a><input id="q" type="search" placeholder="Search projects, roles, workflows…" aria-label="Search projects"><nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Contact</a></nav></div></div>
-<main id="top"><section class="profile"><div class="wrap"><div class="pcard"><img src="https://framerusercontent.com/images/GnPyvo0OEUQJO8yvz5bIZXCjGo.jpeg" alt="Pornphawit"><div><p class="eyebrow">PERSONAL INDEX · GAME PRODUCTION · INTERNSHIP 2027</p><h1>Pornphawit Phueakphian</h1><p class="lead">A game development student at Silpakorn University looking for a game production or project coordination internship in 2027.</p><ul class="facts"><li><b>5</b> team projects</li><li><b>Scrum + Kanban</b> in practice</li><li><b>NSC</b> Development grant</li></ul><p>
-                I enjoy being part of a team and helping it work smoothly:
-                organising tasks, keeping departments on the same page and
-                solving problems as they appear.
-              </p><p>
-                Indie games first drew me in. At Silpakorn University I found
-                that coordinating people and workflows is what I enjoy most.
-              </p></div><img class="hero-gecko" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Leopardgecko_Sunny.jpg/960px-Leopardgecko_Sunny.jpg" alt="Leopard gecko, Eublepharis macularius"></div><div class="bgrid">
-<div>
-<b>Education</b>
-<p>
-                    Faculty of Information and Communication Technology, Silpakorn University
-B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 2027
-                  </p>
+<div class="top"><div class="bar"><a class="logo" href="#top"><span class="logo-mark">🦎</span><span>Pornphawit<span class="logo-dot">.</span></span></a><input id="q" type="search" placeholder="Search projects…" aria-label="Search projects"><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Let’s Connect ↗</a></nav></div></div>
+<main id="top"><section class="profile" id="about">
+<div class="hero-gecko-section">
+<img class="hero-bg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Leopardgecko_Sunny.jpg/960px-Leopardgecko_Sunny.jpg" alt="Leopard gecko">
+<div class="hero-shade"></div>
+<div class="wrap hero-content">
+<p class="eyebrow">GAME PRODUCTION · PROJECT COORDINATION</p>
+<h1>Turning plans<br>into <span>progress.</span></h1>
+<p class="hero-copy">I’m Pornphawit Phueakphian, a game development student at Silpakorn University, looking for a game production or project coordination internship in 2027.</p>
+<a class="hero-cta" href="#projects">Explore My Work <span>→</span></a>
+</div><span class="hero-orbit"></span><span class="hero-spark">✦</span>
 </div>
-<div>
-<b>Internship</b>
-<p>
-                    Available 2027 · 344+ hours · flexible duration · on-site or
-                    hybrid
-                  </p>
+<div class="wrap about-wrap">
+<div class="about-panel">
+<div class="about-copy">
+<p class="section-code">ABOUT ME / 01</p><h2>About <span>Me</span></h2>
+<p>I’m a game production enthusiast who enjoys organizing teams, solving problems, and turning ideas into real projects.</p>
+<p class="about-secondary">I enjoy keeping people aligned, following up on progress and helping teams work through production challenges.</p>
+<div class="about-facts"><span><b>5</b> Team projects</span><span><b>2027</b> Internship</span><span><b>344+</b> Hours available</span></div>
 </div>
-<div class="wide2">
-<b>What I want to learn</b>
-<p>
-                    How experienced production teams plan, communicate and
-                    handle real production challenges across departments.
-                  </p>
+<div class="about-skills"><div>▣ <span>Project Management</span></div><div>▤ <span>Communication</span></div><div>♧ <span>Teamwork</span></div><div>◎ <span>Problem Solving</span></div><div>◷ <span>Planning &amp; Tracking</span></div>
+<a href="#skills" class="about-link">More About Me →</a></div>
+<div class="about-photo"><img src="https://framerusercontent.com/images/GnPyvo0OEUQJO8yvz5bIZXCjGo.jpeg" alt="Pornphawit"></div>
 </div>
-
-
-</div></div></section>
+<div class="about-meta">
+<div><b>Education</b><p>Faculty of Information and Communication Technology, Silpakorn University · Game major · 2024–2027</p></div>
+<div><b>Internship</b><p>Available in 2027 · 344+ hours · On-site or hybrid</p></div>
+<div><b>Focus</b><p>Learning from experienced production teams and cross-department workflows.</p></div>
+</div>
+</div></section>
 <section id="skills"><div class="wrap"><p class="section-code">02 / CAPABILITIES</p><h2>Production capabilities</h2><p class="sub">Practical skills, with the projects where each one was applied.</p><div class="sgrid">
 <div>
 <h4>Project Planning &amp; Scheduling</h4>
@@ -382,16 +442,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 <a href="https://fastwork.co/user/stamp_ccc/sound-effect-13504918">Fastwork</a><a href="https://www.facebook.com/stamp.pornphawit.2025/">Facebook</a><a href="https://naruchas.framer.website/">Website</a>
 </p>
 </div></section></main>
-<footer id="contact"><div class="wrap"><p class="section-code">05 / CONTACT</p><h2>Contact</h2>
-
-<p>
-          Open to internship opportunities in game production and project
-          coordination.
-        </p>
-<p class="links">
-<a href="mailto:scgopen987@gmail.com">scgopen987@gmail.com</a><a href="https://line.me/ti/p/o9vmXprVu8">Line: stamp_ccc</a><a href="https://github.com/FrozenSz">GitHub</a>
-</p>
-</div></footer><section class="detail" id="thisorder"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
+<footer id="contact"><div class="wrap contact-panel"><div><p class="section-code">05 / CONTACT</p><h2>Let’s Work <span>Together</span></h2><p>I'm open for internships, freelance, or any game-related opportunities.</p><a class="hero-cta" href="mailto:scgopen987@gmail.com">Contact Me <span>→</span></a></div><div class="footer-gecko" aria-hidden="true">🦎</div></div><div class="wrap footer-bottom"><span>Pornphawit Phueakphian · Game Production Portfolio</span><span class="links"><a href="https://github.com/FrozenSz">GitHub</a><a href="https://line.me/ti/p/o9vmXprVu8">Line</a><a href="mailto:scgopen987@gmail.com">Email</a></span></div></footer><section class="detail" id="thisorder"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
 <p class="section-code">PROJECT RECORD / 01</p><div class="dhead"><div><h1>ThisOrder (Multiplayer)</h1><p class="what">A team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. Played over LAN with one host and several clients.</p></div><span class="badge solid">Most complete coordination example</span></div>
 <div class="dgrid"><div class="main"><img class="dcover" src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png" alt="ThisOrder (Multiplayer)">
 <h2>Production summary</h2><table class="spec"><tr><th>Method</th><td>Google Sheets as the main planner. Art team on a Kanban board where members pick tasks. Programming team on a Scrum-inspired routine with sprint planning and progress reviews.</td></tr><tr><th>Coordination</th><td>Full-team meeting every three days in the evening to review finished work, discuss ongoing tasks and plan next steps. Short morning meetings for programmers.</td></tr><tr><th>Challenge</th><td>As this was the team&#x27;s first project using Unreal Engine, multiple programmers frequently modified the same files, resulting in Git merge conflicts and overwritten work.</td></tr><tr><th>Action</th><td>Added daily task descriptions and the files each programmer would touch. Introduced focused morning meetings and moved the team from GitHub Desktop to Fork for clearer commit visibility.</td></tr><tr><th>Result</th><td>This helped reduce overlapping file changes and prevent work from being overwritten. The team delivered a playable LAN multiplayer demo, tested over Radmin VPN.</td></tr><tr><th>What I learned</th><td>Adapting each department’s workflow to its needs, and using better tools to make progress visible.</td></tr></table>
