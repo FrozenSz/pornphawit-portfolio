@@ -1,16 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
-<defs><pattern id="bodyspots" width="130" height="100" patternUnits="userSpaceOnUse"><g fill="#d2a06c" opacity=".48"><path d="M20 18q12-15 26-4t-2 25q-17 8-24-5Z"/><ellipse cx="83" cy="28" rx="8" ry="5" transform="rotate(28 83 28)"/><path d="M57 68q9-12 20-3t-1 19q-13 6-19-4Z"/></g></pattern></defs>
-<!-- A softly shaded, natural leopard gecko silhouette -->
-<g opacity=".24" transform="translate(980 510) rotate(-13)">
- <path d="M-120 18C-250 5-350-48-455-22C-535-2-590 65-660 42C-700 29-721 1-744-24C-712 39-680 91-620 100C-530 117-470 53-397 39C-300 21-225 74-130 78Z" fill="#bd8d5b"/>
- <path d="M-140-4C-102-77-27-105 61-82C126-65 164-28 178 10C197 60 152 107 74 115C-10 124-106 83-143 38Z" fill="#c99b68"/>
- <path d="M95-42C153-105 222-122 267-95C306-71 301-24 263 2C225 27 169 18 139 50L105 35Z" fill="#c99b68"/>
- <path d="M-77-35Q-150-102-225-117L-268-153Q-244-104-219-75L-166-13Z" fill="#bd8d5b"/>
- <path d="M-72 48Q-152 103-202 158L-253 177Q-225 124-198 91L-133 29Z" fill="#bd8d5b"/>
- <path d="M90-37Q150-102 211-132L253-163Q239-113 209-83L143-12Z" fill="#bd8d5b"/>
- <path d="M112 56Q178 105 229 153L279 172Q257 125 220 92L148 31Z" fill="#bd8d5b"/>
- <path d="M-140 18C-250 5-350-48-455-22C-535-2-590 65-660 42C-700 29-721 1-744-24C-712 39-680 91-620 100C-530 117-470 53-397 39C-300 21-225 74-130 78Z" fill="none" stroke="#e1bd91" stroke-width="3" opacity=".25"/>
- <path d="M-130-5C-35-75 76-65 148-9C190 27 148 88 74 93C-8 98-89 62-130-5Z" fill="url(#bodyspots)"/>
- <circle cx="270" cy="-62" r="7" fill="#34251a"/><circle cx="273" cy="-64" r="2.5" fill="#e7c99f"/>
-</g>
+<defs>
+ <pattern id="markings" width="150" height="120" patternUnits="userSpaceOnUse"><g fill="#d3a071" opacity=".46"><path d="M20 17Q33-1 49 11Q64 24 51 42Q34 55 20 40Q10 30 20 17Z"/><ellipse cx="105" cy="31" rx="9" ry="6" transform="rotate(25 105 31)"/><path d="M73 76Q84 62 98 73Q110 85 98 99Q83 109 72 96Q65 87 73 76Z"/></g></pattern>
+ <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b47b4d" stop-opacity=".22"/><stop offset="1" stop-color="#6f482e" stop-opacity=".02"/></linearGradient>
+</defs>
+<path d="M-80 140C180 40 350 75 520 180S820 290 1010 190S1380 70 1600 170S1850 250 2020 150" fill="none" stroke="url(#fade)" stroke-width="170"/>
+<path d="M-80 140C180 40 350 75 520 180S820 290 1010 190S1380 70 1600 170S1850 250 2020 150" fill="none" stroke="url(#markings)" stroke-width="145" opacity=".55"/>
+<path d="M-100 920C140 790 340 810 540 900S900 1050 1110 930S1490 790 1700 900S1910 1000 2040 900" fill="none" stroke="url(#fade)" stroke-width="180"/>
+<path d="M-100 920C140 790 340 810 540 900S900 1050 1110 930S1490 790 1700 900S1910 1000 2040 900" fill="none" stroke="url(#markings)" stroke-width="150" opacity=".48"/>
 </svg>
