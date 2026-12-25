@@ -334,8 +334,40 @@ section:not(.profile){padding:64px 0}
  #projects .grid .cbody h3{font-size:14px}
 }
 
+
+/* FINAL POLISH — replace reptile emoji with user-replaceable image slots;
+   align the page background with the approved warm charcoal editorial concept. */
+.logo{gap:11px}
+.logo-image-placeholder{
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+  width:34px;height:34px;border:1px dashed rgba(243,154,69,.7);
+  background:#211c17;color:#c9a17f;border-radius:3px;
+}
+.logo-image-placeholder span{font-size:7px;letter-spacing:.12em;font-weight:600}
+.footer-image-placeholder{
+  width:clamp(82px,9vw,118px);height:clamp(82px,9vw,118px);
+  display:flex;align-items:center;justify-content:center;flex:none;
+  border:1px dashed rgba(243,154,69,.55);background:#211c17;color:#b99575;
+  border-radius:3px;
+}
+.footer-image-placeholder span{font-size:9px;letter-spacing:.16em}
+body{background:#171411;color:#f3e9df}
+.top{background:rgba(23,20,17,.96);border-color:#3d332a}
+.hero-gecko-section{background:#191613}
+.hero-image-placeholder{background:#211c17;border-color:rgba(243,154,69,.48)}
+.about-panel{background:#211c17;border-color:#514132;box-shadow:0 16px 42px #08070544}
+.about-facts span,.about-skills{border-color:#514132}
+.about-photo:before,.about-photo:after{background:#2b241d;border-color:#e8d9c8}
+section:not(.profile){background:transparent}
+.grid .card,#tools table,#freelance .bgrid>div,.side{background:#211c17;border-color:#45392e}
+.filters .chip{border-color:#514234}
+.contact-panel{background:#211c17;border-color:#5b4634}
+footer{background:#171411}
+.detail{background:#14110e}
+@media(max-width:620px){.logo-image-placeholder{width:30px;height:30px}.footer-image-placeholder{width:72px;height:72px}}
+
 </style></head><body>
-<div class="top"><div class="bar"><a class="logo" href="#top"><span class="logo-mark">🦎</span><span>Pornphawit<span class="logo-dot">.</span></span></a><input id="q" type="search" placeholder="Search projects…" aria-label="Search projects"><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Let’s Connect ↗</a></nav></div></div>
+<div class="top"><div class="bar"><a class="logo" href="#top"><span class="logo-image-placeholder" role="img" aria-label="Logo image placeholder"><span>LOGO</span></span><span>Pornphawit<span class="logo-dot">.</span></span></a><input id="q" type="search" placeholder="Search projects…" aria-label="Search projects"><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Let’s Connect ↗</a></nav></div></div>
 <main id="top"><section class="profile" id="about">
 <div class="hero-gecko-section">
 <div class="hero-image-placeholder" role="img" aria-label="Placeholder for a Leopard Gecko hero photograph"><span class="placeholder-index">01 / HERO IMAGE</span><strong>LEOPARD<br>GECKO</strong><small>IMAGE PLACEHOLDER · REPLACE WITH YOUR PHOTO</small></div>
@@ -553,7 +585,7 @@ section:not(.profile){padding:64px 0}
 <a href="https://fastwork.co/user/stamp_ccc/sound-effect-13504918">Fastwork</a><a href="https://www.facebook.com/stamp.pornphawit.2025/">Facebook</a><a href="https://naruchas.framer.website/">Website</a>
 </p>
 </div></section></main>
-<footer id="contact"><div class="wrap contact-panel"><div><p class="section-code">05 / CONTACT</p><h2>Let’s Work <span>Together</span></h2><p>I'm open for internships, freelance, or any game-related opportunities.</p><a class="hero-cta" href="mailto:scgopen987@gmail.com">Contact Me <span>→</span></a></div><div class="footer-gecko" aria-hidden="true">🦎</div></div><div class="wrap footer-bottom"><span>Pornphawit Phueakphian · Game Production Portfolio</span><span class="links"><a href="https://github.com/FrozenSz">GitHub</a><a href="https://line.me/ti/p/o9vmXprVu8">Line</a><a href="mailto:scgopen987@gmail.com">Email</a></span></div></footer><section class="detail" id="thisorder"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
+<footer id="contact"><div class="wrap contact-panel"><div><p class="section-code">05 / CONTACT</p><h2>Let’s Work <span>Together</span></h2><p>I'm open for internships, freelance, or any game-related opportunities.</p><a class="hero-cta" href="mailto:scgopen987@gmail.com">Contact Me <span>→</span></a></div><div class="footer-image-placeholder" role="img" aria-label="Footer image placeholder"><span>IMAGE</span></div></div><div class="wrap footer-bottom"><span>Pornphawit Phueakphian · Game Production Portfolio</span><span class="links"><a href="https://github.com/FrozenSz">GitHub</a><a href="https://line.me/ti/p/o9vmXprVu8">Line</a><a href="mailto:scgopen987@gmail.com">Email</a></span></div></footer><section class="detail" id="thisorder"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
 <p class="section-code">PROJECT RECORD / 01</p><div class="dhead"><div><h1>ThisOrder (Multiplayer)</h1><p class="what">A team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. Played over LAN with one host and several clients.</p></div><span class="badge solid">Most complete coordination example</span></div>
 <div class="dgrid"><div class="main"><img class="dcover" src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png" alt="ThisOrder (Multiplayer)">
 <h2>Production summary</h2><table class="spec"><tr><th>Method</th><td>Google Sheets as the main planner. Art team on a Kanban board where members pick tasks. Programming team on a Scrum-inspired routine with sprint planning and progress reviews.</td></tr><tr><th>Coordination</th><td>Full-team meeting every three days in the evening to review finished work, discuss ongoing tasks and plan next steps. Short morning meetings for programmers.</td></tr><tr><th>Challenge</th><td>As this was the team&#x27;s first project using Unreal Engine, multiple programmers frequently modified the same files, resulting in Git merge conflicts and overwritten work.</td></tr><tr><th>Action</th><td>Added daily task descriptions and the files each programmer would touch. Introduced focused morning meetings and moved the team from GitHub Desktop to Fork for clearer commit visibility.</td></tr><tr><th>Result</th><td>This helped reduce overlapping file changes and prevent work from being overwritten. The team delivered a playable LAN multiplayer demo, tested over Radmin VPN.</td></tr><tr><th>What I learned</th><td>Adapting each department’s workflow to its needs, and using better tools to make progress visible.</td></tr></table>
