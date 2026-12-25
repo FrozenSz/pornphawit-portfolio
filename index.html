@@ -3294,6 +3294,41 @@
         }
       }
 
+
+      /* PROJECT DETAIL BACKGROUNDS — softly tinted by each game's own cover art */
+      .detail {
+        isolation: isolate;
+        background: #100c09;
+      }
+      .detail::before {
+        content: "";
+        position: fixed;
+        inset: -6%;
+        z-index: 0;
+        pointer-events: none;
+        background-image: var(--detail-art, none);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        filter: blur(58px) brightness(.34) saturate(1.25);
+        opacity: .62;
+        transform: scale(1.08);
+        transition: opacity .35s ease;
+      }
+      .detail::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+        background:
+          radial-gradient(ellipse at 78% 18%, rgba(18, 13, 10, .28), transparent 58%),
+          linear-gradient(180deg, rgba(16, 12, 9, .76), rgba(16, 12, 9, .91));
+      }
+      .detail .dwrap {
+        position: relative;
+        z-index: 1;
+      }
     </style>
   </head>
   <body>
@@ -4912,6 +4947,20 @@
         var sort = document.getElementById("sort");
         var count = document.getElementById("count");
         var empty = document.getElementById("empty");
+
+        // Use each project's own cover art as a subdued, blurred background tint.
+        document.querySelectorAll(".detail").forEach(function (section) {
+          var cover = section.querySelector(".dcover");
+          if (!cover) return;
+          var source = cover.getAttribute("src");
+          if (source) {
+            section.style.setProperty(
+              "--detail-art",
+              'url("' + source.replace(/"/g, "") + '")',
+            );
+          }
+        });
+
         var activeFilter = "all";
         var searchTerm = "";
 
