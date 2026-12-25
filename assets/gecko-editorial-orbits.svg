@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
-<!-- Natural stone strata and small dryland plants; no technical or sci-fi motifs -->
-<g fill="none" stroke="#a7835e" stroke-width="3" opacity=".22">
- <path d="M-80 230Q140 130 330 210T720 190"/><path d="M-70 265Q150 165 340 245T730 225" stroke-width="1.5"/>
- <path d="M1190 910Q1400 790 1580 865T2000 820"/><path d="M1180 950Q1400 830 1590 905T2010 860" stroke-width="1.5"/>
- <path d="M80 760Q190 690 300 740T520 730"/><path d="M1450 300Q1580 230 1710 280T1940 265"/>
+<!-- Organic sandstone strata, like layered desert rock -->
+<g fill="none" stroke="#bd8b5d" opacity=".2">
+ <path d="M-100 330Q160 190 380 260T800 280T1190 210T1600 260T2020 190" stroke-width="26"/>
+ <path d="M-100 375Q160 235 380 305T800 325T1190 255T1600 305T2020 235" stroke-width="2"/>
+ <path d="M-120 790Q120 650 340 720T760 740T1150 670T1560 720T2020 650" stroke-width="20"/>
+ <path d="M-120 830Q120 690 340 760T760 780T1150 710T1560 760T2020 690" stroke-width="2"/>
 </g>
-<g fill="#8c704f" opacity=".2">
- <path d="M180 620q-20-60 2-112q6 54 20 76q-3-56 22-92q-10 58-2 92q19-38 54-53q-39 38-45 75q-9 31-51 14Z"/>
- <path d="M1660 500q-18-58 4-108q5 50 18 72q-2-54 23-87q-10 54-2 88q18-36 50-50q-36 36-42 70q-9 29-51 15Z"/>
- <path d="M920 960q-16-48 4-88q4 42 15 59q-1-44 19-70q-8 44-1 72q15-29 40-40q-29 29-34 57q-8 24-43 10Z"/>
-</g>
-<g fill="#c29b70" opacity=".2"><ellipse cx="470" cy="470" rx="18" ry="9" transform="rotate(-24 470 470)"/><ellipse cx="510" cy="500" rx="10" ry="6"/><ellipse cx="1390" cy="640" rx="18" ry="9" transform="rotate(22 1390 640)"/><ellipse cx="1430" cy="670" rx="10" ry="6"/></g>
+<g fill="#b98250" opacity=".19"><ellipse cx="240" cy="580" rx="24" ry="11" transform="rotate(-18 240 580)"/><ellipse cx="290" cy="615" rx="10" ry="6"/><ellipse cx="1510" cy="440" rx="24" ry="11" transform="rotate(20 1510 440)"/><ellipse cx="1560" cy="470" rx="10" ry="6"/><ellipse cx="980" cy="520" rx="16" ry="8"/></g>
 </svg>
