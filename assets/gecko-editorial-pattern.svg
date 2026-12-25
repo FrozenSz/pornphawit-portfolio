@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <pattern id="spots" width="88" height="72" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+  <ellipse cx="18" cy="17" rx="16" ry="12" fill="#d18a50" opacity=".25"/><ellipse cx="62" cy="49" rx="12" ry="9" fill="#d18a50" opacity=".19"/>
+ </pattern>
+ <pattern id="fine" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#f2c18d" stroke-opacity=".06" stroke-width="1"/></pattern>
+ <linearGradient id="wave" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#9e5528" stop-opacity=".34"/><stop offset=".52" stop-color="#6b371c" stop-opacity=".12"/><stop offset="1" stop-color="#d17a36" stop-opacity=".3"/></linearGradient>
+</defs>
+<path d="M0 0H760C640 70 580 105 420 135S160 190 0 315Z" fill="url(#wave)"/>
+<path d="M0 0H760C640 70 580 105 420 135S160 190 0 315Z" fill="url(#spots)" opacity=".7"/>
+<path d="M0 0H760C640 70 580 105 420 135S160 190 0 315Z" fill="none" stroke="#c8793b" stroke-width="5" opacity=".65"/>
+<path d="M1920 1080H1120C1240 1000 1320 940 1480 900S1760 820 1920 700Z" fill="url(#wave)"/>
+<path d="M1920 1080H1120C1240 1000 1320 940 1480 900S1760 820 1920 700Z" fill="url(#spots)" opacity=".65"/>
+<path d="M1920 1080H1120C1240 1000 1320 940 1480 900S1760 820 1920 700Z" fill="none" stroke="#c8793b" stroke-width="5" opacity=".65"/>
+<path d="M0 380C110 330 210 340 240 420S160 520 0 570Z" fill="#9b5a32" opacity=".12"/>
+<path d="M1600 0C1710 30 1810 130 1920 220V0Z" fill="#b36b3d" opacity=".12"/>
+<circle cx="1800" cy="220" r="230" fill="none" stroke="#b66b36" stroke-width="2" opacity=".38"/>
+<circle cx="140" cy="830" r="190" fill="none" stroke="#b66b36" stroke-width="2" opacity=".32"/>
+<path d="M0 0H1920V1080H0Z" fill="url(#fine)" opacity=".45"/>
+<g fill="#c77a40" opacity=".68">
+ <path d="M180 255c-7-26-7-37 0-58 7 21 7 32 0 58Zm-30-28c22-7 36-7 59 0-23 7-37 7-59 0Z"/>
+ <path d="M1740 345c-5-18-5-27 0-42 5 15 5 24 0 42Zm-22-21c16-5 26-5 43 0-17 5-27 5-43 0Z"/>
+ <path d="M450 880c-5-18-5-27 0-42 5 15 5 24 0 42Zm-22-21c16-5 26-5 43 0-17 5-27 5-43 0Z"/>
+</g>
+<g fill="#b97849" opacity=".14">
+ <path d="M1320 100c35-25 66-22 84 5 16 24 9 44-14 52-16 6-29-1-43 8-13 9-24 4-30-9-7-15-19-18-35-16-22 3-32-11-22-28 11-19 33-23 60-12Z"/>
+ <path d="M130 720c35-25 66-22 84 5 16 24 9 44-14 52-16 6-29-1-43 8-13 9-24 4-30-9-7-15-19-18-35-16-22 3-32-11-22-28 11-19 33-23 60-12Z"/>
+</g>
+</svg>
