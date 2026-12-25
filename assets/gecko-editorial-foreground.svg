@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
-<defs><linearGradient id="tail" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c99a69" stop-opacity=".3"/><stop offset="1" stop-color="#8b603c" stop-opacity=".08"/></linearGradient></defs>
-<!-- Organic tapered gecko tails framing the page, with natural irregular spots -->
-<path d="M-120 30C80 60 180 160 225 285S280 495 410 535S620 520 735 385" fill="none" stroke="url(#tail)" stroke-width="92" stroke-linecap="round"/>
-<path d="M-120 30C80 60 180 160 225 285S280 495 410 535S620 520 735 385" fill="none" stroke="#d6b18a" stroke-opacity=".22" stroke-width="2"/>
-<path d="M2040 1050C1840 1015 1740 910 1695 785S1630 575 1500 540S1290 565 1175 705" fill="none" stroke="url(#tail)" stroke-width="92" stroke-linecap="round"/>
-<g fill="#39271a" opacity=".24">
- <ellipse cx="75" cy="95" rx="13" ry="8" transform="rotate(24 75 95)"/><ellipse cx="145" cy="175" rx="10" ry="7" transform="rotate(32 145 175)"/><ellipse cx="205" cy="275" rx="14" ry="9" transform="rotate(55 205 275)"/><ellipse cx="275" cy="390" rx="11" ry="8" transform="rotate(55 275 390)"/><ellipse cx="390" cy="490" rx="13" ry="8" transform="rotate(10 390 490)"/><ellipse cx="500" cy="500" rx="10" ry="7"/>
- <ellipse cx="1840" cy="1000" rx="13" ry="8" transform="rotate(24 1840 1000)"/><ellipse cx="1770" cy="920" rx="10" ry="7" transform="rotate(32 1770 920)"/><ellipse cx="1710" cy="820" rx="14" ry="9" transform="rotate(55 1710 820)"/><ellipse cx="1640" cy="705" rx="11" ry="8" transform="rotate(55 1640 705)"/><ellipse cx="1525" cy="605" rx="13" ry="8" transform="rotate(10 1525 605)"/><ellipse cx="1415" cy="595" rx="10" ry="7"/>
-</g>
-<g fill="#c89c6c" opacity=".23"><circle cx="110" cy="300" r="5"/><circle cx="340" cy="570" r="4"/><circle cx="1810" cy="770" r="5"/><circle cx="1580" cy="520" r="4"/></g>
+<defs>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d49b68" stop-opacity=".26"/><stop offset=".55" stop-color="#a66c40" stop-opacity=".08"/><stop offset="1" stop-color="#704629" stop-opacity=".2"/></linearGradient>
+ <pattern id="flecks" width="90" height="74" patternUnits="userSpaceOnUse"><g fill="#d2a071" opacity=".48"><ellipse cx="15" cy="17" rx="6" ry="4"/><path d="M48 9q8-10 17-2t-1 15q-10 5-16-3Z"/><ellipse cx="65" cy="54" rx="8" ry="5" transform="rotate(-20 65 54)"/></g></pattern>
+</defs>
+<path d="M-130 90C70 30 190 120 260 270S340 500 520 560S730 590 830 510" fill="none" stroke="url(#edge)" stroke-width="145"/>
+<path d="M-130 90C70 30 190 120 260 270S340 500 520 560S730 590 830 510" fill="none" stroke="url(#flecks)" stroke-width="138" opacity=".62"/>
+<path d="M2050 990C1840 1050 1720 960 1650 810S1570 580 1390 520S1180 490 1080 570" fill="none" stroke="url(#edge)" stroke-width="145"/>
+<path d="M2050 990C1840 1050 1720 960 1650 810S1570 580 1390 520S1180 490 1080 570" fill="none" stroke="url(#flecks)" stroke-width="138" opacity=".58"/>
 </svg>
