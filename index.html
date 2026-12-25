@@ -435,25 +435,22 @@ footer{
 }
 
 
-/* Natural Leopard Gecko habitat parallax */
+/* Original approved Gecko Editorial background */
 html{background:#171411}
-body{background:#21180f url("assets/gecko-editorial-base.svg") center center / cover fixed no-repeat;isolation:isolate}
+body{
+  background-color:#171411;
+  background-image:url("assets/gecko-editorial-pattern.svg"),url("assets/gecko-editorial-base.svg");
+  background-position:top center,center center;
+  background-size:100% 1080px,cover;
+  background-repeat:repeat-y,no-repeat;
+  background-attachment:scroll,fixed;
+  background-blend-mode:normal,normal;
+}
 body:before,body:after{content:none!important;display:none!important}
-body > :not(.parallax-layer){position:relative;z-index:1}
-body > .top{position:sticky;top:0;z-index:10}
-.parallax-layer{position:fixed;inset:-18vh 0;z-index:0;pointer-events:none;background-position:center top;background-repeat:repeat-y;will-change:transform;transform:translate3d(0,0,0)}
-.parallax-pattern{background-image:url("assets/gecko-editorial-pattern.svg");background-size:100% 1250px;opacity:.72;mix-blend-mode:screen}
-.parallax-mid{background-image:url("assets/gecko-editorial-mid.svg");background-size:100% 1120px;opacity:.82;mix-blend-mode:normal}
-.parallax-orbits{background-image:url("assets/gecko-editorial-orbits.svg");background-size:100% 980px;opacity:.78}
-.parallax-front{background-image:url("assets/gecko-editorial-foreground.svg");background-size:100% 880px;opacity:.68}
-@media(max-width:700px){body{background-attachment:scroll}.parallax-layer{inset:-10vh 0;opacity:.78}}
-@media(prefers-reduced-motion:reduce){.parallax-layer{transform:none!important;will-change:auto}}
-
+@media(max-width:700px){
+  body{background-size:100% 760px,cover;background-attachment:scroll,scroll}
+}
 </style></head><body>
-<div class="parallax-layer parallax-pattern" data-depth="0.07" aria-hidden="true"></div>
-<div class="parallax-layer parallax-mid" data-depth="0.18" aria-hidden="true"></div>
-<div class="parallax-layer parallax-orbits" data-depth="0.36" aria-hidden="true"></div>
-<div class="parallax-layer parallax-front" data-depth="0.58" aria-hidden="true"></div>
 <div class="top"><div class="bar"><a class="logo" href="#top"><span class="logo-image-placeholder" role="img" aria-label="Logo image placeholder"><span>LOGO</span></span><span>Pornphawit<span class="logo-dot">.</span></span></a><input id="q" type="search" placeholder="Search projects…" aria-label="Search projects"><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Let’s Connect ↗</a></nav></div></div>
 <main id="top"><section class="profile" id="about">
 <div class="hero-gecko-section">
@@ -1181,21 +1178,5 @@ body > .top{position:sticky;top:0;z-index:10}
   })();
 })();
 </script><!-- gecko-editorial-pages-refresh-2026-12-25 -->
-<script>
-(function(){
- var layers=Array.prototype.slice.call(document.querySelectorAll(".parallax-layer[data-depth]"));
- if(!layers.length||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
- var ticking=false;
- function update(){
-   var y=window.scrollY||window.pageYOffset||0;
-   layers.forEach(function(layer){
-     var depth=parseFloat(layer.getAttribute("data-depth"))||0;
-     layer.style.transform="translate3d(0,"+(-y*depth)+"px,0)";
-   });
-   ticking=false;
- }
- window.addEventListener("scroll",function(){if(!ticking){window.requestAnimationFrame(update);ticking=true;}},{passive:true});
- update();
-})();
-</script>
+
 </body></html>
