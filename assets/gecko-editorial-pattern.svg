@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<defs>
+ <pattern id="scales" width="84" height="66" patternUnits="userSpaceOnUse">
+  <g fill="none" stroke="#d1a276" stroke-width="1.1" opacity=".17">
+   <path d="M4 19Q13 4 26 13Q38 22 27 35Q15 44 5 32Z"/><path d="M48 4Q60-5 72 7Q82 19 70 29Q57 37 47 24Z"/><path d="M29 49Q39 36 51 46Q62 57 50 67Q37 75 28 62Z"/>
+  </g>
+ </pattern>
+ <pattern id="spots" width="210" height="170" patternUnits="userSpaceOnUse">
+  <g fill="#c58b55" opacity=".38"><path d="M17 24Q31 3 50 13Q70 23 61 44Q50 65 28 55Q9 46 17 24Z"/><ellipse cx="115" cy="32" rx="14" ry="9" transform="rotate(-25 115 32)"/><path d="M147 87Q160 67 180 79Q196 91 184 111Q169 129 151 114Q137 102 147 87Z"/><ellipse cx="66" cy="133" rx="10" ry="7" transform="rotate(18 66 133)"/><circle cx="111" cy="105" r="5"/></g>
+ </pattern>
+</defs>
+<path d="M0 0H760Q600 110 440 160T0 330Z" fill="url(#scales)" opacity=".9"/>
+<path d="M0 0H760Q600 110 440 160T0 330Z" fill="url(#spots)" opacity=".8"/>
+<path d="M1920 1080H1110Q1290 970 1470 930T1920 690Z" fill="url(#scales)" opacity=".75"/>
+<path d="M1920 1080H1110Q1290 970 1470 930T1920 690Z" fill="url(#spots)" opacity=".78"/>
+</svg>

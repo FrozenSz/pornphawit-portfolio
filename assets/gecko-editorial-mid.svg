@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<defs>
+ <pattern id="markings" width="150" height="120" patternUnits="userSpaceOnUse"><g fill="#d3a071" opacity=".46"><path d="M20 17Q33-1 49 11Q64 24 51 42Q34 55 20 40Q10 30 20 17Z"/><ellipse cx="105" cy="31" rx="9" ry="6" transform="rotate(25 105 31)"/><path d="M73 76Q84 62 98 73Q110 85 98 99Q83 109 72 96Q65 87 73 76Z"/></g></pattern>
+ <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b47b4d" stop-opacity=".22"/><stop offset="1" stop-color="#6f482e" stop-opacity=".02"/></linearGradient>
+</defs>
+<path d="M-80 140C180 40 350 75 520 180S820 290 1010 190S1380 70 1600 170S1850 250 2020 150" fill="none" stroke="url(#fade)" stroke-width="170"/>
+<path d="M-80 140C180 40 350 75 520 180S820 290 1010 190S1380 70 1600 170S1850 250 2020 150" fill="none" stroke="url(#markings)" stroke-width="145" opacity=".55"/>
+<path d="M-100 920C140 790 340 810 540 900S900 1050 1110 930S1490 790 1700 900S1910 1000 2040 900" fill="none" stroke="url(#fade)" stroke-width="180"/>
+<path d="M-100 920C140 790 340 810 540 900S900 1050 1110 930S1490 790 1700 900S1910 1000 2040 900" fill="none" stroke="url(#markings)" stroke-width="150" opacity=".48"/>
+</svg>

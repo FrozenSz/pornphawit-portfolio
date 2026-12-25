@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<defs>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d49b68" stop-opacity=".26"/><stop offset=".55" stop-color="#a66c40" stop-opacity=".08"/><stop offset="1" stop-color="#704629" stop-opacity=".2"/></linearGradient>
+ <pattern id="flecks" width="90" height="74" patternUnits="userSpaceOnUse"><g fill="#d2a071" opacity=".48"><ellipse cx="15" cy="17" rx="6" ry="4"/><path d="M48 9q8-10 17-2t-1 15q-10 5-16-3Z"/><ellipse cx="65" cy="54" rx="8" ry="5" transform="rotate(-20 65 54)"/></g></pattern>
+</defs>
+<path d="M-130 90C70 30 190 120 260 270S340 500 520 560S730 590 830 510" fill="none" stroke="url(#edge)" stroke-width="145"/>
+<path d="M-130 90C70 30 190 120 260 270S340 500 520 560S730 590 830 510" fill="none" stroke="url(#flecks)" stroke-width="138" opacity=".62"/>
+<path d="M2050 990C1840 1050 1720 960 1650 810S1570 580 1390 520S1180 490 1080 570" fill="none" stroke="url(#edge)" stroke-width="145"/>
+<path d="M2050 990C1840 1050 1720 960 1650 810S1570 580 1390 520S1180 490 1080 570" fill="none" stroke="url(#flecks)" stroke-width="138" opacity=".58"/>
+</svg>

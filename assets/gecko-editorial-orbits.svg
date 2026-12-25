@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<!-- Organic sandstone strata, like layered desert rock -->
+<g fill="none" stroke="#bd8b5d" opacity=".2">
+ <path d="M-100 330Q160 190 380 260T800 280T1190 210T1600 260T2020 190" stroke-width="26"/>
+ <path d="M-100 375Q160 235 380 305T800 325T1190 255T1600 305T2020 235" stroke-width="2"/>
+ <path d="M-120 790Q120 650 340 720T760 740T1150 670T1560 720T2020 650" stroke-width="20"/>
+ <path d="M-120 830Q120 690 340 760T760 780T1150 710T1560 760T2020 690" stroke-width="2"/>
+</g>
+<g fill="#b98250" opacity=".19"><ellipse cx="240" cy="580" rx="24" ry="11" transform="rotate(-18 240 580)"/><ellipse cx="290" cy="615" rx="10" ry="6"/><ellipse cx="1510" cy="440" rx="24" ry="11" transform="rotate(20 1510 440)"/><ellipse cx="1560" cy="470" rx="10" ry="6"/><ellipse cx="980" cy="520" rx="16" ry="8"/></g>
+</svg>
