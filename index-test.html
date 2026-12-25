@@ -5260,6 +5260,147 @@
       .spec th { background: #606c38; }
       .side .btn { color: #283618 !important; }
 
+    
+      /* NATURAL ZOO — complete pass for every themed section */
+      :root {
+        --bg:#283618 !important;
+        --card:#354326 !important;
+        --line:#606c38 !important;
+        --ink:#fefae0 !important;
+        --mute:#d9d6b8 !important;
+        --ac:#dda15e !important;
+        --habitat:#606c38 !important;
+        --leaf:#606c38 !important;
+        --bark:#bc6c25 !important;
+      }
+      body { background:#202b16 !important; color:#fefae0 !important; }
+      .top, footer { background:rgba(32,43,22,.98) !important; border-color:#606c38 !important; }
+      .logo, nav a:not(.btn) { color:#fefae0 !important; }
+      .logo::before {
+        border-color:#dda15e !important;
+        background:
+          radial-gradient(ellipse at 36% 34%,#dda15e 0 9%,transparent 11%),
+          radial-gradient(ellipse at 68% 66%,rgba(96,108,56,.95) 0 10%,transparent 12%),
+          radial-gradient(ellipse at 50% 50%,rgba(221,161,94,.22),transparent 68%) !important;
+      }
+      nav .btn,.hero-cta,.btn,.chip.on,.badge.solid {
+        background:#dda15e !important; border-color:#dda15e !important; color:#283618 !important;
+      }
+
+      /* Hero */
+      .profile { background:#202b16 !important; }
+      .hero-gecko-section {
+        background:
+          radial-gradient(ellipse at 78% 42%,rgba(221,161,94,.16),transparent 32%),
+          radial-gradient(ellipse at 9% 0%,rgba(96,108,56,.42),transparent 40%),
+          radial-gradient(ellipse at 88% 100%,rgba(40,54,24,.8),transparent 42%),
+          linear-gradient(120deg,#182414 0%,#303e20 48%,#202b16 100%) !important;
+        border-bottom:1px solid rgba(221,161,94,.34) !important;
+        color:#fefae0 !important;
+      }
+      .hero-gecko-section::before { color:rgba(254,250,224,.055) !important; }
+      .hero-gecko-section::after { color:rgba(221,161,94,.72) !important; }
+      .hero-gecko-section .hero-content .eyebrow { color:#dda15e !important; }
+      .hero-content h1 { color:#fefae0 !important; }
+      .hero-content h1 span { color:#dda15e !important; }
+      .hero-copy { color:#e9e5c9 !important; }
+      .hero-note,.hero-index { color:rgba(254,250,224,.68) !important; }
+      .hero-orbit {
+        border-color:rgba(221,161,94,.24) !important;
+        box-shadow:0 0 0 44px rgba(96,108,56,.07),0 0 0 90px rgba(221,161,94,.025) !important;
+      }
+      .hero-image-placeholder::before {
+        background:radial-gradient(ellipse at 58% 62%,rgba(221,161,94,.18),transparent 58%) !important;
+      }
+      .hero-gecko-image { filter:drop-shadow(0 35px 60px rgba(0,0,0,.58)) saturate(1.02) contrast(1.03) !important; }
+      .hero-cta { box-shadow:0 8px 26px rgba(0,0,0,.18) !important; }
+      .hero-cta span { color:#283618 !important; }
+
+      /* About */
+      .about-wrap { background:transparent !important; }
+      .about-panel {
+        border:1px solid rgba(221,161,94,.34) !important;
+        background:linear-gradient(105deg,rgba(53,67,38,.98),rgba(40,54,24,.98)),#354326 !important;
+        box-shadow:0 24px 65px rgba(0,0,0,.24) !important;
+        color:#fefae0 !important;
+      }
+      .about-panel::before { border-color:rgba(221,161,94,.18) !important; }
+      .about-panel::after { color:rgba(221,161,94,.42) !important; }
+      .about-copy,.about-copy p,.about-secondary { color:#e9e5c9 !important; }
+      .about-copy h2 { color:#fefae0 !important; }
+      .about-copy h2 span,.about-facts b { color:#dda15e !important; }
+      .about-facts span { color:#fefae0 !important; border-color:rgba(221,161,94,.45) !important; }
+      .about-skills > div { border-color:rgba(221,161,94,.2) !important; }
+      .about-meta > div {
+        background:#354326 !important;
+        border-color:#606c38 !important;
+        color:#fefae0 !important;
+      }
+      .about-meta b { color:#dda15e !important; }
+      .about-meta p { color:#d9d6b8 !important; }
+
+      /* Remaining sections, cards, labels, detail pages and footer */
+      main > section:not(.profile) { color:#fefae0 !important; }
+      main > section:not(.profile)::before {
+        background-image:
+          radial-gradient(ellipse 160px 90px at 8% 8%,rgba(96,108,56,.20),transparent 72%),
+          radial-gradient(ellipse 190px 110px at 94% 88%,rgba(221,161,94,.13),transparent 72%),
+          repeating-linear-gradient(118deg,transparent 0 47px,rgba(221,161,94,.018) 48px,transparent 49px 96px) !important;
+      }
+      main > section:not(.profile) h2 { color:#fefae0 !important; }
+      main > section:not(.profile) h2::after { background:#dda15e !important; }
+      #skills,#projects,#tools,#freelance {
+        background-color:#283618 !important;
+        background-image:
+          radial-gradient(ellipse at 82% 12%,rgba(96,108,56,.30),transparent 42%),
+          linear-gradient(145deg,#283618,#202b16) !important;
+      }
+      .card,.pcard,.side,.tech,.bgrid > div,.sgrid > div,
+      .project-metric,.project-metric-card,table,.project-toolchain,
+      .about-meta > div {
+        background-color:#354326 !important;
+        border-color:#606c38 !important;
+        color:#fefae0 !important;
+      }
+      .card:hover { border-color:#dda15e !important; }
+      .cimg { background:#606c38 !important; }
+      .badge { background:#283618 !important; color:#dda15e !important; border-color:#606c38 !important; }
+      .eyebrow,.section-code,.used,.role-metric strong,
+      .project-metric-card.role-metric strong,.record-tag,.metric-label { color:#dda15e !important; }
+      a { color:#dda15e !important; }
+      .btn,.hero-cta,nav .btn,.chip.on,.badge.solid { color:#283618 !important; }
+      #q,.sort select { background:#344324 !important; color:#fefae0 !important; border-color:#606c38 !important; }
+      thead th,tr:first-child th,.spec th { background:#606c38 !important; color:#fefae0 !important; }
+      .project-metric,.project-metric-card {
+        background:linear-gradient(145deg,rgba(96,108,56,.48),rgba(40,54,24,.78)) !important;
+        border-top-color:#dda15e !important;
+      }
+      .project-metric.role-metric,.project-metric-card.role-metric {
+        background:linear-gradient(145deg,rgba(221,161,94,.20),rgba(40,54,24,.84)) !important;
+        border-top-color:#dda15e !important;
+      }
+      .project-toolchain span,.links a,.chipl a {
+        border-color:#606c38 !important;
+        background:rgba(96,108,56,.25) !important;
+      }
+      #projects .spots .banner { background:#283618 !important; border-color:rgba(221,161,94,.38) !important; }
+      #projects .grid .card:hover { background:rgba(96,108,56,.16) !important; border-top-color:#dda15e !important; }
+      #projects .grid .cimg { background:#606c38 !important; }
+      #contact {
+        background:
+          radial-gradient(ellipse at 82% 32%,rgba(221,161,94,.17),transparent 38%),
+          linear-gradient(120deg,#354326,#202b16) !important;
+        border-top-color:rgba(221,161,94,.34) !important;
+      }
+      .contact-panel h2,.contact-panel h2 span { color:#fefae0 !important; }
+      .contact-panel h2 span { color:#dda15e !important; }
+      .contact-panel p { color:#d9d6b8 !important; }
+      .detail { background:#202b16 !important; color:#fefae0 !important; }
+      .dcover,.evgrid img { border-color:#606c38 !important; }
+      .side .btn { color:#283618 !important; }
+      .spec td,.spec th { border-color:#606c38 !important; }
+      footer .footer-bottom { color:#d9d6b8 !important; }
+
     </style>
   </head>
   <body>
