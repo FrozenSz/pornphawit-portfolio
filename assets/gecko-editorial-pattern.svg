@@ -1,13 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
 <defs>
- <pattern id="scales" width="76" height="58" patternUnits="userSpaceOnUse">
-  <g fill="none" stroke="#b18a64" stroke-width="1" opacity=".16">
-   <path d="M2 16Q10 3 20 12Q29 21 19 30Q9 36 2 26Z"/><path d="M39 3Q49 -4 57 5Q66 15 56 23Q45 29 38 18Z"/>
-   <path d="M22 43Q31 33 40 42Q48 51 39 58Q28 64 21 54Z"/><path d="M62 35Q70 26 77 35"/>
+ <pattern id="scales" width="84" height="66" patternUnits="userSpaceOnUse">
+  <g fill="none" stroke="#d1a276" stroke-width="1.1" opacity=".17">
+   <path d="M4 19Q13 4 26 13Q38 22 27 35Q15 44 5 32Z"/><path d="M48 4Q60-5 72 7Q82 19 70 29Q57 37 47 24Z"/><path d="M29 49Q39 36 51 46Q62 57 50 67Q37 75 28 62Z"/>
   </g>
  </pattern>
- <g id="spot" fill="#b77e4c" opacity=".28"><path d="M-17-7Q-8-19 4-13Q17-10 16 1Q14 13 0 15Q-13 15-18 5Q-21-1-17-7Z"/><ellipse cx="28" cy="17" rx="7" ry="4" transform="rotate(-25 28 17)"/><circle cx="-27" cy="21" r="4"/></g>
+ <pattern id="spots" width="210" height="170" patternUnits="userSpaceOnUse">
+  <g fill="#c58b55" opacity=".38"><path d="M17 24Q31 3 50 13Q70 23 61 44Q50 65 28 55Q9 46 17 24Z"/><ellipse cx="115" cy="32" rx="14" ry="9" transform="rotate(-25 115 32)"/><path d="M147 87Q160 67 180 79Q196 91 184 111Q169 129 151 114Q137 102 147 87Z"/><ellipse cx="66" cy="133" rx="10" ry="7" transform="rotate(18 66 133)"/><circle cx="111" cy="105" r="5"/></g>
+ </pattern>
 </defs>
-<rect width="1920" height="1080" fill="url(#scales)" opacity=".7"/>
-<g><use href="#spot" transform="translate(140 130) scale(1.4)"/><use href="#spot" transform="translate(470 270) scale(.8)"/><use href="#spot" transform="translate(830 120) scale(1.1)"/><use href="#spot" transform="translate(1230 350) scale(1.5)"/><use href="#spot" transform="translate(1680 170) scale(1.1)"/><use href="#spot" transform="translate(330 760) scale(1.2)"/><use href="#spot" transform="translate(970 850) scale(.9)"/><use href="#spot" transform="translate(1510 760) scale(1.3)"/></g>
+<path d="M0 0H760Q600 110 440 160T0 330Z" fill="url(#scales)" opacity=".9"/>
+<path d="M0 0H760Q600 110 440 160T0 330Z" fill="url(#spots)" opacity=".8"/>
+<path d="M1920 1080H1110Q1290 970 1470 930T1920 690Z" fill="url(#scales)" opacity=".75"/>
+<path d="M1920 1080H1110Q1290 970 1470 930T1920 690Z" fill="url(#spots)" opacity=".78"/>
 </svg>
