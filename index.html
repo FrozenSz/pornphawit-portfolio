@@ -4036,6 +4036,68 @@
         .hero-gecko-section::before { left: 22px; top: 22px; font-size: 7px; }
       }
 
+
+      /* HERO refinement — quieter, less ornamental editorial layout */
+      .hero-gecko-section {
+        background-color: #14100d;
+        background-image:
+          linear-gradient(112deg, #14100d 0%, #19130f 56%, #20160f 100%),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 700' fill='none'%3E%3Cg stroke='%23c18c63' stroke-opacity='.075' stroke-width='1'%3E%3Cpath d='M-80 130C80 15 210 40 300 120S480 235 610 150 830 25 980 100'/%3E%3Cpath d='M-90 155C70 40 200 65 290 145S470 260 600 175 820 50 970 125'/%3E%3Cpath d='M-90 470C40 350 190 350 300 430S500 570 630 470 830 360 980 430'/%3E%3Cpath d='M-100 495C30 375 180 375 290 455S490 595 620 495 820 385 970 455'/%3E%3C/g%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-size: cover, min(780px, 72vw) auto;
+        background-position: center, right 52%;
+      }
+      .hero-gecko-section::before { content: none; }
+      .hero-content { padding-top: 76px; padding-bottom: 92px; }
+      .hero-content .eyebrow {
+        margin: 0 0 30px 2px;
+        color: #b99a80;
+        font-size: 10px;
+        letter-spacing: .13em;
+        font-weight: 500;
+      }
+      .hero-content h1 {
+        font-size: clamp(4rem, 6.6vw, 6.7rem);
+        line-height: .94;
+        letter-spacing: -.065em;
+        font-weight: 700;
+      }
+      .hero-content h1 span { font-style: normal; font-weight: 600; }
+      .hero-content .hero-copy {
+        max-width: 345px;
+        margin-top: 26px;
+        padding-left: 0;
+        border-left: 0;
+        color: #c9bdb1;
+        font-size: 14px;
+        line-height: 1.85;
+      }
+      .hero-content .hero-cta {
+        border: 0;
+        border-bottom: 1px solid rgba(240,160,75,.65);
+        padding: 0 0 7px;
+        font-weight: 500;
+      }
+      .hero-image-placeholder::before { content: none; }
+      .hero-image-placeholder::after {
+        background: linear-gradient(90deg, rgba(20,16,13,.1), transparent 24%, transparent 76%, rgba(20,16,13,.12));
+      }
+      .hero-gecko-image {
+        padding: 52px 7% 48px 0;
+        filter: drop-shadow(0 16px 22px rgba(0,0,0,.24)) saturate(.94);
+      }
+      .hero-index { color: rgba(226,211,196,.48); font-size: 8px; letter-spacing: .12em; }
+      @media (max-width: 900px) {
+        .hero-content h1 { font-size: clamp(3.6rem, 7.5vw, 5.8rem); }
+      }
+      @media (max-width: 620px) {
+        .hero-gecko-section { background-size: cover, 120vw auto; background-position: center, right 68%; }
+        .hero-content { padding: 105px 22px 100px; }
+        .hero-content h1 { font-size: clamp(3.45rem, 12.5vw, 4.8rem); }
+        .hero-image-placeholder { opacity: .52; }
+        .hero-gecko-image { padding: 0; }
+      }
+
     </style>
   </head>
   <body>
