@@ -77,6 +77,44 @@ footer{padding:22px 0;border-top:1px solid var(--line);background:#211b16;color:
  .about{background:linear-gradient(rgba(33,27,22,.92),rgba(33,27,22,.96)),url("https://images.unsplash.com/photo-1772289093277-3bb8779449ae?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=75&w=1200") center/cover}
 }
 
+
+/* Editorial photo cut-outs and overlapping photo prints */
+.desert-collage{position:relative;min-height:520px;overflow:hidden;background:#302319;padding:72px 0 80px}
+.desert-collage:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(32,24,18,.94),rgba(32,24,18,.72)),url("https://images.unsplash.com/photo-1765873360379-c2a3cb2631c9?auto=format&fit=crop&w=2200&q=85") center/cover}
+.collage-inner{position:relative;display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:60px}
+.collage-copy{position:relative;z-index:5}
+.collage-copy .section-kicker{color:#e0a06a}
+.collage-copy h2{font-size:clamp(38px,5vw,62px);line-height:.98;letter-spacing:-.06em;color:var(--sand);font-weight:500;margin:18px 0}
+.collage-copy p{max-width:340px;color:#cbb79e;font-size:13px;line-height:1.9}
+.collage-stage{height:360px;position:relative}
+.photo-print{position:absolute;padding:9px 9px 30px;background:#e7d7bf;box-shadow:0 22px 50px rgba(0,0,0,.38);color:#59432e}
+.photo-print img{width:100%;height:100%;object-fit:cover;filter:saturate(.82)}
+.photo-print small{position:absolute;bottom:8px;left:12px;font-family:Georgia,serif;font-size:11px;font-style:italic}
+.print-main{width:58%;height:310px;left:19%;top:14px;transform:rotate(-4deg);z-index:2}
+.print-side{width:39%;height:205px;right:0;top:110px;transform:rotate(7deg);z-index:3}
+.print-bottom{width:37%;height:175px;left:0;bottom:0;transform:rotate(-9deg);z-index:4}
+.collage-stamp{position:absolute;right:2%;top:0;width:90px;height:90px;border:1px solid rgba(231,212,183,.55);border-radius:50%;display:grid;place-items:center;text-align:center;color:#e7d4b7;font-size:9px;letter-spacing:.15em;line-height:1.5;transform:rotate(12deg);z-index:5}
+.project{position:relative}
+.project:before{content:"FIELD NOTE / 0" attr(data-index);position:absolute;top:14px;right:16px;z-index:4;color:rgba(255,239,218,.8);font-size:9px;letter-spacing:.18em}
+.project-image:before{content:"";position:absolute;inset:12px;z-index:2;border:1px solid rgba(255,239,218,.34);pointer-events:none}
+.project-info{position:relative}
+.project-info:after{content:"";position:absolute;right:22px;bottom:18px;width:62px;height:62px;background:url("https://images.unsplash.com/photo-1772289093277-3bb8779449ae?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=65&w=300") center/cover;border:5px solid #d8c5a8;border-radius:50%;opacity:.82}
+.approach-item:before{box-shadow:8px 8px 0 rgba(115,78,49,.16)}
+.about{position:relative}
+.about-grid{position:relative;z-index:2}
+.about:after{content:"";position:absolute;right:5%;top:12%;width:190px;height:245px;background:url("https://images.unsplash.com/photo-1772289093277-3bb8779449ae?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=75&w=900") center/cover;border:9px solid #d9c5a7;box-shadow:0 22px 45px rgba(0,0,0,.32);transform:rotate(5deg);opacity:.92}
+@media(max-width:760px){
+ .desert-collage{padding:58px 0}
+ .collage-inner{grid-template-columns:1fr;gap:28px}
+ .collage-stage{height:290px;margin:0 4px}
+ .print-main{height:245px;width:60%;left:18%}
+ .print-side{height:155px;width:39%;top:85px}
+ .print-bottom{height:135px;width:38%}
+ .collage-stamp{width:68px;height:68px;font-size:7px;right:0}
+ .about:after{width:90px;height:125px;right:6%;top:4%;opacity:.55}
+ .project-info:after{width:42px;height:42px;right:14px;bottom:12px}
+}
+
 </style>
 </head>
 <body>
@@ -103,11 +141,22 @@ footer{padding:22px 0;border-top:1px solid var(--line);background:#211b16;color:
   <figure><img src="https://images.unsplash.com/photo-1765873360379-c2a3cb2631c9?auto=format&fit=crop&w=1200&q=85" alt="Layered desert sandstone formations"><figcaption>03 / Sandstone</figcaption></figure>
 </div>
 <div class="intro-strip"><div class="wrap intro-grid"><p class="intro-label">A steady hand behind the scenes</p><p class="intro-text">Good production is not just about making a plan. It is about <strong>noticing when something is slipping, helping people find a way through it, and keeping the team moving together.</strong></p></div></div>
+<section class="desert-collage" aria-label="Desert photo collage">
+  <div class="wrap collage-inner">
+    <div class="collage-copy"><p class="section-kicker">DESERT NOTES / VISUAL STUDY</p><h2>Grounded in<br>the details.</h2><p>A visual collection of open landscapes, weathered stone, and desert textures — bringing a little more character and atmosphere into the portfolio.</p></div>
+    <div class="collage-stage">
+      <div class="collage-stamp">FIELD<br>STUDY<br>— 2026 —</div>
+      <figure class="photo-print print-main"><img src="https://images.unsplash.com/photo-1772289093105-b82221c0e13e?auto=format&fit=crop&w=1100&q=85" alt="Wide desert dunes and hazy sky"><small>Namib / Open dunes</small></figure>
+      <figure class="photo-print print-side"><img src="https://images.unsplash.com/photo-1765873360379-c2a3cb2631c9?auto=format&fit=crop&w=900&q=85" alt="Layered sandstone rock formations"><small>Stone / Erosion</small></figure>
+      <figure class="photo-print print-bottom"><img src="https://images.unsplash.com/photo-1772289093277-3bb8779449ae?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=75&w=800" alt="Desert dunes and dry grass"><small>Drylands / Texture</small></figure>
+    </div>
+  </div>
+</section>
 <section class="content projects" id="projects"><div class="wrap">
   <div class="section-head"><div><p class="section-kicker">01 / Selected work</p><h2>Projects, kept<br>on track.</h2></div><p class="section-desc">A closer look at the projects where I helped coordinate people, organise work, and solve production problems.</p></div>
   <div class="project-list">
-    <article class="project"><div class="project-image"><img src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png" alt="ThisOrder multiplayer project"></div><div class="project-info"><span class="project-index">01 / Team project · Unreal Engine</span><h3>ThisOrder<br>(Multiplayer)</h3><p>A team-based strategy game with capture points and territory control. I coordinated a five-person team and adjusted the workflow after file conflicts began slowing development.</p><div class="meta"><span>5 team members</span><span>4 months</span><span>Project Coordinator</span></div><a class="project-link" href="https://github.com/FrozenSz/pornphawit-portfolio#thisorder">View project details ↗</a></div></article>
-    <article class="project"><div class="project-image"><img src="https://framerusercontent.com/images/juYWSj36ojGLnAZe3eO6MSBzzUE.png" alt="Date my cars game project"></div><div class="project-info"><span class="project-index">02 / NSC development grant</span><h3>Date my cars!</h3><p>A racing and dating game with physics-based vehicle driving. I helped organise the art production timeline and improve asset tracking across the team.</p><div class="meta"><span>5 team members</span><span>3 months</span><span>Assistant Coordinator</span></div><a class="project-link" href="https://github.com/FrozenSz/pornphawit-portfolio#datemycars">View project details ↗</a></div></article>
+    <article class="project" data-index="1"><div class="project-image"><img src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png" alt="ThisOrder multiplayer project"></div><div class="project-info"><span class="project-index">01 / Team project · Unreal Engine</span><h3>ThisOrder<br>(Multiplayer)</h3><p>A team-based strategy game with capture points and territory control. I coordinated a five-person team and adjusted the workflow after file conflicts began slowing development.</p><div class="meta"><span>5 team members</span><span>4 months</span><span>Project Coordinator</span></div><a class="project-link" href="https://github.com/FrozenSz/pornphawit-portfolio#thisorder">View project details ↗</a></div></article>
+    <article class="project" data-index="2"><div class="project-image"><img src="https://framerusercontent.com/images/juYWSj36ojGLnAZe3eO6MSBzzUE.png" alt="Date my cars game project"></div><div class="project-info"><span class="project-index">02 / NSC development grant</span><h3>Date my cars!</h3><p>A racing and dating game with physics-based vehicle driving. I helped organise the art production timeline and improve asset tracking across the team.</p><div class="meta"><span>5 team members</span><span>3 months</span><span>Assistant Coordinator</span></div><a class="project-link" href="https://github.com/FrozenSz/pornphawit-portfolio#datemycars">View project details ↗</a></div></article>
   </div>
 </div></section>
 <section class="content approach" id="approach"><div class="wrap">
