@@ -4098,6 +4098,240 @@
         .hero-gecko-image { padding: 0; }
       }
 
+
+      /* GECKO WORLD — natural-history editorial identity across the portfolio */
+      :root {
+        --gecko-amber: #d99a55;
+        --gecko-sand: #d8c2a9;
+        --gecko-moss: #77795a;
+        --gecko-deep: #100e0b;
+      }
+
+      .top {
+        background: rgba(18, 15, 12, .94);
+        border-bottom-color: rgba(204, 155, 108, .22);
+      }
+      .logo {
+        position: relative;
+        gap: 11px;
+        letter-spacing: .035em;
+      }
+      .logo::before {
+        content: "";
+        width: 21px;
+        height: 21px;
+        flex: 0 0 21px;
+        border: 1px solid rgba(217,154,85,.8);
+        border-radius: 42% 58% 48% 52%;
+        background:
+          radial-gradient(ellipse at 36% 34%, #f0c28b 0 9%, transparent 11%),
+          radial-gradient(ellipse at 68% 66%, rgba(217,154,85,.8) 0 10%, transparent 12%),
+          radial-gradient(ellipse at 50% 50%, rgba(217,154,85,.16), transparent 68%);
+        box-shadow: 0 0 18px rgba(217,154,85,.12);
+        transform: rotate(-18deg);
+      }
+
+      /* Quiet scale / rosette texture — a reference to leopard-gecko markings. */
+      main > section:not(.profile) {
+        position: relative;
+        isolation: isolate;
+      }
+      main > section:not(.profile)::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        opacity: .16;
+        background-image:
+          radial-gradient(ellipse 5px 4px at 50% 50%, rgba(218,174,132,.34) 0 42%, transparent 58%),
+          radial-gradient(ellipse 2px 2px at 50% 50%, rgba(218,174,132,.24) 0 45%, transparent 65%);
+        background-size: 46px 38px, 23px 19px;
+        background-position: 0 0, 11px 9px;
+        mask-image: linear-gradient(110deg, transparent 0%, #000 18%, #000 82%, transparent 100%);
+      }
+      main > section:not(.profile) > .wrap {
+        position: relative;
+      }
+      .section-code {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--gecko-amber);
+        font-size: 9px;
+        letter-spacing: .2em;
+        line-height: 1.4;
+        text-transform: uppercase;
+      }
+      .section-code::before {
+        content: "";
+        display: inline-block;
+        width: 24px;
+        height: 1px;
+        background: currentColor;
+        opacity: .8;
+      }
+      main > section:not(.profile) h2 {
+        position: relative;
+        width: fit-content;
+        max-width: 100%;
+        padding: 0 0 13px;
+        border: 0;
+        font-size: clamp(2rem, 4vw, 3.2rem);
+        font-weight: 600;
+        letter-spacing: -.045em;
+      }
+      main > section:not(.profile) h2::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 54px;
+        height: 2px;
+        background: var(--gecko-amber);
+      }
+      .sub {
+        max-width: 650px;
+        color: #b9a693;
+      }
+
+      /* The introduction feels like the opening spread of a field guide. */
+      .about-wrap {
+        margin-top: -34px;
+      }
+      .about-panel {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(201,151,105,.26);
+        border-radius: 3px;
+        background:
+          radial-gradient(ellipse at 88% 12%, rgba(128,112,74,.13), transparent 36%),
+          linear-gradient(115deg, rgba(37,28,21,.98), rgba(23,19,15,.98));
+        box-shadow: 0 24px 70px rgba(0,0,0,.24);
+      }
+      .about-panel::after {
+        content: "EUBLEPHARIS MACULARIUS";
+        position: absolute;
+        right: 26px;
+        bottom: 14px;
+        color: rgba(218,190,163,.2);
+        font-size: 8px;
+        letter-spacing: .22em;
+        pointer-events: none;
+      }
+      .about-photo {
+        position: relative;
+      }
+      .about-photo::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border: 1px solid rgba(217,154,85,.28);
+        pointer-events: none;
+      }
+      .about-photo img {
+        filter: saturate(.82) contrast(1.04);
+      }
+      .about-skills > div {
+        border-bottom: 1px solid rgba(205,166,130,.12);
+      }
+
+      /* Project showcase: specimen-board rhythm, real game imagery stays dominant. */
+      #projects .spots .banner {
+        border-bottom-color: rgba(205,166,130,.24);
+        background: linear-gradient(100deg, rgba(217,154,85,.045), transparent 48%);
+      }
+      #projects .spots .banner > img {
+        filter: saturate(.84) contrast(1.04);
+      }
+      #projects .spots .bn {
+        position: relative;
+      }
+      #projects .spots .bn::before {
+        content: "FIELD STUDY / GAME PROJECT";
+        display: block;
+        margin-bottom: 13px;
+        color: var(--gecko-amber);
+        font-size: 8px;
+        letter-spacing: .2em;
+      }
+      #projects .spots .banner h3 {
+        letter-spacing: -.045em;
+      }
+      #projects .grid .card {
+        border: 0;
+        border-top: 1px solid rgba(205,166,130,.34);
+        border-radius: 0;
+        background: linear-gradient(145deg, rgba(40,30,22,.55), rgba(20,17,14,.24));
+        transition: background .25s ease, border-color .25s ease;
+      }
+      #projects .grid .card:hover {
+        border-top-color: var(--gecko-amber);
+        background: rgba(217,154,85,.055);
+      }
+      #projects .grid .cimg {
+        overflow: hidden;
+        background: #211811;
+      }
+      #projects .grid .cimg img {
+        transition: transform .55s cubic-bezier(.2,.7,.2,1), filter .3s ease;
+      }
+      #projects .grid .card:hover .cimg img {
+        transform: scale(1.035);
+        filter: saturate(1) contrast(1.05);
+      }
+      #projects .grid .record-tag {
+        color: var(--gecko-amber);
+        letter-spacing: .16em;
+      }
+
+      #skills .sgrid > div,
+      #freelance .bgrid > div {
+        position: relative;
+      }
+      #skills .sgrid > div::before,
+      #freelance .bgrid > div::before {
+        content: "";
+        position: absolute;
+        top: -1px;
+        left: 0;
+        width: 28px;
+        height: 2px;
+        background: var(--gecko-amber);
+        opacity: .72;
+      }
+      #tools table {
+        border-color: rgba(205,166,130,.22);
+      }
+      #tools tbody tr:hover {
+        background: rgba(217,154,85,.045);
+      }
+      #contact {
+        position: relative;
+        overflow: hidden;
+      }
+      #contact::after {
+        content: "GECKO / FIELD NOTES";
+        position: absolute;
+        right: max(24px, calc((100vw - 1140px) / 2));
+        top: 30px;
+        color: rgba(218,190,163,.24);
+        font-size: 8px;
+        letter-spacing: .22em;
+        pointer-events: none;
+      }
+
+      @media (max-width: 820px) {
+        .about-wrap { margin-top: -18px; }
+        .about-panel::after { right: 18px; bottom: 8px; }
+      }
+      @media (max-width: 620px) {
+        .logo::before { width: 17px; height: 17px; flex-basis: 17px; }
+        main > section:not(.profile) h2 { font-size: 2.15rem; }
+        #projects .spots .bn::before { margin-bottom: 8px; }
+        #contact::after { top: 16px; right: 18px; font-size: 7px; }
+      }
+
     </style>
   </head>
   <body>
