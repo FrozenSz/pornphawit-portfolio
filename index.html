@@ -523,6 +523,72 @@
         background: rgba(255,255,255,.025);
         color: var(--ink);
       }
+      .project-metric-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+        margin: 18px 0 26px;
+      }
+      .project-metric-card {
+        min-width: 0;
+        padding: 15px 16px;
+        border: 1px solid var(--line);
+        border-top: 2px solid var(--ac);
+        background: linear-gradient(145deg, rgba(190,137,94,.12), rgba(31,24,19,.5));
+      }
+      .project-metric-card .metric-label {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--mute);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+      }
+      .project-metric-card strong {
+        display: block;
+        color: var(--ink);
+        font-size: clamp(17px, 2vw, 22px);
+        line-height: 1.2;
+      }
+      .project-metric-card small {
+        display: block;
+        margin-top: 6px;
+        color: var(--mute);
+        font-size: 12px;
+        line-height: 1.4;
+      }
+      .project-metric-card.role-metric {
+        border-top-color: var(--ac);
+        background: linear-gradient(145deg, rgba(190,137,94,.22), rgba(31,24,19,.62));
+      }
+      .project-metric-card.role-metric strong {
+        color: var(--ac);
+        font-size: 17px;
+      }
+      .project-toolchain {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin: -12px 0 26px;
+        color: var(--mute);
+        font-size: 12px;
+      }
+      .project-toolchain b {
+        margin-right: 4px;
+        color: var(--ink);
+        font-size: 11px;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+      }
+      .project-toolchain span {
+        padding: 5px 9px;
+        border: 1px solid var(--line);
+        border-radius: 3px;
+        background: rgba(255,255,255,.025);
+        color: var(--ink);
+      }
       .what {
         color: var(--mute);
         max-width: 70ch;
@@ -791,6 +857,16 @@
         color: #15110e;
       }
       @media (max-width: 820px) {
+        .project-metric-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 8px;
+        }
+        .project-metric-card {
+          padding: 12px;
+        }
+        .project-metric-card strong {
+          font-size: 18px;
+        }
         .spot {
           flex-direction: column;
         }
@@ -880,6 +956,50 @@
         font-size: 15px;
         margin: 0 0 20px;
       }
+      .banner-metrics {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin: 18px 0 12px;
+      }
+      .banner-metric {
+        min-width: 0;
+        padding: 10px 12px;
+        border: 1px solid rgba(255,255,255,.2);
+        border-left: 2px solid var(--ac);
+        background: rgba(13,11,9,.58);
+        backdrop-filter: blur(5px);
+      }
+      .banner-metric span {
+        display: block;
+        margin-bottom: 3px;
+        color: #e0b58d;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+      }
+      .banner-metric strong {
+        display: block;
+        color: #fff;
+        font-size: 15px;
+        line-height: 1.25;
+      }
+      .banner-tools {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 0 0 18px;
+      }
+      .banner-tools span {
+        padding: 4px 8px;
+        border: 1px solid rgba(255,255,255,.24);
+        border-radius: 3px;
+        background: rgba(13,11,9,.42);
+        color: #eee3d8;
+        font-size: 11px;
+      }
+
       .bbtns {
         display: flex;
         flex-wrap: wrap;
@@ -3646,11 +3766,13 @@
                     army-management games, with capture points and territory
                     control. Played over LAN with one host and several clients.
                   </p>
-                  <p class="line">
-                    5 people: 3 art, 2 programming · 4 months · Aug to Nov 2026
-                    · Unreal Engine (first project) · Scrum, Kanban, Google
-                    Sheets
-                  </p>
+                  <div class="banner-metrics" aria-label="ThisOrder production facts">
+                    <div class="banner-metric"><span>Team size</span><strong>5 people · 3 Art / 2 Programming</strong></div>
+                    <div class="banner-metric"><span>Production period</span><strong>4 months · Aug–Nov 2026</strong></div>
+                    <div class="banner-metric"><span>Engine</span><strong>Unreal Engine</strong></div>
+                    <div class="banner-metric"><span>My role</span><strong>Project Coordinator</strong></div>
+                  </div>
+                  <div class="banner-tools"><span>Google Sheets</span><span>Fork</span><span>Scrum</span><span>Kanban</span></div>
                   <p class="bbtns">
                     <a class="bb" href="#thisorder">View project</a
                     ><a
@@ -3687,10 +3809,13 @@
                     A racing and dating game with physics-based vehicle driving.
                     Released as a free playable demo on itch.io.
                   </p>
-                  <p class="line">
-                    5 people: 3 art, 2 programming · 3 months · Jan to Mar 2026
-                    · Unity · Google Sheets
-                  </p>
+                  <div class="banner-metrics" aria-label="Date my cars production facts">
+                    <div class="banner-metric"><span>Team size</span><strong>5 people · 3 Art / 2 Programming</strong></div>
+                    <div class="banner-metric"><span>Production period</span><strong>3 months · Jan–Mar 2026</strong></div>
+                    <div class="banner-metric"><span>Engine</span><strong>Unity</strong></div>
+                    <div class="banner-metric"><span>My role</span><strong>Project Coordinator</strong></div>
+                  </div>
+                  <div class="banner-tools"><span>Google Sheets</span><span>Mixamo</span><span>Scrum / Kanban workflow</span></div>
                   <p class="bbtns">
                     <a class="bb" href="#datemycars">View project</a
                     ><a
@@ -4518,6 +4643,13 @@
             </p>
           </div>
         </div>
+        <div class="project-metric-grid" aria-label="Midnight Four production facts">
+          <div class="project-metric-card"><span class="metric-label">Team size</span><strong>7 people</strong><small>Cross-discipline team</small></div>
+          <div class="project-metric-card"><span class="metric-label">Production period</span><strong>4 months</strong><small>Jul – Oct 2025</small></div>
+          <div class="project-metric-card"><span class="metric-label">Engine</span><strong>Unity</strong><small>Game development</small></div>
+          <div class="project-metric-card role-metric"><span class="metric-label">My production role</span><strong>Assistant Project Coordinator</strong><small>Also Main Programmer · Writer</small></div>
+        </div>
+        <div class="project-toolchain"><b>Tools &amp; workflow</b><span>Google Sheets</span><span>Twine</span><span>Scriptable Objects</span><span>Scrum</span><span>Kanban</span></div>
         <div class="dgrid">
           <div class="main">
             <img
@@ -4705,6 +4837,13 @@
             </p>
           </div>
         </div>
+        <div class="project-metric-grid" aria-label="Nang Talung production facts">
+          <div class="project-metric-card"><span class="metric-label">Team size</span><strong>2 people</strong><small>Small game jam team</small></div>
+          <div class="project-metric-card"><span class="metric-label">Production period</span><strong>2 days</strong><small>Dec 2026 · Game Jam</small></div>
+          <div class="project-metric-card"><span class="metric-label">Project format</span><strong>Game Jam</strong><small>Rapid prototype</small></div>
+          <div class="project-metric-card role-metric"><span class="metric-label">My role</span><strong>Main Programmer</strong><small>Scope planning · Prioritisation</small></div>
+        </div>
+        <div class="project-toolchain"><b>Tools &amp; workflow</b><span>Scrum-inspired planning</span><span>Windows Speech-to-Text</span><span>Daily check-ins</span></div>
         <div class="dgrid">
           <div class="main">
             <img
@@ -4889,6 +5028,13 @@
             </p>
           </div>
         </div>
+        <div class="project-metric-grid" aria-label="my PET production facts">
+          <div class="project-metric-card"><span class="metric-label">Team size</span><strong>8 people</strong><small>Game jam team</small></div>
+          <div class="project-metric-card"><span class="metric-label">Production period</span><strong>2 days</strong><small>Dec 2025 · Game Jam</small></div>
+          <div class="project-metric-card"><span class="metric-label">Project format</span><strong>Game Jam</strong><small>Rapid development</small></div>
+          <div class="project-metric-card role-metric"><span class="metric-label">My production role</span><strong>Project Coordinator</strong><small>Also Programmer · Sound Designer</small></div>
+        </div>
+        <div class="project-toolchain"><b>Tools &amp; workflow</b><span>Scrum-inspired workflow</span><span>Meal-time check-ins</span><span>Task reprioritisation</span></div>
         <div class="dgrid">
           <div class="main">
             <img
