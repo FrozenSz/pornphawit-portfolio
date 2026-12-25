@@ -438,8 +438,8 @@ footer{
 /* Multi-depth Gecko Editorial parallax */
 html{background:#171411}
 body{background:#171411 url("assets/gecko-editorial-base.svg") center center / cover fixed no-repeat;isolation:isolate}
-body:before,body:after{content:none!important;display:none!important}
-.parallax-layer{position:fixed;inset:-12vh 0;z-index:-1;pointer-events:none;background-position:center top;background-repeat:repeat-y;background-size:100% 1080px;will-change:transform;transform:translate3d(0,0,0)}
+body:before,body:after{content:none!important;display:none!important}\nbody > :not(.parallax-layer){position:relative;z-index:1}\nbody > .top{position:sticky;top:0;z-index:10}
+.parallax-layer{position:fixed;inset:-12vh 0;z-index:0;pointer-events:none;background-position:center top;background-repeat:repeat-y;background-size:100% 1080px;will-change:transform;transform:translate3d(0,0,0)}
 .parallax-pattern{background-image:url("assets/gecko-editorial-pattern.svg");opacity:.78}
 .parallax-mid{background-image:url("assets/gecko-editorial-mid.svg");opacity:.88}
 .parallax-orbits{background-image:url("assets/gecko-editorial-orbits.svg");opacity:.8}
