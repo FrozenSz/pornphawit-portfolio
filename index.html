@@ -366,6 +366,74 @@ footer{background:#171411}
 .detail{background:#14110e}
 @media(max-width:620px){.logo-image-placeholder{width:30px;height:30px}.footer-image-placeholder{width:72px;height:72px}}
 
+
+/* TEXTURED EDITORIAL BACKGROUND — subtle gecko-scale / organic print pattern */
+html{background:#171411}
+body{
+  position:relative;isolation:isolate;
+  background:
+    radial-gradient(ellipse at 12% 8%,rgba(164,91,43,.13),transparent 31%),
+    radial-gradient(ellipse at 88% 34%,rgba(111,69,39,.12),transparent 35%),
+    radial-gradient(ellipse at 46% 88%,rgba(128,77,42,.09),transparent 38%),
+    #171411;
+}
+body:before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  opacity:.48;
+  background-image:
+    radial-gradient(ellipse 18px 10px at 50% 0%,transparent 58%,rgba(222,166,116,.12) 61%,transparent 68%),
+    radial-gradient(ellipse 18px 10px at 50% 100%,transparent 58%,rgba(222,166,116,.09) 61%,transparent 68%),
+    repeating-linear-gradient(118deg,rgba(255,235,213,.012) 0 1px,transparent 1px 7px);
+  background-size:36px 20px,36px 20px,100% 100%;
+  background-position:0 0,18px 10px,0 0;
+  mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.72) 72%,#000 100%);
+}
+body:after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.24;
+  background:
+    radial-gradient(circle at 1px 1px,rgba(236,190,147,.18) .7px,transparent .9px);
+  background-size:5px 5px;
+  mix-blend-mode:soft-light;
+}
+.top{
+  background:rgba(24,20,16,.91);
+  border-color:rgba(184,132,91,.25);
+  box-shadow:0 1px 0 rgba(232,185,143,.05);
+}
+.hero-gecko-section{
+  background:
+    radial-gradient(ellipse at 78% 45%,rgba(150,83,42,.16),transparent 44%),
+    repeating-linear-gradient(135deg,rgba(231,183,137,.025) 0 1px,transparent 1px 9px),
+    #191613;
+}
+.about-panel,.grid .card,#tools table,#freelance .bgrid>div,.side{
+  background:
+    linear-gradient(145deg,rgba(255,228,199,.025),transparent 45%),
+    rgba(34,28,23,.96);
+}
+#skills,#tools,#freelance,#projects{
+  position:relative;
+}
+#skills:before,#tools:before,#freelance:before{
+  content:"";display:block;height:1px;max-width:1184px;margin:0 auto 38px;
+  background:linear-gradient(90deg,transparent,rgba(198,145,101,.34),transparent);
+}
+.contact-panel{
+  background:
+    radial-gradient(ellipse at 88% 48%,rgba(164,91,43,.22),transparent 42%),
+    repeating-linear-gradient(135deg,rgba(231,183,137,.025) 0 1px,transparent 1px 9px),
+    #211a15;
+}
+footer{
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(123,75,43,.12),transparent 60%),
+    #171411;
+}
+@media(max-width:620px){
+  body:before{opacity:.32;background-size:30px 17px,30px 17px,100% 100%}
+  #skills:before,#tools:before,#freelance:before{margin-bottom:26px}
+}
+
 </style></head><body>
 <div class="top"><div class="bar"><a class="logo" href="#top"><span class="logo-image-placeholder" role="img" aria-label="Logo image placeholder"><span>LOGO</span></span><span>Pornphawit<span class="logo-dot">.</span></span></a><input id="q" type="search" placeholder="Search projects…" aria-label="Search projects"><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Let’s Connect ↗</a></nav></div></div>
 <main id="top"><section class="profile" id="about">
