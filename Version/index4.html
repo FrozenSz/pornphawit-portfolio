@@ -1,0 +1,2270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pornphawit Phueakphian | Game Production</title>
+    <link rel="icon" type="image/png" href="icon_port.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #05070d;
+        --card: rgba(18, 24, 22, 0.9);
+        --line: #2a312c;
+        --lime: #c6f36b;
+        --ink: #eef2ea;
+        --mute: #bcc6ba;
+        --sec: 72px;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 64px;
+        background:
+          radial-gradient(ellipse at 20% 0%, #1b2a4a 0, transparent 55%),
+          radial-gradient(ellipse at 90% 40%, #2a1d4a 0, transparent 50%),
+          radial-gradient(ellipse at 30% 100%, #12332e 0, transparent 50%),
+          var(--bg);
+        background-attachment: fixed;
+      }
+      body {
+        font:
+          17px/1.65 "IBM Plex Sans Thai",
+          system-ui,
+          sans-serif;
+        color: var(--ink);
+        background: transparent;
+      }
+      #space {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        pointer-events: none;
+      }
+      a {
+        color: var(--lime);
+      }
+      img {
+        max-width: 100%;
+      }
+      .wrap {
+        max-width: 1100px;
+        margin: auto;
+        padding: 0 24px;
+      }
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 5;
+        display: flex;
+        gap: 22px;
+        padding: 14px 24px;
+        background: rgba(5, 7, 13, 0.8);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--line);
+        overflow-x: auto;
+        white-space: nowrap;
+      }
+      nav a {
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 600;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5 {
+        line-height: 1.15;
+        letter-spacing: -0.01em;
+      }
+      h1 {
+        font-size: clamp(2.6rem, 6vw, 4.4rem);
+      }
+      h2 {
+        font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+        color: var(--lime);
+        margin-bottom: 12px;
+      }
+      h3 {
+        font-size: 1.6rem;
+        margin: 8px 0;
+      }
+      h4 {
+        font-size: 1.05rem;
+      }
+      h5 {
+        font-size: 1rem;
+        margin: 22px 0 6px;
+        color: var(--lime);
+      }
+      section,
+      header,
+      footer {
+        padding: var(--sec) 0;
+      }
+      header {
+        padding-bottom: 48px;
+      }
+      .eyebrow {
+        color: var(--lime);
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+      .lead {
+        max-width: 60ch;
+        font-size: 1.15rem;
+        margin: 18px 0;
+      }
+      .sub {
+        color: var(--mute);
+        max-width: 70ch;
+        margin-bottom: 24px;
+      }
+      p {
+        margin: 8px 0;
+      }
+      .facts {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        list-style: none;
+        padding: 0;
+        margin: 20px 0;
+      }
+      .facts li {
+        border: 1px solid var(--lime);
+        border-radius: 6px;
+        padding: 8px 14px;
+      }
+      .facts b {
+        color: var(--lime);
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 14px 0;
+      }
+      .links a {
+        border: 1px solid var(--lime);
+        border-radius: 6px;
+        padding: 7px 16px;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .links a.primary {
+        background: var(--lime);
+        color: #05070d;
+      }
+      .about {
+        display: grid;
+        grid-template-columns: 240px 1fr;
+        gap: 32px;
+        align-items: start;
+      }
+      .about > img {
+        width: 100%;
+        border-radius: 8px;
+        aspect-ratio: 4/5;
+        object-fit: cover;
+      }
+      .bgrid,
+      .car,
+      .sgrid,
+      .evgrid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 14px;
+      }
+      .bgrid {
+        margin-top: 14px;
+      }
+      .bgrid > div,
+      .car > div,
+      .sgrid > div {
+        background: var(--card);
+        padding: 14px 16px;
+        border-left: 3px solid var(--lime);
+        border-radius: 4px;
+      }
+      .car {
+        margin-top: 14px;
+      }
+      .car > div {
+        border-left-color: #ff8a4c;
+      }
+      .car > div:last-child {
+        border-left-color: var(--lime);
+      }
+      b {
+        display: block;
+        color: var(--lime);
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 2px;
+      }
+      .bgrid p,
+      .car p {
+        font-size: 15px;
+        margin: 0;
+      }
+      .sgrid > div p {
+        font-size: 15px;
+      }
+      .used {
+        color: var(--lime);
+        font-weight: 600;
+      }
+      .chipl {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .chipl a {
+        font-size: 13px;
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 2px 10px;
+        text-decoration: none;
+      }
+      .project-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        margin-bottom: 28px;
+      }
+      .project-card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-top: 3px solid var(--lime);
+        border-radius: 8px;
+        padding: 18px;
+      }
+      .project-card h3 {
+        font-size: 1.35rem;
+        margin: 0 0 12px;
+      }
+      .project-card h3 span {
+        display: block;
+        color: var(--mute);
+        font-size: 13px;
+        font-weight: 600;
+        margin-top: 5px;
+      }
+      .project-card dl {
+        display: grid;
+        gap: 9px;
+        margin: 0;
+      }
+      .project-card dl div {
+        display: grid;
+        grid-template-columns: 105px 1fr;
+        gap: 10px;
+      }
+      .project-card dt {
+        color: var(--lime);
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+      .project-card dd {
+        margin: 0;
+        font-size: 15px;
+        line-height: 1.5;
+      }
+      .scroll {
+        overflow-x: auto;
+        margin-bottom: 28px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        background: var(--card);
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 13px 16px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+        font-size: 15px;
+      }
+      th {
+        color: var(--lime);
+        font-size: 13px;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+      td:first-child {
+        font-weight: 600;
+      }
+      .note {
+        color: var(--mute);
+        font-size: 14px;
+      }
+      .proj {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        margin: 32px 0;
+        overflow: hidden;
+      }
+      .proj.feat {
+        border: 2px solid var(--lime);
+      }
+      .phead {
+        display: grid;
+        grid-template-columns: 5fr 4fr;
+        gap: 24px;
+        padding: 24px;
+        align-items: center;
+      }
+      .phead img {
+        width: 100%;
+        aspect-ratio: 16/10;
+        object-fit: cover;
+        border-radius: 6px;
+        background: #10151a;
+      }
+      .feat h3 {
+        font-size: clamp(2rem, 4vw, 2.8rem);
+      }
+      .tag {
+        display: inline-block;
+        background: var(--lime);
+        color: #05070d;
+        font-size: 13px;
+        font-weight: 600;
+        padding: 3px 12px;
+        border-radius: 20px;
+      }
+      .what {
+        font-size: 1.05rem;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        list-style: none;
+        padding: 0;
+        margin: 10px 0;
+      }
+      .chips li {
+        background: #ffffff14;
+        border-radius: 4px;
+        padding: 2px 10px;
+        font-size: 14px;
+      }
+      .brief,
+      .evid {
+        padding: 20px 24px;
+        border-top: 1px solid var(--line);
+      }
+      .learn {
+        margin-top: 14px;
+        font-size: 15px;
+      }
+      .learn b {
+        display: inline;
+        margin-right: 6px;
+      }
+      .wide2 {
+        grid-column: 1/-1;
+      }
+      .evid h4 {
+        margin-bottom: 10px;
+      }
+      .evgrid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      }
+      .ev img,
+      .slot img {
+        width: 100%;
+        border-radius: 4px;
+        background: #fff;
+        cursor: zoom-in;
+      }
+      figcaption {
+        font-size: 13px;
+        color: var(--mute);
+        margin-top: 4px;
+      }
+      .slot {
+        display: none;
+      }
+      .slot.ok {
+        display: block;
+      }
+      body.edit .slot {
+        display: block;
+        border: 1px dashed var(--lime);
+        min-height: 110px;
+        padding: 8px;
+      }
+      body.edit .slot::before {
+        content: attr(data-file);
+        color: var(--lime);
+        font-size: 13px;
+      }
+      summary {
+        cursor: pointer;
+        padding: 14px 24px;
+        background: #ffffff10;
+        color: var(--lime);
+        font-weight: 600;
+        border-top: 1px solid var(--line);
+      }
+      .d {
+        padding: 8px 24px 24px;
+        font-size: 15px;
+      }
+      .d img {
+        display: block;
+        max-height: 420px;
+        margin: 14px auto;
+        border-radius: 6px;
+      }
+      .d iframe {
+        width: 100%;
+        aspect-ratio: 16/9;
+        border: 0;
+      }
+      .video-wrap {
+        margin: 12px 0;
+      }
+      footer {
+        background: rgba(5, 7, 13, 0.88);
+        border-top: 2px solid var(--lime);
+      }
+      #lb {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+        background: #000d;
+        display: grid;
+        place-items: center;
+        cursor: zoom-out;
+      }
+      #lb[hidden] {
+        display: none;
+      }
+      #lb img {
+        max-width: 94vw;
+        max-height: 92vh;
+        background: #fff;
+      }
+      main section:nth-of-type(even) {
+        background: rgba(255, 255, 255, 0.018);
+        border-top: 1px solid rgba(198, 243, 107, 0.08);
+        border-bottom: 1px solid rgba(198, 243, 107, 0.08);
+      }
+      header .wrap {
+        max-width: 960px;
+      }
+      header p.lead {
+        font-size: clamp(1.1rem, 2vw, 1.35rem);
+        line-height: 1.7;
+      }
+      h2 {
+        padding-bottom: 8px;
+        border-bottom: 1px solid rgba(198, 243, 107, 0.22);
+      }
+      p.sub {
+        line-height: 1.7;
+      }
+      .bgrid > div,
+      .car > div,
+      .sgrid > div {
+        line-height: 1.55;
+      }
+      .proj {
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+      }
+      footer p {
+        line-height: 1.7;
+      }
+      @media (max-width: 720px) {
+        :root {
+          --sec: 48px;
+        }
+        body {
+          font-size: 16px;
+        }
+        .wrap {
+          padding-inline: 18px;
+        }
+        .about,
+        .phead {
+          grid-template-columns: 1fr;
+        }
+        .about > img {
+          max-width: 220px;
+        }
+        .phead,
+        .brief,
+        .evid {
+          padding: 16px;
+        }
+        .project-grid {
+          grid-template-columns: 1fr;
+        }
+        .project-card dl div {
+          grid-template-columns: 1fr;
+          gap: 2px;
+        }
+        .bgrid,
+        .car,
+        .sgrid,
+        .evgrid {
+          grid-template-columns: 1fr;
+        }
+        .links a {
+          justify-content: center;
+        }
+        .scroll table {
+          min-width: 0;
+        }
+        .scroll thead {
+          display: none;
+        }
+        .scroll tr {
+          display: block;
+          border: 1px solid var(--line);
+          border-radius: 8px;
+          margin-bottom: 12px;
+          padding: 8px 12px;
+        }
+        .scroll td {
+          display: grid;
+          grid-template-columns: 105px 1fr;
+          gap: 8px;
+          border: 0;
+          padding: 7px 0;
+        }
+        .scroll td::before {
+          content: "Info";
+          color: var(--lime);
+          font-size: 12px;
+          font-weight: 700;
+          text-transform: uppercase;
+        }
+        .scroll td:nth-child(1)::before {
+          content: "Area";
+        }
+        .scroll td:nth-child(2)::before {
+          content: "Tool";
+        }
+        .scroll td:nth-child(3)::before {
+          content: "Level";
+        }
+        .scroll td:nth-child(4)::before {
+          content: "Used in";
+        }
+      }
+      /* Readability system */
+      body {
+        font-size: 18px;
+        line-height: 1.75;
+      }
+      .wrap {
+        max-width: 1120px;
+      }
+      main p,
+      .brief p,
+      .evid p,
+      .d p {
+        max-width: 75ch;
+      }
+      main p,
+      .d p,
+      .bgrid p,
+      .car p,
+      .sgrid p {
+        line-height: 1.75;
+      }
+      .sub {
+        font-size: 1.05rem;
+        line-height: 1.7;
+      }
+      h2 {
+        margin-bottom: 18px;
+      }
+      h3,
+      h4,
+      h5 {
+        margin-top: 0;
+      }
+      .facts {
+        gap: 10px;
+      }
+      .facts li {
+        font-size: 0.95rem;
+      }
+      .links {
+        gap: 8px;
+      }
+      .links a {
+        line-height: 1.3;
+      }
+      .about {
+        gap: 40px;
+      }
+      .bgrid,
+      .car,
+      .sgrid,
+      .evgrid {
+        gap: 16px;
+      }
+      .bgrid > div,
+      .car > div,
+      .sgrid > div {
+        padding: 16px 18px;
+      }
+      .bgrid b,
+      .car b,
+      .brief b {
+        font-size: 12px;
+        margin-bottom: 5px;
+      }
+      .project-grid {
+        gap: 16px;
+      }
+      .project-card {
+        min-height: 100%;
+        padding: 20px;
+      }
+      .project-card dl {
+        gap: 12px;
+      }
+      .project-card dl div {
+        grid-template-columns: 112px 1fr;
+      }
+      .project-card dt {
+        padding-top: 1px;
+      }
+      .project-card dd {
+        line-height: 1.65;
+      }
+      .proj {
+        margin: 36px 0;
+      }
+      .phead {
+        gap: 32px;
+        padding: 28px;
+      }
+      .brief,
+      .evid {
+        padding: 24px 28px;
+      }
+      .brief .bgrid {
+        margin-top: 0;
+      }
+      .car {
+        margin-top: 16px;
+      }
+      .learn {
+        margin-top: 18px;
+      }
+      .evgrid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      }
+      .chipl {
+        gap: 8px;
+      }
+      .chipl a {
+        padding: 4px 12px;
+      }
+      .scroll {
+        border-radius: 8px;
+      }
+      .scroll table {
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      th,
+      td {
+        padding: 14px 16px;
+      }
+      summary {
+        padding: 16px 28px;
+      }
+      .d {
+        padding: 12px 28px 28px;
+      }
+      .d h5 {
+        margin-top: 24px;
+      }
+      footer {
+        padding: 48px 0;
+      }
+      @media (max-width: 720px) {
+        body {
+          font-size: 16px;
+          line-height: 1.7;
+        }
+        .wrap {
+          padding-inline: 16px;
+        }
+        section,
+        header,
+        footer {
+          padding-block: 48px;
+        }
+        header {
+          padding-bottom: 40px;
+        }
+        h2 {
+          margin-bottom: 14px;
+        }
+        .lead,
+        .sub {
+          font-size: 1rem;
+        }
+        .facts {
+          gap: 8px;
+        }
+        .facts li {
+          width: 100%;
+        }
+        .about {
+          gap: 24px;
+        }
+        .links {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+        .links a {
+          width: 100%;
+          text-align: center;
+        }
+        .project-grid {
+          grid-template-columns: 1fr;
+          gap: 12px;
+        }
+        .project-card {
+          padding: 16px;
+        }
+        .project-card dl div {
+          grid-template-columns: 1fr;
+          gap: 3px;
+        }
+        .phead {
+          gap: 18px;
+          padding: 16px;
+        }
+        .brief,
+        .evid {
+          padding: 16px;
+        }
+        .bgrid,
+        .car,
+        .sgrid,
+        .evgrid {
+          grid-template-columns: 1fr;
+        }
+        .chips li {
+          font-size: 13px;
+        }
+        .scroll td {
+          grid-template-columns: 92px 1fr;
+        }
+        summary {
+          padding: 14px 16px;
+        }
+        .d {
+          padding: 10px 16px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="#about">About</a><a href="#skills">Skills</a
+      ><a href="#work">Projects</a><a href="#tools">Tools</a
+      ><a href="#freelance">Freelance</a><a href="#contact">Contact</a>
+    </nav>
+    <header>
+      <div class="wrap">
+        <p class="eyebrow">Game production · Project coordination</p>
+        <h1>Turning plans into progress.</h1>
+        <p class="lead">
+          I’m Pornphawit Phueakphian, a game development student at Silpakorn
+          University looking for a game production or project coordination
+          internship in 2027.
+        </p>
+        <ul class="facts">
+          <li><b>5</b> team projects</li>
+          <li><b>Scrum + Kanban</b> in practice</li>
+          <li><b>NSC</b> Development grant</li>
+        </ul>
+        <p class="links">
+          <a class="primary" href="#work">See my projects</a
+          ><a href="#contact">Contact</a>
+        </p>
+      </div>
+    </header>
+    <main>
+      <section id="about">
+        <div class="wrap">
+          <h2>About me and my internship goal</h2>
+          <div class="about">
+            <img
+              src="https://framerusercontent.com/images/GnPyvo0OEUQJO8yvz5bIZXCjGo.jpeg"
+              alt="Pornphawit"
+            />
+            <div>
+              <p>
+                I enjoy being part of a team and helping it work smoothly:
+                organising tasks, keeping departments on the same page and
+                solving problems as they appear.
+              </p>
+              <p>
+                Indie games first drew me in. At Silpakorn University I found
+                that coordinating people and workflows is what I enjoy most.
+              </p>
+              <div class="bgrid">
+                <div>
+                  <b>Education</b>
+                  <p>
+                    Faculty of Information and Communication Technology, Silpakorn University
+B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 2027
+                  </p>
+                </div>
+                <div>
+                  <b>Internship</b>
+                  <p>
+                    Available 2027 · 344+ hours · flexible duration · on-site or
+                    hybrid
+                  </p>
+                </div>
+                <div class="wide2">
+                  <b>What I want to learn</b>
+                  <p>
+                    How experienced production teams plan, communicate and
+                    handle real production challenges across departments.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="skills">
+        <div class="wrap">
+          <h2>Game production skills</h2>
+          <p class="sub">Each skill links to the projects where I used it.</p>
+          <div class="sgrid">
+            <div>
+              <h4>Project Planning &amp; Scheduling</h4>
+              <p>
+                Timelines, milestones, task breakdown and dependencies that keep
+                development on schedule.
+              </p>
+              <p class="used">Used in 3 projects</p>
+              <p class="chipl">
+                <a href="#thisorder">ThisOrder</a
+                ><a href="#datemycars">Date my cars!</a
+                ><a href="#midnightfour">Midnight Four</a>
+              </p>
+            </div>
+            <div>
+              <h4>Workflow Management</h4>
+              <p>Scrum and Kanban, adapted to each department’s needs.</p>
+              <p class="used">Used in 4 projects</p>
+              <p class="chipl">
+                <a href="#thisorder">ThisOrder</a
+                ><a href="#midnightfour">Midnight Four</a
+                ><a href="#nangtalung">Nang Talung</a
+                ><a href="#mypet">my PET</a>
+              </p>
+            </div>
+            <div>
+              <h4>Team Coordination</h4>
+              <p>
+                Clear responsibilities, regular meetings and communication
+                between departments.
+              </p>
+              <p class="used">Used in 3 projects</p>
+              <p class="chipl">
+                <a href="#thisorder">ThisOrder</a
+                ><a href="#datemycars">Date my cars!</a
+                ><a href="#midnightfour">Midnight Four</a>
+              </p>
+            </div>
+            <div>
+              <h4>Risk &amp; issue management</h4>
+              <p>
+                Spotting problems early, analysing them, prioritising and
+                adjusting plans.
+              </p>
+              <p class="used">Used in 3 projects</p>
+              <p class="chipl">
+                <a href="#thisorder">ThisOrder</a
+                ><a href="#datemycars">Date my cars!</a
+                ><a href="#midnightfour">Midnight Four</a>
+              </p>
+            </div>
+            <div>
+              <h4>Progress Tracking</h4>
+              <p>
+                Reviewing task status, regular check-ins and updating timelines.
+              </p>
+              <p class="used">Used in 4 projects</p>
+              <p class="chipl">
+                <a href="#thisorder">ThisOrder</a
+                ><a href="#datemycars">Date my cars!</a
+                ><a href="#nangtalung">Nang Talung</a
+                ><a href="#mypet">my PET</a>
+              </p>
+            </div>
+            <div>
+              <h4>Documentation &amp; Requirements</h4>
+              <p>
+                Project documents, requirements and shared references for team
+                alignment.
+              </p>
+              <p class="used">Used in 3 projects</p>
+              <p class="chipl">
+                <a href="#thisorder">ThisOrder</a
+                ><a href="#datemycars">Date my cars!</a
+                ><a href="#midnightfour">Midnight Four</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="work">
+        <div class="wrap">
+          <h2>Projects: planning and coordination first</h2>
+          <p class="sub">
+            Each project shows the scale, how I managed it, a problem I solved,
+            and the evidence. Technical work is collapsed as supporting detail.
+          </p>
+          <div class="project-grid">
+            <article class="project-card">
+              <h3>ThisOrder <span>5 people · 4 months · Unreal</span></h3>
+              <dl>
+                <div>
+                  <dt>Method</dt>
+                  <dd>
+                    Art on Kanban; programming on Scrum; Google Sheets timeline
+                  </dd>
+                </div>
+                <div>
+                  <dt>Coordination</dt>
+                  <dd>
+                    Team meetings every 3 days; morning meetings for programmers
+                  </dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>Google Sheets, Fork</dd>
+                </div>
+              </dl>
+            </article>
+            <article class="project-card">
+              <h3>Date my cars! <span>5 people · 3 months · Unity</span></h3>
+              <dl>
+                <div>
+                  <dt>Method</dt>
+                  <dd>
+                    Department schedules in Google Sheets; art asset tracker
+                  </dd>
+                </div>
+                <div>
+                  <dt>Coordination</dt>
+                  <dd>
+                    Progress tracking in Sheets; Mixamo as shared reference
+                  </dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>Google Sheets</dd>
+                </div>
+              </dl>
+            </article>
+            <article class="project-card">
+              <h3>Midnight Four <span>7 people · 4 months</span></h3>
+              <dl>
+                <div>
+                  <dt>Method</dt>
+                  <dd>Art on Kanban; programming on Scrum</dd>
+                </div>
+                <div>
+                  <dt>Coordination</dt>
+                  <dd>Shared Kanban tracker; detailed GDD</dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>Google Sheets, Twine</dd>
+                </div>
+              </dl>
+            </article>
+            <article class="project-card">
+              <h3>Nang Talung <span>2 people · 2-day jam</span></h3>
+              <dl>
+                <div>
+                  <dt>Method</dt>
+                  <dd>Scrum-inspired with art and programming sprints</dd>
+                </div>
+                <div>
+                  <dt>Coordination</dt>
+                  <dd>Three daily check-ins at meals</dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>n/a</dd>
+                </div>
+              </dl>
+            </article>
+            <article class="project-card">
+              <h3>my PET <span>8 people · 2-day jam</span></h3>
+              <dl>
+                <div>
+                  <dt>Method</dt>
+                  <dd>Fast-paced Scrum-inspired</dd>
+                </div>
+                <div>
+                  <dt>Coordination</dt>
+                  <dd>Short meeting at every meal</dd>
+                </div>
+                <div>
+                  <dt>Tools</dt>
+                  <dd>n/a</dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+          <article class="proj feat" id="thisorder">
+            <div class="phead">
+              <img
+                src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png"
+                alt="ThisOrder cover"
+              />
+              <div>
+                <span class="tag"
+                  >Featured · Most complete coordination example</span
+                >
+                <h3>ThisOrder (Multiplayer)</h3>
+                <p class="what">
+                  A team-based multiplayer strategy game inspired by
+                  army-management games, with capture points and territory
+                  control. Played over LAN with one host and several clients.
+                </p>
+                <ul class="chips">
+                  <li>5 people: 3 art, 2 programming</li>
+                  <li>4 months · Aug to Nov 2026</li>
+                  <li>Unreal Engine (first project)</li>
+                </ul>
+                <p class="links">
+                  <a
+                    href="https://docs.google.com/spreadsheets/d/1x5MdzOBjaEvT9tTnoIo1kO3cF7N8cAdBKOaKIwfg4bY/htmlview#gid=900918964"
+                    >Timeline</a
+                  ><a
+                    href="https://drive.google.com/drive/folders/1CvOy-EauN3fTiGZ-IaJewdYG_1NVbk4V?usp=sharing"
+                    >Project Files</a
+                  ><a
+                    href="https://docs.google.com/document/d/11Q1cyfNdVPqg7EslCdiBVeND6vjzICDJ/edit?usp=sharing&amp;ouid=115944589418923301169&amp;rtpof=true&amp;sd=true"
+                    >Design document</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="brief">
+              <div class="bgrid">
+                <div>
+                  <b>My role</b>
+                  <p>
+                    Project coordinator, programmer, sound designer. Worked
+                    closely with the main programmer.
+                  </p>
+                </div>
+                <div>
+                  <b>Method</b>
+                  <p>
+                    Google Sheets as the main planner. Art team on a Kanban
+                    board where members pick tasks. Programming team on a
+                    Scrum-inspired routine with sprint planning and progress
+                    reviews.
+                  </p>
+                </div>
+                <div class="wide2">
+                  <b>Coordination</b>
+                  <p>
+                    Full-team meeting every three days in the evening to review
+                    finished work, discuss ongoing tasks and plan next steps.
+                    Short morning meetings for programmers.
+                  </p>
+                </div>
+              </div>
+              <div class="car">
+                <div>
+                  <b>Challenge</b>
+                  <p>
+                    As this was the team's first project using Unreal Engine, multiple programmers frequently modified the same files, resulting in Git merge conflicts and overwritten work.
+                  </p>
+                </div>
+                <div>
+                  <b>Action</b>
+                  <p>
+                    Added daily task descriptions and the files each programmer
+                    would touch. Introduced focused morning meetings and moved
+                    the team from GitHub Desktop to Fork for clearer commit
+                    visibility.
+                  </p>
+                </div>
+                <div>
+                  <b>Result</b>
+                  <p>
+                    This helped reduce overlapping file changes and prevent work from being overwritten. The team
+                    delivered a playable LAN multiplayer demo, tested over
+                    Radmin VPN.
+                  </p>
+                </div>
+              </div>
+              <p class="learn">
+                <b>What I learned</b> Adapting each department’s workflow to its
+                needs, and using better tools to make progress visible.
+              </p>
+            </div>
+            <div class="evid">
+              <h4>Evidence of the process</h4>
+              <div class="evgrid">
+                <figure class="ev">
+                  <img
+                    loading="lazy"
+                    src="https://framerusercontent.com/images/kedtiAenfdZhyJgSvlAkHclvwY.png"
+                    alt="Project timeline (Google Sheets)"
+                  />
+                 <figcaption>Project timeline (Google Sheets)</figcaption>
+                </figure>
+                  <img
+                    loading="lazy"
+                    src="https://framerusercontent.com/images/Qo0YFNyOT8Nga3a2Zv3hwUFn9js.png"
+                    alt="Project timeline (Google Sheets)"
+                  />
+                  <figcaption>Asset Tracker And Progress Tracker</figcaption>
+                </figure>
+                  
+                <figure class="slot" data-file="evidence/thisorder-kanban.png">
+                  <img
+                    loading="lazy"
+                    src="evidence/thisorder-kanban.png"
+                    alt="Art team Kanban board"
+                    onload="this.parentNode.classList.add('ok')"
+                    onerror="this.remove()"
+                  />
+                  <figcaption>Art team Kanban board</figcaption>
+                </figure>
+                <figure
+                  class="slot"
+                  data-file="evidence/thisorder-daily-plan.png"
+                >
+                  <img
+                    loading="lazy"
+                    src="evidence/thisorder-daily-plan.png"
+                    alt="Daily task plan with file ownership"
+                    onload="this.parentNode.classList.add('ok')"
+                    onerror="this.remove()"
+                  />
+                  <figcaption>Daily task plan with file ownership</figcaption>
+                </figure>
+                <figure class="slot" data-file="evidence/thisorder-concept.png">
+                  <img
+                    loading="lazy"
+                    src="evidence/thisorder-concept.png"
+                    alt="Game concept document"
+                    onload="this.parentNode.classList.add('ok')"
+                    onerror="this.remove()"
+                  />
+                  <figcaption>Game concept document</figcaption>
+                </figure>
+              </div>
+            </div>
+            <details>
+              <summary>Technical contributions (supporting)</summary>
+              <div class="d">
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/6RUDT0POmDD9VrqbEyvJQ29TKEA.png"
+                /><img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/r6sLjOb7jKasdEo8REkle0ONtpc.png"
+                /><img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/CKlzVCX90vRE3fQ9rhvAS4mLbtI.png"
+                />
+                <h5>Modular Outfit Customization System</h5>
+                <p>
+                  Developed a modular outfit customization system that allows
+                  character outfits to be managed through separate components
+                  using Data Tables.
+                </p>
+                <p>
+                  Each outfit component stores its configuration data in a Data
+                  Table, making outfit assets easier to organize, manage, and
+                  maintain.
+                </p>
+                <p>
+                  When applying an outfit, the system retrieves the
+                  corresponding data using predefined Row Names, allowing each
+                  component and outfit set to be accessed and configured through
+                  its assigned identifier.
+                </p>
+                <p>
+                  This approach simplifies outfit management and provides a more
+                  structured way to organize and retrieve character
+                  customization data.
+                </p>
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/R9bCMHR34qnYYqVhIdFrp05bkMg.png"
+                />
+                <h5>Dynamic Capture Point &amp; Territory Control System</h5>
+                <p>
+                  Developed a team-based capture point system where players
+                  compete to control designated locations across the game map.
+                </p>
+                <p>The system features three main capture mechanics:</p>
+                <h5>1. Capture Progression</h5>
+                <p>
+                  When players from the same team occupy a capture point without
+                  enemy interference, capture progress gradually increases. Once
+                  the progress reaches its maximum, the point is successfully
+                  captured and the corresponding score is added to the team's
+                  total.
+                </p>
+                <h5>2. Contested Capture Points</h5>
+                <p>
+                  If opposing teams occupy the same capture point while it is
+                  being captured, the capture process immediately pauses.
+                  Progress only resumes when players from one team remain
+                  uncontested within the area.
+                </p>
+                <h5>3. Point Recapture &amp; Reversal</h5>
+                <p>
+                  When an enemy team controls a capture point, the opposing team
+                  must first reduce the existing capture progress before they
+                  can begin capturing it for their own team. This creates an
+                  additional stage in the point-recapture process.
+                </p>
+                <p>
+                  This system introduces dynamic territory control and
+                  encourages teams to coordinate their movements and compete for
+                  strategic positions across the map.
+                </p>
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/009xuO5KLWcLouqv9lMRrm7ju2I.png"
+                />
+                <p>
+                  Since this was an educational project, we implemented a
+                  LAN-based multiplayer system. The player who creates a room
+                  acts as the Host, managing the session and accepting
+                  connections from other players. Other players can join the
+                  session as Clients as long as they are connected to the same
+                  virtual LAN.
+                </p>
+                <p>
+                  To test the multiplayer functionality, we used Radmin VPN to
+                  simulate a LAN environment between players. The testing was
+                  successful, allowing players to connect and play together as
+                  expected.
+                </p>
+                <p>
+                  I continued using Reaper as my primary DAW for voice recording
+                  and audio processing. I applied additional audio effects to
+                  enhance the voice recordings, improve their overall quality,
+                  and create a more immersive and realistic in-game dialogue
+                  experience.
+                </p>
+                <p>
+                  Through this process, I gained further experience in voice
+                  recording, audio editing, and sound processing for game
+                  development.
+                </p>
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/pANtbOFP72oyjgwxfHti4fTKk.png"
+                />
+              </div>
+            </details>
+          </article>
+          <article class="proj feat" id="datemycars">
+            <div class="phead">
+              <img
+                src="https://framerusercontent.com/images/juYWSj36ojGLnAZe3eO6MSBzzUE.png"
+                alt="Date my cars! cover"
+              />
+              <div>
+                <span class="tag">Featured · NSC development grant</span>
+                <h3>Date my cars!</h3>
+                <p class="what">
+                  A racing and dating game with physics-based vehicle driving.
+                  Released as a free playable demo on itch.io.
+                </p>
+                <ul class="chips">
+                  <li>5 people: 3 art, 2 programming</li>
+                  <li>3 months · Jan to Mar 2026</li>
+                  <li>Unity</li>
+                </ul>
+                <p class="links">
+                  <a
+                    href="https://docs.google.com/spreadsheets/d/1dw5RqVeKR7nVxWvYXHAUZlFfokn5tiBW3C7bhPQ5NXo/edit?usp=sharing"
+                    >Timeline</a
+                  ><a href="https://naruchas.itch.io/date-my-cars"
+                    >Project Files</a
+                  ><a href="https://www.youtube.com/watch?v=2gb4G9-d3I8"
+                    >Trailer</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="brief">
+              <div class="bgrid">
+                <div>
+                  <b>My role</b>
+                  <p>Project coordinator, main programmer, sound designer.</p>
+                </div>
+                <div>
+                  <b>Method</b>
+                  <p>
+                    Project schedules in Google Sheets with task breakdown and
+                    department-specific plans. Later added a dedicated asset
+                    schedule for the art team.
+                  </p>
+                </div>
+                <div class="wide2">
+                  <b>Coordination</b>
+                  <p>
+                    Progress tracked in the sheets. Mixamo used as a shared
+                    visual reference so art and programming worked toward the
+                    same look.
+                  </p>
+                </div>
+              </div>
+              <div class="car">
+                <div>
+                  <b>Challenge</b>
+                  <p>
+                    Art assets were hard to track, and teammates pictured the
+                    game differently.
+                  </p>
+                </div>
+                <div>
+                  <b>Action</b>
+                  <p>
+                    Built an asset schedule that divides tasks, assigns owners
+                    and tracks progress.
+                  </p>
+                </div>
+                <div>
+                  <b>Result</b>
+                  <p>
+                    A clear overview of asset ownership. Got selected as an NSC Game Development Grant Recipient.
+                  </p>
+                </div>
+              </div>
+              <p class="learn">
+                <b>What I learned</b> Small workflow adjustments, such as shared
+                references and a clearer schedule, can align a team’s direction.
+              </p>
+            </div>
+            <div class="evid">
+              <h4>Evidence of the process</h4>
+              <div class="evgrid">
+                <figure class="ev">
+                  <img
+                    loading="lazy"
+                    src="https://framerusercontent.com/images/5ewEWSavEIDnBPfLlkVZc0i3Qo.png"
+                    alt="Project timeline (Google Sheets)"
+                  />
+                  <figcaption>Project timeline (Google Sheets)</figcaption>
+                </figure>
+                <figure
+                  class="slot"
+                  data-file="evidence/datemycars-asset-tracker.png"
+                >
+                  <img
+                    loading="lazy"
+                    src="evidence/datemycars-asset-tracker.png"
+                    alt="Art asset tracker"
+                    onload="this.parentNode.classList.add('ok')"
+                    onerror="this.remove()"
+                  />
+                  <figcaption>Art asset tracker</figcaption>
+                </figure>
+              </div>
+            </div>
+            <details>
+              <summary>Technical contributions (supporting)</summary>
+              <div class="d">
+                <div class="video-wrap">
+                  <iframe
+                    allow="
+                      accelerometer;
+                      autoplay;
+                      clipboard-write;
+                      encrypted-media;
+                      gyroscope;
+                      picture-in-picture;
+                      web-share;
+                    "
+                    allowfullscreen=""
+                    height="315"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    src="https://www.youtube.com/embed/2gb4G9-d3I8"
+                    title="Date my cars! Trailer"
+                    width="560"
+                  >
+                  </iframe>
+                </div>
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/K3LlTQg3e7EQRBwDSs0m15r8YU.png"
+                /><img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/zpFbPAjPHUrCLdV6ACAVwuJDJHU.png"
+                />
+                <h5>Physics-Based Vehicle Simulation</h5>
+                <p>
+                  A physics-based vehicle driving system that simulates
+                  real-world engine mechanics through calculations involving
+                  internal engine components and gear ratios. The system focuses
+                  on engine-driven performance without incorporating external
+                  environmental factors such as aerodynamic drag or road surface
+                  conditions. Instead, these factors are treated as idealized
+                  values to simplify the calculations and maintain a manageable
+                  simulation model.
+                </p>
+                <p>
+                  Each vehicle is built around a ScriptableObject-based
+                  configuration system, allowing developers to create,
+                  customize, and modify vehicle stats with ease.
+                </p>
+                <p>
+                  Each vehicle configuration contains parameters such as gear
+                  ratios, engine inertia, torque, and vehicle weight, all of
+                  which directly influence the vehicle's overall speed and
+                  performance.
+                </p>
+                <p>
+                  Developers can define vehicle specifications using calculated
+                  values or directly reference specifications from real-world
+                  vehicles, making it easier to create and balance different
+                  vehicle configurations.
+                </p>
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/OMmkh29rZ2oqvPN8cWz4GJalc.png"
+                />
+                <p>
+                  The engine RPM system uses a point-based graph to define how
+                  vehicle acceleration changes across different engine speeds.
+                  Inspired by real-world automotive dyno graphs, this system
+                  allows developers to fine-tune engine performance by plotting
+                  and adjusting specific points along the curve.
+                </p>
+                <p>
+                  Developers can precisely control how engine performance
+                  responds at different RPM ranges, providing greater
+                  flexibility when configuring individual vehicles.
+                </p>
+                <p>
+                  This system also provides a foundation for future
+                  player-driven vehicle customization, allowing players to
+                  modify engine performance and create their own vehicle setups.
+                </p>
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/IlrhY4ngMsX2kC1Pet2VfdgZMQ.png"
+                />
+                <h5>Dynamic Engine Audio &amp; RPM System</h5>
+                <p>
+                  I was responsible for designing and implementing the game's
+                  audio using Reaper and Wwise.
+                </p>
+                <p>
+                  I used Reaper as a DAW to synthesize and process engine
+                  sounds, while Wwise was used to manage and control different
+                  audio elements within the game.
+                </p>
+                <p>
+                  One of the key features was a dynamic engine audio system
+                  connected to the vehicle's RPM. As the engine RPM increased,
+                  the engine sound responded accordingly, becoming higher in
+                  pitch and faster in playback rate. This created a more dynamic
+                  and responsive engine sound that reflected the vehicle's
+                  performance during gameplay.
+                </p>
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/GqcwNp2FRnNrSVNlLw3CAAGXfyQ.png"
+                />
+              </div>
+            </details>
+          </article>
+          <article class="proj" id="midnightfour">
+            <div class="phead">
+              <img
+                src="https://framerusercontent.com/images/slEJdrDjni2YsBPJCEiDXg7u8.png"
+                alt="Midnight Four cover"
+              />
+              <div>
+                <h3>Midnight Four</h3>
+                <p class="what">
+                  A narrative game where player choices lead to a good or bad
+                  ending through a hidden scoring system.
+                </p>
+                <ul class="chips">
+                  <li>7 people</li>
+                  <li>4 months · Jul to Oct 2025</li>
+                  <li>Unity</li>
+                </ul>
+                <p class="links">
+                  <a
+                    href="https://docs.google.com/spreadsheets/d/1_XnI0_ex5PIbg170kgrasZwHOwJ_R3RVfxmvl1xRcmk/edit?gid=0#gid=0"
+                    >Timeline</a
+                  ><a href="https://naruchas.itch.io/midnight-four"
+                    >Project Files</a
+                  ><a
+                    href="https://docs.google.com/document/d/1mQOHwob7iQ_ZlXQtJiK6ALc_uC7mIYu_/edit?usp=sharing&amp;ouid=115944589418923301169&amp;rtpof=true&amp;sd=true"
+                    >Design document</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="brief">
+              <div class="bgrid">
+                <div>
+                  <b>My role</b>
+                  <p>Main programmer, assistant project coordinator, writer.</p>
+                </div>
+                <div>
+                  <b>Method</b>
+                  <p>
+                    Art team on a shared Google Sheets Kanban tracker, set up
+                    with the project coordinator, who assigned tasks to the
+                    board. Programming team on a Scrum-based approach.
+                  </p>
+                </div>
+                <div class="wide2">
+                  <b>Coordination</b>
+                  <p>
+                    Wrote a detailed Game Design Document as the common
+                    reference for mechanics, features and vision.
+                  </p>
+                </div>
+              </div>
+              <div class="car">
+                <div>
+                  <b>Challenge</b>
+                  <p>I faced limitations in personally playtesting the game.</p>  
+                </div>
+                <div>
+                  <b>Action</b>
+                  <p>
+                    Coordinated with teammates to conduct playtests, gather feedback and identify issues that needed adjustment.
+                  </p>
+                </div>
+                <div>
+                  <b>Result</b>
+                  <p>
+                    Enabled the team to identify gameplay issues through coordinated playtesting and use the feedback to guide further adjustments.
+                  </p>
+                </div>
+              </div>
+              <p class="learn">
+                <b>What I learned</b> Game development needs collaboration as
+                much as technical skill.
+              </p>
+            </div>
+            <div class="evid">
+              <h4>Evidence of the process</h4>
+              <div class="evgrid">
+                <figure class="ev">
+                  <img
+                    loading="lazy"
+                    src="https://framerusercontent.com/images/cRNj8SKswdEWCj5Gzmj0MVJ4RY.png"
+                    alt="Task tracker (Google Sheets)"
+                  />
+                  <figcaption>Task tracker (Google Sheets)</figcaption>
+                </figure>
+                <figure
+                  class="slot"
+                  data-file="evidence/midnightfour-kanban.png"
+                >
+                  <img
+                    loading="lazy"
+                    src="evidence/midnightfour-kanban.png"
+                    alt="Art team Kanban board"
+                    onload="this.parentNode.classList.add('ok')"
+                    onerror="this.remove()"
+                  />
+                  <figcaption>Art team Kanban board</figcaption>
+                </figure>
+                <figure class="slot" data-file="evidence/midnightfour-gdd.png">
+                  <img
+                    loading="lazy"
+                    src="evidence/midnightfour-gdd.png"
+                    alt="Game Design Document"
+                    onload="this.parentNode.classList.add('ok')"
+                    onerror="this.remove()"
+                  />
+                  <figcaption>Game Design Document</figcaption>
+                </figure>
+              </div>
+            </div>
+            <details>
+              <summary>Technical contributions (supporting)</summary>
+              <div class="d">
+                <h5>Custom Dialogue &amp; Choice System</h5>
+                <p>
+                  Developed a custom dialogue system using Scriptable Objects to
+                  store and manage dialogue data.
+                </p>
+                <p>
+                  The system organizes dialogue entries through Arrays, making
+                  dialogue content easier to edit, maintain, and manage without
+                  requiring extensive changes to the underlying code.
+                </p>
+                <p>
+                  It also supports player choices and tracks the results of
+                  their decisions by updating corresponding values in the game's
+                  backend system. These stored values can be used to determine
+                  the consequences of player decisions throughout the narrative.
+                </p>
+                <h5>Narrative Design &amp; Branching Story</h5>
+                <p>
+                  The game focuses primarily on narrative design, featuring two
+                  possible endings: a Good Ending and a Bad Ending.
+                </p>
+                <p>
+                  The ending is determined by a hidden scoring system that
+                  accumulates points based on the player's dialogue choices
+                  throughout the game. These points are tracked internally and
+                  are never revealed to the player.
+                </p>
+                <p>
+                  By keeping the score hidden, players cannot easily predict
+                  which ending they will receive. This creates uncertainty
+                  around their decisions and encourages them to consider the
+                  consequences of their choices throughout the story.
+                </p>
+                <h5>Story Planning with Twine</h5>
+                <p>
+                  I designed and structured the game's narrative using Twine,
+                  mapping out dialogue branches, player choices, and their
+                  corresponding story paths before implementing them into the
+                  game.
+                </p>
+                <p>
+                  <a
+                    href="https://drive.google.com/drive/folders/1RKaNPWTd2FqVFbnRQTWJw7qWD2grsoVo?usp=sharing"
+                    >(FULL DESIGN CLICK HERE)</a
+                  >
+                </p>
+              </div>
+            </details>
+          </article>
+          <article class="proj" id="nangtalung">
+            <div class="phead">
+              <img
+                src="https://framerusercontent.com/images/0MNnWLMCGgjCt3iHgsjBHJLbXs.png"
+                alt="Nang Talung cover"
+              />
+              <div>
+                <h3>Nang Talung</h3>
+                <p class="what">
+                  An audio-driven horror game inspired by Thai shadow puppetry.
+                  Players repeat NPC phrases by voice to progress.
+                </p>
+                <ul class="chips">
+                  <li>2 people</li>
+                  <li>2-day game jam · Dec 2026</li>
+                </ul>
+                <p class="links">
+                  <a href="https://www.youtube.com/watch?v=EgGQK4qZ86k"
+                    >Voice Test</a
+                  ><a href="https://saikayu.itch.io/nang-talung"
+                    >Project Files</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="brief">
+              <div class="bgrid">
+                <div>
+                  <b>My role</b>
+                  <p>Main programmer.</p>
+                </div>
+                <div>
+                  <b>Method</b>
+                  <p>
+                    A Scrum-inspired workflow adapted for a two-day game jam. After planning,
+                    the team checked feasibility, prioritised essential features
+                    and split work into art and programming sprints.
+                  </p>
+                </div>
+                <div class="wide2">
+                  <b>Coordination</b>
+                  <p>
+                    Three daily check-ins at breakfast, lunch and dinner to
+                    review progress and reprioritise.
+                  </p>
+                </div>
+              </div>
+              <div class="car">
+                <div>
+                  <b>Challenge</b>
+                  <p>A two-person team and only two days.</p>
+                </div>
+                <div>
+                  <b>Action</b>
+                  <p>
+                    Removed non-essential features to keep the scope realistic,
+                    and built voice input on Windows Speech-to-Text instead of
+                    an external API.
+                  </p>
+                </div>
+                <div>
+                  <b>Result</b>
+                  <p>
+                    A working voice-driven horror concept, built without
+                    exposing API credentials.
+                  </p>
+                </div>
+              </div>
+              <p class="learn">
+                <b>What I learned</b> Scoping early matters more when time and
+                people are limited.
+              </p>
+            </div>
+
+            <details>
+              <summary>Technical contributions (supporting)</summary>
+              <div class="d">
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/Oydh87DUgxNnF1UghkwtcnAIc.png"
+                /><img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/Pb4ovlmgvemy3xdcVKM8yLLVLs.png"
+                /><img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/Mh3hLO7ahfS44OrRELKXyVqY8.png"
+                />
+                <div class="video-wrap">
+                  <iframe
+                    allow="
+                      accelerometer;
+                      autoplay;
+                      clipboard-write;
+                      encrypted-media;
+                      gyroscope;
+                      picture-in-picture;
+                      web-share;
+                    "
+                    allowfullscreen=""
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    src="https://www.youtube.com/embed/EgGQK4qZ86k"
+                    title="NangTalung Speech To  Text Test"
+                  >
+                  </iframe>
+                </div>
+                <h5>Speech Recognition &amp; Voice Interaction System</h5>
+                <p>
+                  Developed a voice-based interaction system using Windows
+                  Speech-to-Text to enable direct communication between players
+                  and NPCs.
+                </p>
+                <p>
+                  During gameplay, players must activate Windows Speech-to-Text
+                  using the Windows + H shortcut to convert their speech into
+                  text. The game then uses a string-based Contains check to
+                  compare the recognized text against the NPC's expected
+                  dialogue.
+                </p>
+                <p>
+                  Players must correctly repeat the phrases spoken by NPCs to
+                  progress through the game. Incorrect responses result in a
+                  gradual loss of points, eventually leading to a game-over
+                  state if the score reaches its failure threshold.
+                </p>
+                <p>
+                  This system makes voice recognition a core gameplay mechanic,
+                  requiring players to actively listen, understand, and respond
+                  to NPC instructions.
+                </p>
+                <h5>Creative Direction &amp; Technical Decision-Making</h5>
+                <p>
+                  For this Game Jam, I challenged myself to explore a different
+                  creative direction by forming the smallest possible team,
+                  consisting of only two members.
+                </p>
+                <p>
+                  Rather than approaching the theme "Parallel" in a conventional
+                  way, I reinterpreted the traditional Thai shadow puppet
+                  performance, Nang Talung , which features projected
+                  silhouettes on a screen, into a horror experience. I also
+                  wanted to experiment with a new gameplay concept that I had
+                  never implemented before: voice-based interaction as the core
+                  gameplay mechanic.
+                </p>
+                <p>
+                  Initially, I considered integrating a third-party speech-to-text API. However, I had concerns about
+                  exposing the API credentials of the service provider and the
+                  potential security risks of unauthorized API usage. Combined
+                  with the limited development time, I decided to explore an
+                  alternative using Windows' built-in speech recognition
+                  features.
+                </p>
+                <p>
+                  By adapting the Windows Speech-to-Text functionality into the
+                  game, I was able to implement voice-based gameplay without
+                  relying on an external API integration. This decision allowed
+                  us to experiment with a new interaction mechanic while working
+                  within the project's technical and time constraints.
+                </p>
+              </div>
+            </details>
+          </article>
+          <article class="proj" id="mypet">
+            <div class="phead">
+              <img
+                src="https://framerusercontent.com/images/D98O5DxiROGwe011wv3qODWVQ.png"
+                alt="my PET cover"
+              />
+              <div>
+                <h3>my PET is A VERY VERY normal pet</h3>
+                <p class="what">
+                  A point-and-click game where feeding the character changes
+                  hidden stats until it evolves.
+                </p>
+                <ul class="chips">
+                  <li>8 people</li>
+                  <li>2-day game jam · Dec 2025</li>
+                </ul>
+                <p class="links">
+                  <a
+                    href="https://micaki.itch.io/my-pet-is-a-very-very-normal-pet"
+                    >Project Files</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="brief">
+              <div class="bgrid">
+                <div>
+                  <b>My role</b>
+                  <p>
+                    Project coordinator, programmer, sound designer. My first
+                    game jam at university.
+                  </p>
+                </div>
+                <div>
+                  <b>Method</b>
+                  <p>
+                    A fast-paced Scrum-inspired workflow built for two days, prioritising
+                    quick task execution.
+                  </p>
+                </div>
+                <div class="wide2">
+                  <b>Coordination</b>
+                  <p>
+                    A short meeting at every meal: each member shared progress,
+                    completed tasks and issues, and the plan was adjusted.
+                  </p>
+                </div>
+              </div>
+              <div class="car">
+                <div>
+                  <b>Challenge</b>
+                  <p>Only two days to build the game.</p>
+                </div>
+                <div>
+                  <b>Action</b>
+                  <p>
+                    Re-planned at every meal meeting so everyone stayed aligned
+                    with the project goals.
+                  </p>
+                </div>
+                <div>
+                  <b>Result</b>
+                  <p>
+                    A finished jam game and my first experience coordinating a
+                    team under a tight deadline.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <details>
+              <summary>Technical contributions (supporting)</summary>
+              <div class="d">
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/FGcqO4VtRQNG7UywBQh5xS4tnPM.png"
+                /><img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/vIFAuLXARVCnPNOFJZJkQ5vYG0.png"
+                />
+                <h5>Feeding &amp; Evolution System</h5>
+                <p>
+                  Developed a feeding-based progression system that calculates
+                  and updates the character's internal stats whenever the player
+                  provides food.
+                </p>
+                <p>
+                  The system tracks different values behind the scenes and uses
+                  specific conditions or stat thresholds to determine when the
+                  character evolves into its next form. This creates a
+                  progression mechanic where player interactions directly
+                  influence the character's development.
+                </p>
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/ayz6KrFiCV8aDanPwQSbPRoCa8.png"
+                /><img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/xOLJpRHZY5xnSDI2ETBWJNy9Lc.png"
+                />
+              </div>
+            </details>
+          </article>
+        </div>
+      </section>
+      <section id="tools">
+        <div class="wrap">
+          <h2>Tools and game development skills</h2>
+          <p class="sub">Kept separate from the production skills above.</p>
+          <div class="scroll">
+            <table>
+              <tr>
+                <th>Area</th>
+                <th>Tool</th>
+                <th>Level</th>
+                <th>Where I used it</th>
+              </tr>
+              <tr>
+                <td>Project tools</td>
+                <td>Google Sheets</td>
+                <td>Regular use</td>
+                <td>
+                  Main planner in Date my cars!, ThisOrder and Midnight Four
+                </td>
+              </tr>
+              <tr>
+                <td>Project tools</td>
+                <td>ClickUp</td>
+                <td>Basic</td>
+                <td>Task management</td>
+              </tr>
+              <tr>
+                <td>Project tools</td>
+                <td>Git (Fork)</td>
+                <td>Hands-on</td>
+                <td>ThisOrder: reviewing commits and merging branches</td>
+              </tr>
+              <tr>
+                <td>Game development</td>
+                <td>Unity and C#</td>
+                <td>Hands-on</td>
+                <td>Date my cars!, Midnight Four</td>
+              </tr>
+              <tr>
+                <td>Game development</td>
+                <td>Unreal Engine</td>
+                <td>Learning</td>
+                <td>First used in ThisOrder (2026); AI Behaviour Tree</td>
+              </tr>
+              <tr>
+                <td>Game development</td>
+                <td>Twine</td>
+                <td>Hands-on</td>
+                <td>Midnight Four: branching story planning</td>
+              </tr>
+              <tr>
+                <td>Audio</td>
+                <td>Reaper</td>
+                <td>Hands-on</td>
+                <td>Engine sounds, voice recording and processing</td>
+              </tr>
+              <tr>
+                <td>Audio</td>
+                <td>Wwise</td>
+                <td>Hands-on</td>
+                <td>Date my cars!: dynamic engine audio</td>
+              </tr>
+              <tr>
+                <td>Audio</td>
+                <td>Cakewalk by BandLab</td>
+                <td>Basic</td>
+                <td>Music editing and automation curves</td>
+              </tr>
+            </table>
+          </div>
+          <p class="note">
+            Levels: <b>Regular use</b> = used throughout team projects ·
+            <b>Hands-on</b> = used to build features · <b>Basic</b> = limited
+            use · <b>Learning</b> = recently started.
+          </p>
+        </div>
+      </section>
+      <section id="freelance">
+        <div class="wrap">
+          <h2>Freelance experience</h2>
+          <div class="bgrid">
+            <div>
+              <b>Type of work</b>
+              <p>
+                Audio and Game production for clients through freelance platforms and direct commissions.
+              </p>
+            </div>
+            <div>
+              <b>Client communication</b>
+              <p>
+                Worked directly with clients to understand project requirements.
+              </p>
+            </div>
+            <div>
+              <b>Scope management</b>
+              <p>
+                Agreed the specifications before starting and delivered against
+                them.
+              </p>
+            </div>
+            <div>
+              <b>Delivery</b>
+              <p>Delivered work on the agreed deadlines.</p>
+            </div>
+          </div>
+          <p> </p>
+          <p>
+            <p>Work Samples</p>
+            <p class="note">Unity HDRP Lighting & Scene Composition</p>
+          <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/CdpBdWSviCeUQrMl68opEfZGB0.png"     
+                />
+                <img
+                  alt="Project screenshot"
+                  loading="lazy"
+                  src="https://framerusercontent.com/images/YcJQrbqPTLyuDMJXT5uCpGNBr4M.png"     
+                />
+          </p>
+          <p class="links">
+            <a href="https://fastwork.co/user/stamp_ccc/sound-effect-13504918"
+              >Fastwork</a
+            ><a href="https://www.facebook.com/stamp.pornphawit.2025/"
+              >Facebook</a
+            ><a href="https://naruchas.framer.website/">Website</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <h2>Let’s connect</h2>
+        <p>
+          Open to internship opportunities in game production and project
+          coordination.
+        </p>
+        <p class="links">
+          <a href="mailto:scgopen987@gmail.com">scgopen987@gmail.com</a
+          ><a href="https://line.me/ti/p/o9vmXprVu8">Line: stamp_ccc</a
+          ><a href="https://github.com/FrozenSz">GitHub</a>
+        </p>
+      </div>
+    </footer>
+    <canvas id="space" aria-hidden="true"></canvas>
+    <script>
+      (function () {
+        var c = document.getElementById("space"),
+          x = c.getContext("2d"),
+          W,
+          H,
+          stars = [],
+          shoot = [],
+          planets = [];
+        var still = window.matchMedia(
+          "(prefers-reduced-motion: reduce)",
+        ).matches;
+        function size() {
+          var d = window.devicePixelRatio || 1;
+          W = innerWidth;
+          H = innerHeight;
+          c.width = W * d;
+          c.height = H * d;
+          x.setTransform(d, 0, 0, d, 0, 0);
+          var n = Math.min(260, Math.floor((W * H) / 6500));
+          stars = [];
+          for (var i = 0; i < n; i++)
+            stars.push({
+              x: Math.random() * W,
+              y: Math.random() * H,
+              r: Math.random() * 1.4 + 0.2,
+              z: Math.random() * 0.6 + 0.1,
+              t: Math.random() * 6.28,
+              s: Math.random() * 0.02 + 0.005,
+              hue: Math.random() < 0.2 ? "198,243,107" : "255,255,255",
+            });
+          planets = [
+            {
+              x: W * 0.86,
+              y: H * 0.22,
+              r: Math.max(46, W * 0.04),
+              c1: "#3b4a7a",
+              c2: "#10152b",
+              ring: 1,
+            },
+            {
+              x: W * 0.08,
+              y: H * 0.78,
+              r: Math.max(22, W * 0.02),
+              c1: "#c6f36b",
+              c2: "#1a2a10",
+              ring: 0,
+            },
+          ];
+        }
+        function planet(p, t) {
+          var g = x.createRadialGradient(
+            p.x - p.r * 0.4,
+            p.y - p.r * 0.4,
+            p.r * 0.1,
+            p.x,
+            p.y,
+            p.r,
+          );
+          g.addColorStop(0, p.c1);
+          g.addColorStop(1, p.c2);
+          x.globalAlpha = 0.55;
+          if (p.ring) {
+            x.save();
+            x.translate(p.x, p.y);
+            x.rotate(-0.35);
+            x.strokeStyle = "rgba(198,243,107,.35)";
+            x.lineWidth = 3;
+            x.beginPath();
+            x.ellipse(0, 0, p.r * 1.8, p.r * 0.45, 0, Math.PI, 2 * Math.PI);
+            x.stroke();
+            x.restore();
+          }
+          x.fillStyle = g;
+          x.beginPath();
+          x.arc(p.x, p.y + Math.sin(t / 2500 + p.r) * 6, p.r, 0, 6.28);
+          x.fill();
+          if (p.ring) {
+            x.save();
+            x.translate(p.x, p.y + Math.sin(t / 2500 + p.r) * 6);
+            x.rotate(-0.35);
+            x.strokeStyle = "rgba(198,243,107,.4)";
+            x.lineWidth = 3;
+            x.beginPath();
+            x.ellipse(0, 0, p.r * 1.8, p.r * 0.45, 0, 0, Math.PI);
+            x.stroke();
+            x.restore();
+          }
+          x.globalAlpha = 1;
+        }
+        function draw(t) {
+          x.clearRect(0, 0, W, H);
+          var sy = scrollY;
+          for (var i = 0; i < stars.length; i++) {
+            var s = stars[i];
+            s.t += s.s;
+            var a = 0.45 + 0.55 * Math.abs(Math.sin(s.t)),
+              yy = (s.y - sy * s.z * 0.25) % H;
+            if (yy < 0) yy += H;
+            x.fillStyle = "rgba(" + s.hue + "," + a + ")";
+            x.beginPath();
+            x.arc(s.x, yy, s.r, 0, 6.28);
+            x.fill();
+          }
+          for (var k = 0; k < planets.length; k++) planet(planets[k], t);
+          if (!still && Math.random() < 0.006 && shoot.length < 2)
+            shoot.push({
+              x: Math.random() * W,
+              y: Math.random() * H * 0.5,
+              l: 0,
+            });
+          for (var j = shoot.length - 1; j >= 0; j--) {
+            var m = shoot[j];
+            m.l += 9;
+            var ex = m.x + m.l * 0.8,
+              ey = m.y + m.l * 0.45;
+            var g = x.createLinearGradient(
+              m.x + m.l * 0.8 - 90,
+              m.y + m.l * 0.45 - 50,
+              ex,
+              ey,
+            );
+            g.addColorStop(0, "rgba(255,255,255,0)");
+            g.addColorStop(1, "rgba(255,255,255,.9)");
+            x.strokeStyle = g;
+            x.lineWidth = 2;
+            x.beginPath();
+            x.moveTo(ex - 90, ey - 50);
+            x.lineTo(ex, ey);
+            x.stroke();
+            if (m.l > 900) shoot.splice(j, 1);
+          }
+          if (!still) requestAnimationFrame(draw);
+        }
+        size();
+        addEventListener("resize", size);
+        requestAnimationFrame(draw);
+        if (still)
+          addEventListener("scroll", function () {
+            requestAnimationFrame(draw);
+          });
+      })();
+    </script>
+    <div id="lb" hidden></div>
+    <script>
+      if (location.hash === "#edit") document.body.classList.add("edit");
+      document.addEventListener("click", function (e) {
+        var i = e.target.closest(".ev img,.slot img");
+        var lb = document.getElementById("lb");
+        if (i) {
+          lb.innerHTML = '<img src="' + i.src + '" alt="">';
+          lb.hidden = false;
+        } else if (e.target.closest("#lb")) lb.hidden = true;
+      });
+    </script>
+  </body>
+</html>
