@@ -3547,6 +3547,139 @@
         position: relative;
         z-index: 1;
       }
+    
+      /* HERO ART DIRECTION — oversized, off-grid creative-studio typography */
+      @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+      .hero-content {
+        width: min(100%, 1440px);
+        padding: 64px clamp(30px, 6.5vw, 104px);
+        padding-left: 43%;
+        gap: 0;
+      }
+      .hero-content .eyebrow {
+        position: relative;
+        margin: 0 0 24px 6px;
+        padding-left: 18px;
+        color: #f0a04b;
+        font: 700 11px/1.2 "Space Grotesk", sans-serif;
+        letter-spacing: .19em;
+      }
+      .hero-content .eyebrow::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        width: 9px;
+        height: 2px;
+        background: var(--ac);
+      }
+      .hero-content h1 {
+        max-width: 900px;
+        margin: 0 0 22px -7px;
+        color: #f1e7dc;
+        font: 400 clamp(4.1rem, 8.2vw, 8.4rem)/.83 "Archivo Black", Impact, sans-serif;
+        letter-spacing: -.075em;
+        text-transform: uppercase;
+        text-wrap: initial;
+      }
+      .hero-content h1 span {
+        display: inline-block;
+        color: var(--ac);
+        transform: translateX(clamp(14px, 3.2vw, 48px));
+      }
+      .hero-content .hero-copy {
+        max-width: 390px;
+        margin: 4px 0 26px 6px;
+        color: rgba(241,231,220,.78);
+        font: 500 15px/1.7 "Space Grotesk", sans-serif;
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 22px;
+        margin-left: 6px;
+      }
+      .hero-content .hero-cta {
+        min-height: 44px;
+        padding: 11px 16px;
+        gap: 28px;
+        border: 1px solid var(--ac);
+        border-radius: 0;
+        background: var(--ac);
+        color: #17110d;
+        font: 700 12px/1 "Space Grotesk", sans-serif;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        transition: transform .2s ease, background .2s ease, color .2s ease;
+      }
+      .hero-content .hero-cta:hover {
+        transform: translate(4px, -3px);
+        background: transparent;
+        color: var(--ac);
+      }
+      .hero-note {
+        color: rgba(241,231,220,.56);
+        font: 600 9px/1.4 "Space Grotesk", sans-serif;
+        letter-spacing: .15em;
+      }
+      .hero-index {
+        position: absolute;
+        left: clamp(30px, 6.5vw, 104px);
+        bottom: 34px;
+        margin: 0;
+        color: rgba(241,231,220,.52);
+        font: 600 9px/1 "Space Grotesk", sans-serif;
+        letter-spacing: .16em;
+      }
+      .hero-index span { color: var(--ac); padding: 0 8px; }
+      .hero-gecko-section::before {
+        content: "INDEPENDENT / GAME PRODUCTION";
+        position: absolute;
+        z-index: 3;
+        left: 22px;
+        top: 50%;
+        color: rgba(241,231,220,.48);
+        font: 600 9px/1 "Space Grotesk", sans-serif;
+        letter-spacing: .2em;
+        writing-mode: vertical-rl;
+        transform: rotate(180deg) translateY(50%);
+        pointer-events: none;
+      }
+      .hero-image-placeholder::after {
+        background:
+          linear-gradient(90deg, rgba(17,13,10,.04) 0%, rgba(17,13,10,.12) 34%, rgba(17,13,10,.76) 57%, rgba(17,13,10,.97) 76%, #110d0a 100%),
+          linear-gradient(0deg, rgba(17,13,10,.45), transparent 35%);
+      }
+      @media (max-width: 900px) {
+        .hero-content { padding-left: 37%; padding-right: 28px; }
+        .hero-content h1 { font-size: clamp(3.8rem, 8vw, 6.4rem); }
+      }
+      @media (max-width: 620px) {
+        .hero-gecko-section { min-height: 650px; height: calc(100svh - 76px); }
+        .hero-content {
+          padding: 54px 22px 82px;
+          padding-left: 22%;
+          justify-content: center;
+        }
+        .hero-content .eyebrow { margin-bottom: 20px; font-size: 9px; }
+        .hero-content h1 {
+          margin-left: -3px;
+          margin-bottom: 18px;
+          font-size: clamp(3.15rem, 13vw, 5rem);
+          line-height: .88;
+        }
+        .hero-content h1 span { transform: translateX(12px); }
+        .hero-content .hero-copy { max-width: 290px; font-size: 13px; }
+        .hero-actions { align-items: flex-start; flex-direction: column; gap: 12px; }
+        .hero-index { left: 22px; bottom: 22px; font-size: 8px; }
+        .hero-gecko-section::before { left: 8px; font-size: 7px; }
+        .hero-image-placeholder::after {
+          background: linear-gradient(90deg, rgba(17,13,10,.28), rgba(17,13,10,.72) 48%, rgba(17,13,10,.96) 100%),
+                      linear-gradient(0deg, rgba(17,13,10,.35), transparent 40%);
+        }
+      }
+
     </style>
   </head>
   <body>
@@ -3572,11 +3705,14 @@
       <section class="profile" id="about">
         <div class="hero-gecko-section">
           <div class="wrap hero-content">
-            <p class="eyebrow">GAME PRODUCTION · PROJECT COORDINATION</p>
-            <h1>Turning plans<br />into <span>progress.</span></h1>
-            <a class="hero-cta" href="#projects"
-              >Explore My Work <span>→</span></a
-            >
+            <p class="eyebrow">GAME PRODUCTION / PROJECT COORDINATION</p>
+            <h1>Turning<br />plans into<br /><span>progress.</span></h1>
+            <p class="hero-copy">I keep teams aligned, problems visible, and projects moving.</p>
+            <div class="hero-actions">
+              <a class="hero-cta" href="#projects">Explore the work <span>↗</span></a>
+              <span class="hero-note">LESS CHAOS. MORE FOLLOW-THROUGH.</span>
+            </div>
+            <p class="hero-index">PORTFOLIO / 2027 <span>—</span> 01–05 PROJECTS</p>
           </div>
           <div class="hero-image-placeholder">
             <img
