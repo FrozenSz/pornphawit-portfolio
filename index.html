@@ -2460,16 +2460,16 @@
           radial-gradient(ellipse at 20% 18%, rgba(205, 151, 108, 0.035), transparent 38%),
           radial-gradient(ellipse at 82% 72%, rgba(205, 151, 108, 0.025), transparent 42%);
       }
-      /* Faint gecko footprints woven into the page background */
+      /* Oversized, barely-there gecko footprints in the page background */
       body:after {
         content: "";
         position: fixed;
         inset: 0;
         z-index: -1;
         pointer-events: none;
-        opacity: 0.17;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='%23c99b78' opacity='.48'%3E%3Cg transform='translate(48 48) rotate(-28)'%3E%3Cellipse cx='0' cy='5' rx='5' ry='8'/%3E%3Cellipse cx='-9' cy='-7' rx='2.5' ry='4' transform='rotate(-28 -9 -7)'/%3E%3Cellipse cx='-3' cy='-12' rx='2.5' ry='4'/%3E%3Cellipse cx='4' cy='-12' rx='2.5' ry='4'/%3E%3Cellipse cx='10' cy='-7' rx='2.5' ry='4' transform='rotate(28 10 -7)'/%3E%3C/g%3E%3Cg transform='translate(126 126) rotate(152)'%3E%3Cellipse cx='0' cy='5' rx='5' ry='8'/%3E%3Cellipse cx='-9' cy='-7' rx='2.5' ry='4' transform='rotate(-28 -9 -7)'/%3E%3Cellipse cx='-3' cy='-12' rx='2.5' ry='4'/%3E%3Cellipse cx='4' cy='-12' rx='2.5' ry='4'/%3E%3Cellipse cx='10' cy='-7' rx='2.5' ry='4' transform='rotate(28 10 -7)'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-        background-size: 180px 180px;
+        opacity: 0.075;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='%23d2ad91' opacity='.34'%3E%3Cg transform='translate(48 48) rotate(-28) scale(1.7)'%3E%3Cellipse cx='0' cy='5' rx='5' ry='8'/%3E%3Cellipse cx='-9' cy='-7' rx='2.5' ry='4' transform='rotate(-28 -9 -7)'/%3E%3Cellipse cx='-3' cy='-12' rx='2.5' ry='4'/%3E%3Cellipse cx='4' cy='-12' rx='2.5' ry='4'/%3E%3Cellipse cx='10' cy='-7' rx='2.5' ry='4' transform='rotate(28 10 -7)'/%3E%3C/g%3E%3Cg transform='translate(126 126) rotate(152) scale(1.7)'%3E%3Cellipse cx='0' cy='5' rx='5' ry='8'/%3E%3Cellipse cx='-9' cy='-7' rx='2.5' ry='4' transform='rotate(-28 -9 -7)'/%3E%3Cellipse cx='-3' cy='-12' rx='2.5' ry='4'/%3E%3Cellipse cx='4' cy='-12' rx='2.5' ry='4'/%3E%3Cellipse cx='10' cy='-7' rx='2.5' ry='4' transform='rotate(28 10 -7)'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        background-size: 260px 260px;
         background-repeat: repeat;
       }
       .top {
