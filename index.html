@@ -4160,6 +4160,55 @@
           max-height: none;
         }
       }
+
+      /* CONTACT — restore the compact framed gecko at the lower-right. */
+      #contact .contact-panel {
+        display: flex !important;
+        grid-template-columns: none !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        min-height: 260px !important;
+        overflow: hidden !important;
+        padding: 30px 0 0 max(20px, calc((100vw - 1184px) / 2)) !important;
+        gap: 28px !important;
+      }
+      #contact .contact-panel > div {
+        flex: 1 1 auto !important;
+        padding-bottom: 30px !important;
+      }
+      #contact .footer-image-placeholder {
+        display: block !important;
+        flex: 0 0 auto !important;
+        width: clamp(82px, 9vw, 118px) !important;
+        height: clamp(82px, 9vw, 118px) !important;
+        max-width: 118px !important;
+        max-height: 118px !important;
+        margin: 0 0 22px 0 !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        transform: none !important;
+        border: 1px solid rgba(243, 154, 69, 0.55) !important;
+        border-radius: 3px !important;
+        background: #211c17 !important;
+      }
+      @media (max-width: 620px) {
+        #contact .contact-panel {
+          min-height: 220px !important;
+          padding: 24px 18px 0 !important;
+          gap: 12px !important;
+          align-items: flex-end !important;
+        }
+        #contact .contact-panel > div {
+          padding-bottom: 24px !important;
+        }
+        #contact .footer-image-placeholder {
+          width: 72px !important;
+          height: 72px !important;
+          max-width: 72px !important;
+          max-height: 72px !important;
+          margin: 0 0 18px 0 !important;
+        }
+      }
 </style>
   </head>
   <body>
