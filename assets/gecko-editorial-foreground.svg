@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080"><defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d18a50" stop-opacity=".24"/><stop offset=".55" stop-color="#d18a50" stop-opacity="0"/><stop offset="1" stop-color="#d18a50" stop-opacity=".16"/></linearGradient></defs><path d="M0 0H600C480 75 390 130 270 150S90 220 0 290Z" fill="url(#edge)"/><path d="M1920 1080H1330C1450 1000 1540 940 1660 910S1840 850 1920 770Z" fill="url(#edge)"/><g fill="none" stroke="#b66b36" stroke-width="1" opacity=".17"><path d="M0 0C180 110 260 160 420 170"/><path d="M1920 1080C1740 970 1660 920 1500 910"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<defs><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e5a16a" stop-opacity=".3"/><stop offset=".6" stop-color="#d18a50" stop-opacity=".04"/><stop offset="1" stop-color="#b66b36" stop-opacity=".2"/></linearGradient></defs>
+<!-- Cropped, elegant leopard-gecko tail and spot markings at the frame edges -->
+<path d="M-100 70C80 80 190 170 240 300S300 510 430 550S650 520 720 390" fill="none" stroke="url(#edge)" stroke-width="76" stroke-linecap="round"/>
+<path d="M-100 70C80 80 190 170 240 300S300 510 430 550S650 520 720 390" fill="none" stroke="#e1a06b" stroke-opacity=".24" stroke-width="2" stroke-dasharray="3 20"/>
+<path d="M2020 1010C1840 1000 1730 910 1680 780S1620 570 1490 530S1270 560 1200 690" fill="none" stroke="url(#edge)" stroke-width="76" stroke-linecap="round"/>
+<path d="M2020 1010C1840 1000 1730 910 1680 780S1620 570 1490 530S1270 560 1200 690" fill="none" stroke="#e1a06b" stroke-opacity=".24" stroke-width="2" stroke-dasharray="3 20"/>
+<g fill="#e2a16a" opacity=".22">
+ <ellipse cx="130" cy="190" rx="10" ry="7" transform="rotate(28 130 190)"/><ellipse cx="185" cy="270" rx="8" ry="6" transform="rotate(28 185 270)"/><ellipse cx="260" cy="365" rx="11" ry="7" transform="rotate(28 260 365)"/><ellipse cx="365" cy="470" rx="9" ry="6"/>
+ <ellipse cx="1790" cy="890" rx="10" ry="7" transform="rotate(28 1790 890)"/><ellipse cx="1735" cy="810" rx="8" ry="6" transform="rotate(28 1735 810)"/><ellipse cx="1660" cy="715" rx="11" ry="7" transform="rotate(28 1660 715)"/><ellipse cx="1555" cy="610" rx="9" ry="6"/>
+</g>
+</svg>
