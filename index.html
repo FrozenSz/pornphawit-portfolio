@@ -156,6 +156,25 @@
           #1b1511;
         border-top: 1px solid var(--line);
       }
+      /* Ultra-subtle catalogue texture inspired by ReptTown. */
+      section:not(.detail) {
+        position: relative;
+        isolation: isolate;
+      }
+      section:not(.detail)::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        opacity: .34;
+        background-image:
+          radial-gradient(circle, rgba(218, 174, 132, .10) .75px, transparent .95px),
+          radial-gradient(circle, rgba(218, 174, 132, .055) .65px, transparent .9px);
+        background-size: 22px 22px, 22px 22px;
+        background-position: 0 0, 11px 11px;
+        mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+      }
       h2 {
         font-size: 1.5rem;
         line-height: 1.25;
