@@ -457,6 +457,72 @@
       .dhead h1 {
         font-size: 1.8rem;
       }
+      /* Lead with production scale, schedule, ownership and toolchain. */
+      .project-metrics {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+        margin: 18px 0 26px;
+      }
+      .project-metric {
+        min-width: 0;
+        padding: 15px 16px 16px;
+        border: 1px solid var(--line);
+        border-top: 2px solid var(--ac);
+        background: linear-gradient(145deg, rgba(190, 137, 94, .11), rgba(31, 24, 19, .48));
+      }
+      .project-metric .metric-label {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--mute);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+      }
+      .project-metric strong {
+        display: block;
+        color: var(--ink);
+        font-size: clamp(17px, 2vw, 23px);
+        line-height: 1.2;
+      }
+      .project-metric small {
+        display: block;
+        margin-top: 6px;
+        color: var(--mute);
+        font-size: 12px;
+        line-height: 1.4;
+      }
+      .project-metric.role-metric {
+        background: linear-gradient(145deg, rgba(190, 137, 94, .2), rgba(31, 24, 19, .58));
+      }
+      .project-metric.role-metric strong {
+        color: var(--ac);
+        font-size: 18px;
+      }
+      .project-toolchain {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin: -12px 0 26px;
+        color: var(--mute);
+        font-size: 12px;
+      }
+      .project-toolchain b {
+        margin-right: 4px;
+        color: var(--ink);
+        font-size: 11px;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+      }
+      .project-toolchain span {
+        padding: 5px 9px;
+        border: 1px solid var(--line);
+        border-radius: 3px;
+        background: rgba(255,255,255,.025);
+        color: var(--ink);
+      }
       .what {
         color: var(--mute);
         max-width: 70ch;
@@ -621,6 +687,17 @@
         }
         .dhead {
           flex-direction: column;
+        }
+        .project-metrics {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 8px;
+          margin: 14px 0 22px;
+        }
+        .project-metric {
+          padding: 12px;
+        }
+        .project-metric strong {
+          font-size: 18px;
         }
       }
       .spec tr:first-child th {
@@ -3953,6 +4030,13 @@
           </div>
           <span class="badge solid">Most complete coordination example</span>
         </div>
+        <div class="project-metrics" aria-label="ThisOrder project overview">
+          <div class="project-metric"><span class="metric-label">Team size</span><strong>5 people</strong><small>3 Art · 2 Programming</small></div>
+          <div class="project-metric"><span class="metric-label">Production period</span><strong>4 months</strong><small>Aug – Nov 2026</small></div>
+          <div class="project-metric"><span class="metric-label">Game engine</span><strong>Unreal Engine</strong><small>First team project with Unreal</small></div>
+          <div class="project-metric role-metric"><span class="metric-label">My production role</span><strong>Project Coordinator</strong><small>Also Programmer · Sound Designer</small></div>
+        </div>
+        <div class="project-toolchain"><b>Tools &amp; workflow</b><span>Google Sheets</span><span>Fork</span><span>Unreal Engine</span><span>Radmin VPN</span><span>Kanban</span><span>Scrum</span></div>
         <div class="dgrid">
           <div class="main">
             <img
@@ -4172,28 +4256,7 @@
           </div>
           <aside>
             <div class="side">
-              <h3>Project facts</h3>
-              <table class="spec">
-                <tr>
-                  <th>Team</th>
-                  <td>5 people: 3 art, 2 programming</td>
-                </tr>
-                <tr>
-                  <th>Duration</th>
-                  <td>4 months · Aug to Nov 2026</td>
-                </tr>
-                <tr>
-                  <th>Engine</th>
-                  <td>Unreal Engine (first project)</td>
-                </tr>
-                <tr>
-                  <th>My role</th>
-                  <td>
-                    Project coordinator, programmer, sound designer. Worked
-                    closely with the main programmer.
-                  </td>
-                </tr>
-              </table>
+              <h3>Project resources</h3>
               <p class="links">
                 <a
                   href="https://docs.google.com/spreadsheets/d/1x5MdzOBjaEvT9tTnoIo1kO3cF7N8cAdBKOaKIwfg4bY/htmlview#gid=900918964"
@@ -4226,6 +4289,13 @@
           </div>
           <span class="badge solid">NSC development grant</span>
         </div>
+        <div class="project-metrics" aria-label="Date my cars project overview">
+          <div class="project-metric"><span class="metric-label">Team size</span><strong>5 people</strong><small>3 Art · 2 Programming</small></div>
+          <div class="project-metric"><span class="metric-label">Production period</span><strong>3 months</strong><small>Jan – Mar 2026</small></div>
+          <div class="project-metric"><span class="metric-label">Game engine</span><strong>Unity</strong><small>Playable demo on itch.io</small></div>
+          <div class="project-metric role-metric"><span class="metric-label">My production role</span><strong>Project Coordinator</strong><small>Also Main Programmer · Sound Designer</small></div>
+        </div>
+        <div class="project-toolchain"><b>Tools &amp; workflow</b><span>Google Sheets</span><span>Mixamo</span><span>Unity</span><span>Reaper</span><span>Wwise</span></div>
         <div class="dgrid">
           <div class="main">
             <img
@@ -4418,25 +4488,7 @@
           </div>
           <aside>
             <div class="side">
-              <h3>Project facts</h3>
-              <table class="spec">
-                <tr>
-                  <th>Team</th>
-                  <td>5 people: 3 art, 2 programming</td>
-                </tr>
-                <tr>
-                  <th>Duration</th>
-                  <td>3 months · Jan to Mar 2026</td>
-                </tr>
-                <tr>
-                  <th>Engine</th>
-                  <td>Unity</td>
-                </tr>
-                <tr>
-                  <th>My role</th>
-                  <td>Project coordinator, main programmer, sound designer.</td>
-                </tr>
-              </table>
+              <h3>Project resources</h3>
               <p class="links">
                 <a
                   href="https://docs.google.com/spreadsheets/d/1dw5RqVeKR7nVxWvYXHAUZlFfokn5tiBW3C7bhPQ5NXo/edit?usp=sharing"
