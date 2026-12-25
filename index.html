@@ -48,9 +48,100 @@ body{overflow-x:hidden}.spots{display:grid;gap:0;margin:24px calc(50% - 50vw) 28
 @media(max-width:820px){.banner{min-height:420px;align-items:flex-end}.banner::before{background:linear-gradient(0deg,rgba(0,0,0,.88) 0,rgba(0,0,0,.45) 60%,rgba(0,0,0,.1) 100%)}}
 
 .bvid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:0;pointer-events:none;opacity:0;transition:opacity .5s;object-fit:cover}.bvid.on{opacity:1}.banner .bn{pointer-events:none}.banner .bn a{pointer-events:auto}
+
+/* Layout refinement: reduce card framing while preserving the original colour palette. */
+section{padding:48px 0}
+h2{border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:14px}
+.profile .pcard{border:0;border-radius:0;padding:24px 0;gap:32px}
+.pcard img{border-radius:4px}
+.profile .bgrid,.bgrid,.sgrid{gap:0;margin-top:18px}
+.bgrid>div,.sgrid>div{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 16px 14px 0}
+.profile .bgrid>div{padding:12px 16px 12px 0}
+.facts{gap:12px}
+.chipl{gap:10px}
+.chipl a{border:0;border-radius:0;padding:0;text-decoration:underline;text-underline-offset:3px}
+.filters{gap:12px;margin:16px 0 10px}
+.chip{background:transparent;border:0;border-radius:0;padding:5px 2px}
+.chip.on{background:var(--ac);border:0}
+.sort select{border-radius:3px}
+.grid{display:block;border-top:1px solid var(--line)}
+.grid .card{display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:22px;align-items:center;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:18px 0;overflow:visible}
+.grid .card:hover{border-color:var(--line)}
+.grid .cimg{background:transparent}
+.grid .cimg img{aspect-ratio:16/10;object-fit:cover}
+.cbody{padding:0;gap:7px}
+.cbody h3{font-size:1.15rem}
+.cbody h3 a{text-decoration:none}
+.cbody h3 a:hover{text-decoration:underline}
+dl{border-top:0;padding-top:2px;grid-template-columns:1fr 1fr;gap:3px 16px}
+dl div{grid-template-columns:70px 1fr}
+.more{margin-top:4px}
+.spots{margin:24px calc(50% - 50vw) 28px;gap:0}
+.spots .card{border:0;border-bottom:1px solid var(--line)}
+.banner{min-height:clamp(380px,58vh,540px)}
+.bn{width:100%;max-width:1140px;margin:auto;padding:48px 20px}
+.bb{border-radius:4px;padding:9px 18px}
+.bb.ghost{border-width:1px}
+.badge,.badge.solid{border-radius:3px}
+table{border:0}
+th,td{padding:11px 12px}
+.links{gap:14px}
+.links a{border:0;border-radius:0;padding:3px 0;text-decoration:underline;text-underline-offset:4px}
+.dcover{border:0;border-radius:4px}
+.side{border:0;border-left:1px solid var(--line);border-radius:0;padding:4px 0 4px 18px}
+.tech{border:0;border-top:1px solid var(--line);border-radius:0}
+.tech summary{padding:14px 0}
+.d{padding:4px 0 16px}
+.evgrid{gap:22px}
+.evgrid img{border:0;border-radius:4px}
+.slot.ok{border:0;border-top:1px dashed var(--line);padding:12px 0}
+@media(max-width:820px){
+  .grid .card{grid-template-columns:1fr;gap:12px}
+  .grid .cimg img{aspect-ratio:16/9}
+  .profile .pcard{gap:18px}
+  .profile .bgrid{grid-template-columns:1fr}
+  .side{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}
+  .bn{padding:28px 20px}
+  .facts{gap:10px}
+}
+
+
+/* Personal identity: a restrained project index, inspired by catalogue interfaces. */
+.logo{display:flex;flex-direction:column;gap:0;line-height:1.15}
+.logo small{font-size:9px;letter-spacing:.13em;color:var(--mute);font-weight:600;margin-top:4px}
+#q{border-radius:3px;border-color:var(--line);background:#0b0e0c}
+.section-code{font-size:11px;letter-spacing:.16em;font-weight:600;color:var(--ac);margin:0 0 7px}
+.catalog-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:12px;margin-top:26px}
+.catalog-head .gh{margin:0;color:var(--ink);font-size:1rem}
+.catalog-note{font-size:10px;letter-spacing:.12em;color:var(--mute)}
+.record-tag{display:flex;justify-content:space-between;gap:12px;color:var(--ac);font-size:10px;letter-spacing:.11em;font-weight:600;margin:0 0 5px}
+.record-tag span+span{color:var(--mute)}
+.sgrid{counter-reset:skill}
+.sgrid>div{counter-increment:skill}
+.sgrid h4{display:flex;align-items:baseline;gap:9px}
+.sgrid h4:before{content:"0" counter(skill);font-size:10px;letter-spacing:.12em;color:var(--ac);font-weight:600;flex:none}
+.filters{border-bottom:1px solid var(--line);padding-bottom:12px}
+.chip{font-size:13px;letter-spacing:.01em}
+.chip.on{border-radius:3px;padding-left:9px;padding-right:9px}
+.count{font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.grid .card{grid-template-columns:minmax(160px,220px) 1fr}
+.grid .cimg img{filter:saturate(.9)}
+.grid .card:hover .cimg img{filter:saturate(1.05)}
+.cbody h3{letter-spacing:-.015em}
+.banner .kick{letter-spacing:.14em}
+.detail .section-code{margin-top:18px}
+@media(max-width:820px){
+ .logo small{display:none}
+ .catalog-head{align-items:flex-start;flex-direction:column;gap:2px}
+ .catalog-note{font-size:9px}
+ .record-tag{font-size:9px}
+}
+
+/* Ensure filtered cards are hidden even when layout display rules target them. */
+[hidden]{display:none !important}
 </style></head><body>
-<div class="top"><div class="bar"><a class="logo" href="#top">Pornphawit P.</a><input id="q" type="search" placeholder="Search projects, methods, tools" aria-label="Search projects"><nav><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Contact</a></nav></div></div>
-<main id="top"><section class="profile"><div class="wrap"><div class="pcard"><img src="https://framerusercontent.com/images/GnPyvo0OEUQJO8yvz5bIZXCjGo.jpeg" alt="Pornphawit"><div><p class="eyebrow">Game production · Project coordination · Internship 2027</p><h1>Pornphawit Phueakphian</h1><p class="lead">A game development student at Silpakorn University looking for a game production or project coordination internship in 2027.</p><ul class="facts"><li><b>5</b> team projects</li><li><b>Scrum + Kanban</b> in practice</li><li><b>NSC</b> Development grant</li></ul><p>
+<div class="top"><div class="bar"><a class="logo" href="#top"><span>Pornphawit P.</span><small>GAME PRODUCTION / INDEX</small></a><input id="q" type="search" placeholder="Search projects, roles, workflows…" aria-label="Search projects"><nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Contact</a></nav></div></div>
+<main id="top"><section class="profile"><div class="wrap"><div class="pcard"><img src="https://framerusercontent.com/images/GnPyvo0OEUQJO8yvz5bIZXCjGo.jpeg" alt="Pornphawit"><div><p class="eyebrow">PERSONAL INDEX · GAME PRODUCTION · INTERNSHIP 2027</p><h1>Pornphawit Phueakphian</h1><p class="lead">A game development student at Silpakorn University looking for a game production or project coordination internship in 2027.</p><ul class="facts"><li><b>5</b> team projects</li><li><b>Scrum + Kanban</b> in practice</li><li><b>NSC</b> Development grant</li></ul><p>
                 I enjoy being part of a team and helping it work smoothly:
                 organising tasks, keeping departments on the same page and
                 solving problems as they appear.
@@ -80,7 +171,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
                   </p>
 </div>
 </div></div></section>
-<section id="skills"><div class="wrap"><h2>Game production skills</h2><p class="sub">Each skill lists the projects where I used it.</p><div class="sgrid">
+<section id="skills"><div class="wrap"><p class="section-code">02 / CAPABILITIES</p><h2>Production capabilities</h2><p class="sub">Practical skills, with the projects where each one was applied.</p><div class="sgrid">
 <div>
 <h4>Project Planning &amp; Scheduling</h4>
 <p>
@@ -144,8 +235,8 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 </p>
 </div>
 </div></div></section>
-<section id="projects"><div class="wrap"><h2>Projects</h2><p class="sub">Each project shows its scale and how I managed it. Technical work sits in the supporting section of each project.</p>
-<div class="spots"><article class="card banner" data-id="thisorder" data-type="team" data-method="scrum kanban googlesheets" data-engine="unreal" data-feat="1" data-date="202608" data-team="5" data-text="thisorder (multiplayer) a team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. played over lan with one host and several clients. scrum kanban google sheets" data-yt="0UIErUUaD3Y"><img loading="lazy" src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png" alt=""><div class="bn"><div class="in"><p class="kick">Most complete coordination example</p><h3>ThisOrder (Multiplayer)</h3><p class="what">A team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. Played over LAN with one host and several clients.</p><p class="line">5 people: 3 art, 2 programming · 4 months · Aug to Nov 2026 · Unreal Engine (first project) · Scrum, Kanban, Google Sheets</p><p class="bbtns"><a class="bb" href="#thisorder">View project</a><a class="bb ghost" href="https://docs.google.com/spreadsheets/d/1x5MdzOBjaEvT9tTnoIo1kO3cF7N8cAdBKOaKIwfg4bY/htmlview#gid=900918964">Timeline</a></p></div></div></article><article class="card banner" data-id="datemycars" data-type="team" data-method="googlesheets" data-engine="unity" data-feat="1" data-date="202601" data-team="5" data-text="date my cars! a racing and dating game with physics-based vehicle driving. released as a free playable demo on itch.io. google sheets" data-yt="2gb4G9-d3I8"><img loading="lazy" src="https://framerusercontent.com/images/juYWSj36ojGLnAZe3eO6MSBzzUE.png" alt=""><div class="bn"><div class="in"><p class="kick">NSC development grant</p><h3>Date my cars!</h3><p class="what">A racing and dating game with physics-based vehicle driving. Released as a free playable demo on itch.io.</p><p class="line">5 people: 3 art, 2 programming · 3 months · Jan to Mar 2026 · Unity · Google Sheets</p><p class="bbtns"><a class="bb" href="#datemycars">View project</a><a class="bb ghost" href="https://docs.google.com/spreadsheets/d/1dw5RqVeKR7nVxWvYXHAUZlFfokn5tiBW3C7bhPQ5NXo/edit?usp=sharing">Timeline</a></p></div></div></article></div><h3 class="gh">All projects</h3><div class="filters"><button class="chip on" data-f="all">All projects</button><button class="chip" data-f="team">Team projects</button><button class="chip" data-f="jam">Game jams</button><span class="sep"></span><button class="chip" data-f="kanban">Kanban</button><button class="chip" data-f="scrum">Scrum</button><button class="chip" data-f="unity">Unity</button><button class="chip" data-f="unreal">Unreal</button><label class="sort">Sort <select id="sort"><option value="date">Newest</option><option value="team">Largest team</option></select></label></div><p id="count" class="count"></p><div class="grid" id="grid"><article class="card" data-id="midnightfour" data-type="team" data-method="scrum kanban googlesheets" data-engine="unity" data-feat="0" data-date="202507" data-team="7" data-text="midnight four a narrative game where player choices lead to a good or bad ending through a hidden scoring system. scrum kanban google sheets">
+<section id="projects"><div class="wrap"><p class="section-code">01 / SELECTED WORK</p><h2>Project catalogue</h2><p class="sub">A record of team projects and game jams. Each entry documents the team, workflow, production decisions and supporting technical work.</p>
+<div class="spots"><article class="card banner" data-id="thisorder" data-type="team" data-method="scrum kanban googlesheets" data-engine="unreal" data-feat="1" data-date="202608" data-team="5" data-text="thisorder (multiplayer) a team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. played over lan with one host and several clients. scrum kanban google sheets" data-yt="0UIErUUaD3Y"><img loading="lazy" src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png" alt=""><div class="bn"><div class="in"><p class="kick">01 / Most complete coordination example</p><h3>ThisOrder (Multiplayer)</h3><p class="what">A team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. Played over LAN with one host and several clients.</p><p class="line">5 people: 3 art, 2 programming · 4 months · Aug to Nov 2026 · Unreal Engine (first project) · Scrum, Kanban, Google Sheets</p><p class="bbtns"><a class="bb" href="#thisorder">View project</a><a class="bb ghost" href="https://docs.google.com/spreadsheets/d/1x5MdzOBjaEvT9tTnoIo1kO3cF7N8cAdBKOaKIwfg4bY/htmlview#gid=900918964">Timeline</a></p></div></div></article><article class="card banner" data-id="datemycars" data-type="team" data-method="googlesheets" data-engine="unity" data-feat="1" data-date="202601" data-team="5" data-text="date my cars! a racing and dating game with physics-based vehicle driving. released as a free playable demo on itch.io. google sheets" data-yt="2gb4G9-d3I8"><img loading="lazy" src="https://framerusercontent.com/images/juYWSj36ojGLnAZe3eO6MSBzzUE.png" alt=""><div class="bn"><div class="in"><p class="kick">02 / NSC development grant</p><h3>Date my cars!</h3><p class="what">A racing and dating game with physics-based vehicle driving. Released as a free playable demo on itch.io.</p><p class="line">5 people: 3 art, 2 programming · 3 months · Jan to Mar 2026 · Unity · Google Sheets</p><p class="bbtns"><a class="bb" href="#datemycars">View project</a><a class="bb ghost" href="https://docs.google.com/spreadsheets/d/1dw5RqVeKR7nVxWvYXHAUZlFfokn5tiBW3C7bhPQ5NXo/edit?usp=sharing">Timeline</a></p></div></div></article></div><div class="catalog-head"><h3 class="gh">Project archive</h3><span class="catalog-note">05 RECORDS · FILTER BY TYPE / METHOD / ENGINE</span></div><div class="filters"><button class="chip on" data-f="all">All projects</button><button class="chip" data-f="team">Team projects</button><button class="chip" data-f="jam">Game jams</button><span class="sep"></span><button class="chip" data-f="kanban">Kanban</button><button class="chip" data-f="scrum">Scrum</button><button class="chip" data-f="unity">Unity</button><button class="chip" data-f="unreal">Unreal</button><label class="sort">Sort <select id="sort"><option value="date">Newest</option><option value="team">Largest team</option></select></label></div><p id="count" class="count"></p><div class="grid" id="grid"><article class="card" data-id="midnightfour" data-type="team" data-method="scrum kanban googlesheets" data-engine="unity" data-feat="0" data-date="202507" data-team="7" data-text="midnight four a narrative game where player choices lead to a good or bad ending through a hidden scoring system. scrum kanban google sheets">
 <a class="cimg" href="#midnightfour"><img loading="lazy" src="https://framerusercontent.com/images/slEJdrDjni2YsBPJCEiDXg7u8.png" alt="Midnight Four"></a><div class="cbody"><h3><a href="#midnightfour">Midnight Four</a></h3><p class="role">Main programmer, assistant project coordinator, writer.</p>
 <dl><div><dt>Team</dt><dd>7 people</dd></div><div><dt>Duration</dt><dd>4 months · Jul to Oct 2025</dd></div><div><dt>Method</dt><dd>Scrum, Kanban, Google Sheets</dd></div></dl>
 <p class="more"><a href="#midnightfour">View project details</a></p></div></article><article class="card" data-id="nangtalung" data-type="jam" data-method="scrum" data-engine="" data-feat="0" data-date="202612" data-team="2" data-text="nang talung an audio-driven horror game inspired by thai shadow puppetry. players repeat npc phrases by voice to progress. scrum">
@@ -155,8 +246,8 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 <a class="cimg" href="#mypet"><img loading="lazy" src="https://framerusercontent.com/images/D98O5DxiROGwe011wv3qODWVQ.png" alt="my PET is A VERY VERY normal pet"></a><div class="cbody"><h3><a href="#mypet">my PET is A VERY VERY normal pet</a></h3><p class="role">Project coordinator, programmer, sound designer.</p>
 <dl><div><dt>Team</dt><dd>8 people</dd></div><div><dt>Duration</dt><dd>2-day game jam · Dec 2025</dd></div><div><dt>Method</dt><dd>Scrum</dd></div></dl>
 <p class="more"><a href="#mypet">View project details</a></p></div></article></div><p id="empty" class="count" hidden>No projects match. Clear the filters or search.</p>
-<h3 class="cmp">Compare at a glance</h3>None</div></section>
-<section id="tools"><div class="wrap"><h2>Tools and game development skills</h2>
+</div></section>
+<section id="tools"><div class="wrap"><p class="section-code">03 / WORKING ENVIRONMENT</p><h2>Tools and game development skills</h2>
 
 
 <div class="scroll">
@@ -231,7 +322,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
             use · <b>Learning</b> = recently started.
           </p>
 </div></section>
-<section id="freelance"><div class="wrap"><h2>Freelance experience</h2>
+<section id="freelance"><div class="wrap"><p class="section-code">04 / CLIENT WORK</p><h2>Freelance experience</h2>
 
 <div class="bgrid">
 <div>
@@ -269,7 +360,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 <a href="https://fastwork.co/user/stamp_ccc/sound-effect-13504918">Fastwork</a><a href="https://www.facebook.com/stamp.pornphawit.2025/">Facebook</a><a href="https://naruchas.framer.website/">Website</a>
 </p>
 </div></section></main>
-<footer id="contact"><div class="wrap"><h2>Contact</h2>
+<footer id="contact"><div class="wrap"><p class="section-code">05 / CONTACT</p><h2>Contact</h2>
 
 <p>
           Open to internship opportunities in game production and project
@@ -279,7 +370,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 <a href="mailto:scgopen987@gmail.com">scgopen987@gmail.com</a><a href="https://line.me/ti/p/o9vmXprVu8">Line: stamp_ccc</a><a href="https://github.com/FrozenSz">GitHub</a>
 </p>
 </div></footer><section class="detail" id="thisorder"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
-<div class="dhead"><div><h1>ThisOrder (Multiplayer)</h1><p class="what">A team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. Played over LAN with one host and several clients.</p></div><span class="badge solid">Most complete coordination example</span></div>
+<p class="section-code">PROJECT RECORD / 01</p><div class="dhead"><div><h1>ThisOrder (Multiplayer)</h1><p class="what">A team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. Played over LAN with one host and several clients.</p></div><span class="badge solid">Most complete coordination example</span></div>
 <div class="dgrid"><div class="main"><img class="dcover" src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png" alt="ThisOrder (Multiplayer)">
 <h2>Production summary</h2><table class="spec"><tr><th>Method</th><td>Google Sheets as the main planner. Art team on a Kanban board where members pick tasks. Programming team on a Scrum-inspired routine with sprint planning and progress reviews.</td></tr><tr><th>Coordination</th><td>Full-team meeting every three days in the evening to review finished work, discuss ongoing tasks and plan next steps. Short morning meetings for programmers.</td></tr><tr><th>Challenge</th><td>As this was the team&#x27;s first project using Unreal Engine, multiple programmers frequently modified the same files, resulting in Git merge conflicts and overwritten work.</td></tr><tr><th>Action</th><td>Added daily task descriptions and the files each programmer would touch. Introduced focused morning meetings and moved the team from GitHub Desktop to Fork for clearer commit visibility.</td></tr><tr><th>Result</th><td>This helped reduce overlapping file changes and prevent work from being overwritten. The team delivered a playable LAN multiplayer demo, tested over Radmin VPN.</td></tr><tr><th>What I learned</th><td>Adapting each department’s workflow to its needs, and using better tools to make progress visible.</td></tr></table>
 <h2>Evidence of the process</h2><div class="evgrid"><figure class="ev">
@@ -383,7 +474,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 <img alt="Project screenshot" loading="lazy" src="https://framerusercontent.com/images/pANtbOFP72oyjgwxfHti4fTKk.png"/>
 </div></details></div>
 <aside><div class="side"><h3>Project facts</h3><table class="spec"><tr><th>Team</th><td>5 people: 3 art, 2 programming</td></tr><tr><th>Duration</th><td>4 months · Aug to Nov 2026</td></tr><tr><th>Engine</th><td>Unreal Engine (first project)</td></tr><tr><th>My role</th><td>Project coordinator, programmer, sound designer. Worked closely with the main programmer.</td></tr></table>
-<p class="links"><a href="https://docs.google.com/spreadsheets/d/1x5MdzOBjaEvT9tTnoIo1kO3cF7N8cAdBKOaKIwfg4bY/htmlview#gid=900918964">Timeline</a><a href="https://drive.google.com/drive/folders/1CvOy-EauN3fTiGZ-IaJewdYG_1NVbk4V?usp=sharing">Project Files</a><a href="https://docs.google.com/document/d/11Q1cyfNdVPqg7EslCdiBVeND6vjzICDJ/edit?usp=sharing&amp;ouid=115944589418923301169&amp;rtpof=true&amp;sd=true">Design document</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section><section class="detail" id="datemycars"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
+<p class="links"><a href="https://docs.google.com/spreadsheets/d/1x5MdzOBjaEvT9tTnoIo1kO3cF7N8cAdBKOaKIwfg4bY/htmlview#gid=900918964">Timeline</a><a href="https://drive.google.com/drive/folders/1CvOy-EauN3fTiGZ-IaJewdYG_1NVbk4V?usp=sharing">Project Files</a><a href="https://docs.google.com/document/d/11Q1cyfNdVPqg7EslCdiBVeND6vjzICDJ/edit?usp=sharing&amp;ouid=115944589418923301169&amp;rtpof=true&amp;sd=true">Design document</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section><section class="detail" id="datemycars"><div class="dwrap"><p class="section-code">PROJECT RECORD / 02</p><p class="crumb"><a href="#projects">← All projects</a></p>
 <div class="dhead"><div><h1>Date my cars!</h1><p class="what">A racing and dating game with physics-based vehicle driving. Released as a free playable demo on itch.io.</p></div><span class="badge solid">NSC development grant</span></div>
 <div class="dgrid"><div class="main"><img class="dcover" src="https://framerusercontent.com/images/juYWSj36ojGLnAZe3eO6MSBzzUE.png" alt="Date my cars!">
 <h2>Production summary</h2><table class="spec"><tr><th>Method</th><td>Project schedules in Google Sheets with task breakdown and department-specific plans. Later added a dedicated asset schedule for the art team.</td></tr><tr><th>Coordination</th><td>Progress tracked in the sheets. Mixamo used as a shared visual reference so art and programming worked toward the same look.</td></tr><tr><th>Challenge</th><td>Art assets were hard to track, and teammates pictured the game differently.</td></tr><tr><th>Action</th><td>Built an asset schedule that divides tasks, assigns owners and tracks progress.</td></tr><tr><th>Result</th><td>A clear overview of asset ownership. Got selected as an NSC Game Development Grant Recipient.</td></tr><tr><th>What I learned</th><td>Small workflow adjustments, such as shared references and a clearer schedule, can align a team’s direction.</td></tr></table>
@@ -476,7 +567,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 <img alt="Project screenshot" loading="lazy" src="https://framerusercontent.com/images/GqcwNp2FRnNrSVNlLw3CAAGXfyQ.png"/>
 </div></details></div>
 <aside><div class="side"><h3>Project facts</h3><table class="spec"><tr><th>Team</th><td>5 people: 3 art, 2 programming</td></tr><tr><th>Duration</th><td>3 months · Jan to Mar 2026</td></tr><tr><th>Engine</th><td>Unity</td></tr><tr><th>My role</th><td>Project coordinator, main programmer, sound designer.</td></tr></table>
-<p class="links"><a href="https://docs.google.com/spreadsheets/d/1dw5RqVeKR7nVxWvYXHAUZlFfokn5tiBW3C7bhPQ5NXo/edit?usp=sharing">Timeline</a><a href="https://naruchas.itch.io/date-my-cars">Project Files</a><a href="https://www.youtube.com/watch?v=2gb4G9-d3I8">Trailer</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section><section class="detail" id="midnightfour"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
+<p class="links"><a href="https://docs.google.com/spreadsheets/d/1dw5RqVeKR7nVxWvYXHAUZlFfokn5tiBW3C7bhPQ5NXo/edit?usp=sharing">Timeline</a><a href="https://naruchas.itch.io/date-my-cars">Project Files</a><a href="https://www.youtube.com/watch?v=2gb4G9-d3I8">Trailer</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section><section class="detail" id="midnightfour"><div class="dwrap"><p class="section-code">PROJECT RECORD / 03</p><p class="crumb"><a href="#projects">← All projects</a></p>
 <div class="dhead"><div><h1>Midnight Four</h1><p class="what">A narrative game where player choices lead to a good or bad ending through a hidden scoring system.</p></div></div>
 <div class="dgrid"><div class="main"><img class="dcover" src="https://framerusercontent.com/images/slEJdrDjni2YsBPJCEiDXg7u8.png" alt="Midnight Four">
 <h2>Production summary</h2><table class="spec"><tr><th>Method</th><td>Art team on a shared Google Sheets Kanban tracker, set up with the project coordinator, who assigned tasks to the board. Programming team on a Scrum-based approach.</td></tr><tr><th>Coordination</th><td>Wrote a detailed Game Design Document as the common reference for mechanics, features and vision.</td></tr><tr><th>Challenge</th><td>I faced limitations in personally playtesting the game.</td></tr><tr><th>Action</th><td>Coordinated with teammates to conduct playtests, gather feedback and identify issues that needed adjustment.</td></tr><tr><th>Result</th><td>Enabled the team to identify gameplay issues through coordinated playtesting and use the feedback to guide further adjustments.</td></tr><tr><th>What I learned</th><td>Game development needs collaboration as much as technical skill.</td></tr></table>
@@ -536,7 +627,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 </p>
 </div></details></div>
 <aside><div class="side"><h3>Project facts</h3><table class="spec"><tr><th>Team</th><td>7 people</td></tr><tr><th>Duration</th><td>4 months · Jul to Oct 2025</td></tr><tr><th>Engine</th><td>Unity</td></tr><tr><th>My role</th><td>Main programmer, assistant project coordinator, writer.</td></tr></table>
-<p class="links"><a href="https://docs.google.com/spreadsheets/d/1_XnI0_ex5PIbg170kgrasZwHOwJ_R3RVfxmvl1xRcmk/edit?gid=0#gid=0">Timeline</a><a href="https://naruchas.itch.io/midnight-four">Project Files</a><a href="https://docs.google.com/document/d/1mQOHwob7iQ_ZlXQtJiK6ALc_uC7mIYu_/edit?usp=sharing&amp;ouid=115944589418923301169&amp;rtpof=true&amp;sd=true">Design document</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section><section class="detail" id="nangtalung"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
+<p class="links"><a href="https://docs.google.com/spreadsheets/d/1_XnI0_ex5PIbg170kgrasZwHOwJ_R3RVfxmvl1xRcmk/edit?gid=0#gid=0">Timeline</a><a href="https://naruchas.itch.io/midnight-four">Project Files</a><a href="https://docs.google.com/document/d/1mQOHwob7iQ_ZlXQtJiK6ALc_uC7mIYu_/edit?usp=sharing&amp;ouid=115944589418923301169&amp;rtpof=true&amp;sd=true">Design document</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section><section class="detail" id="nangtalung"><div class="dwrap"><p class="section-code">PROJECT RECORD / 04</p><p class="crumb"><a href="#projects">← All projects</a></p>
 <div class="dhead"><div><h1>Nang Talung</h1><p class="what">An audio-driven horror game inspired by Thai shadow puppetry. Players repeat NPC phrases by voice to progress.</p></div></div>
 <div class="dgrid"><div class="main"><img class="dcover" src="https://framerusercontent.com/images/0MNnWLMCGgjCt3iHgsjBHJLbXs.png" alt="Nang Talung">
 <h2>Production summary</h2><table class="spec"><tr><th>Method</th><td>A Scrum-inspired workflow adapted for a two-day game jam. After planning, the team checked feasibility, prioritised essential features and split work into art and programming sprints.</td></tr><tr><th>Coordination</th><td>Three daily check-ins at breakfast, lunch and dinner to review progress and reprioritise.</td></tr><tr><th>Challenge</th><td>A two-person team and only two days.</td></tr><tr><th>Action</th><td>Removed non-essential features to keep the scope realistic, and built voice input on Windows Speech-to-Text instead of an external API.</td></tr><tr><th>Result</th><td>A working voice-driven horror concept, built without exposing API credentials.</td></tr><tr><th>What I learned</th><td>Scoping early matters more when time and people are limited.</td></tr></table>
@@ -611,7 +702,7 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
                 </p>
 </div></details></div>
 <aside><div class="side"><h3>Project facts</h3><table class="spec"><tr><th>Team</th><td>2 people</td></tr><tr><th>Duration</th><td>2-day game jam · Dec 2026</td></tr><tr><th>My role</th><td>Main programmer.</td></tr></table>
-<p class="links"><a href="https://www.youtube.com/watch?v=EgGQK4qZ86k">Voice Test</a><a href="https://saikayu.itch.io/nang-talung">Project Files</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section><section class="detail" id="mypet"><div class="dwrap"><p class="crumb"><a href="#projects">← All projects</a></p>
+<p class="links"><a href="https://www.youtube.com/watch?v=EgGQK4qZ86k">Voice Test</a><a href="https://saikayu.itch.io/nang-talung">Project Files</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section><section class="detail" id="mypet"><div class="dwrap"><p class="section-code">PROJECT RECORD / 05</p><p class="crumb"><a href="#projects">← All projects</a></p>
 <div class="dhead"><div><h1>my PET is A VERY VERY normal pet</h1><p class="what">A point-and-click game where feeding the character changes hidden stats until it evolves.</p></div></div>
 <div class="dgrid"><div class="main"><img class="dcover" src="https://framerusercontent.com/images/D98O5DxiROGwe011wv3qODWVQ.png" alt="my PET is A VERY VERY normal pet">
 <h2>Production summary</h2><table class="spec"><tr><th>Method</th><td>A fast-paced Scrum-inspired workflow built for two days, prioritising quick task execution.</td></tr><tr><th>Coordination</th><td>A short meeting at every meal: each member shared progress, completed tasks and issues, and the plan was adjusted.</td></tr><tr><th>Challenge</th><td>Only two days to build the game.</td></tr><tr><th>Action</th><td>Re-planned at every meal meeting so everyone stayed aligned with the project goals.</td></tr><tr><th>Result</th><td>A finished jam game and my first experience coordinating a team under a tight deadline.</td></tr></table>
@@ -637,21 +728,153 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
 <p class="links"><a href="https://micaki.itch.io/my-pet-is-a-very-very-normal-pet">Project Files</a></p><a class="btn" href="#contact">Contact about this project</a></div></aside></div></div></section>
 <div id="lb" hidden></div>
 <script>
-if(location.hash==="#edit")document.body.classList.add("edit");
-var grid=document.getElementById("grid"),cards=[].slice.call(document.querySelectorAll(".card")),gcards=[].slice.call(grid.children),act="all",q="";
-function apply(){var n=0;cards.forEach(function(c){var ok=act==="all"||(act==="feat"?c.dataset.feat==="1":act==="team"||act==="jam"?c.dataset.type===act:(c.dataset.method.indexOf(act)>-1||c.dataset.engine===act));if(q&&c.dataset.text.indexOf(q)<0)ok=false;c.hidden=!ok;if(ok)n++});
-document.getElementById("count").textContent="Showing "+n+" of "+cards.length+" projects";document.getElementById("empty").hidden=n>0}
-document.querySelectorAll(".chip").forEach(function(b){b.onclick=function(){document.querySelectorAll(".chip").forEach(function(x){x.classList.remove("on")});b.classList.add("on");act=b.dataset.f;apply()}});
-document.getElementById("q").oninput=function(e){q=e.target.value.toLowerCase().trim();apply();if(q)location.hash="#projects"};
-document.getElementById("sort").onchange=function(e){var k=e.target.value;gcards.sort(function(a,b){return k==="date"?b.dataset.date-a.dataset.date:k==="team"?b.dataset.team-a.dataset.team:(b.dataset.feat-a.dataset.feat)||(b.dataset.date-a.dataset.date)});gcards.forEach(function(c){grid.appendChild(c)})};
-document.addEventListener("click",function(e){var i=e.target.closest(".detail .ev img,.detail .slot img"),lb=document.getElementById("lb");if(i){lb.innerHTML='<img src="'+i.src+'" alt="">';lb.hidden=false}else if(e.target.closest("#lb"))lb.hidden=true});
-apply();
-(function(){var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,canHover=matchMedia("(hover: hover)").matches;if(rm||!canHover)return;
-document.querySelectorAll(".banner[data-yt],.banner[data-mp4]").forEach(function(b){var t,el=null;
- function stop(){clearTimeout(t);if(el){el.remove();el=null}}
- function fit(e){var w=b.clientWidth,h=b.clientHeight,W=Math.max(w,h*16/9);e.style.width=W+"px";e.style.height=(W*9/16)+"px"}
- function show(e){e.className="bvid";fit(e);b.insertBefore(e,b.children[1]);el=e;setTimeout(function(){if(el===e)e.classList.add("on")},700)}
- function yt(){var i=document.createElement("iframe"),id=b.dataset.yt;i.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&mute=1&controls=0&loop=1&playlist="+id+"&playsinline=1&modestbranding=1&rel=0";i.allow="autoplay";i.tabIndex=-1;i.setAttribute("aria-hidden","true");show(i)}
- b.addEventListener("mouseenter",function(){t=setTimeout(function(){if(b.dataset.mp4){var v=document.createElement("video");v.muted=true;v.loop=true;v.playsInline=true;v.autoplay=true;v.src=b.dataset.mp4;v.onerror=function(){if(el===v){stop();if(b.dataset.yt)yt()}};v.onplaying=function(){v.classList.add("on")};show(v);v.play&&v.play().catch(function(){})}else yt()},350)});
- b.addEventListener("mouseleave",stop)})})();
+(function(){
+  if(location.hash==="#edit") document.body.classList.add("edit");
+
+  var grid=document.getElementById("grid");
+  var archiveCards=grid ? Array.prototype.slice.call(grid.querySelectorAll(":scope > .card")) : [];
+  var projectCards=Array.prototype.slice.call(document.querySelectorAll(".spots > .card, #grid > .card"));
+  var chips=Array.prototype.slice.call(document.querySelectorAll(".filters .chip[data-f]"));
+  var search=document.getElementById("q");
+  var sort=document.getElementById("sort");
+  var count=document.getElementById("count");
+  var empty=document.getElementById("empty");
+  var activeFilter="all";
+  var searchTerm="";
+
+  // Add catalogue record labels only to archive entries.
+  archiveCards.forEach(function(card,index){
+    var body=card.querySelector(".cbody");
+    var title=body && body.querySelector("h3");
+    if(!body || !title || body.querySelector(".record-tag")) return;
+    var kind=card.dataset.type==="jam" ? "GAME JAM" : "TEAM PROJECT";
+    var number=String(index+3).padStart(2,"0");
+    var tag=document.createElement("p");
+    tag.className="record-tag";
+    tag.innerHTML="<span>"+number+" / "+kind+"</span><span>"+String(card.dataset.team||"").padStart(2,"0")+" MEMBERS</span>";
+    body.insertBefore(tag,title);
+  });
+
+  function matchesFilter(card){
+    if(activeFilter==="all") return true;
+    if(activeFilter==="team" || activeFilter==="jam") return card.dataset.type===activeFilter;
+    var methods=(card.dataset.method||"").toLowerCase().split(/\s+/);
+    var engine=(card.dataset.engine||"").toLowerCase();
+    return methods.indexOf(activeFilter)!==-1 || engine===activeFilter;
+  }
+
+  function applyFilters(){
+    var visible=0;
+    projectCards.forEach(function(card){
+      var haystack=(card.dataset.text||"").toLowerCase();
+      var matches=matchesFilter(card) && (!searchTerm || haystack.indexOf(searchTerm)!==-1);
+      card.hidden=!matches;
+      if(matches) visible++;
+    });
+    if(count) count.textContent="Showing "+visible+" of "+projectCards.length+" projects";
+    if(empty) empty.hidden=visible!==0;
+  }
+
+  chips.forEach(function(button){
+    button.type="button";
+    button.setAttribute("aria-pressed",button.dataset.f==="all" ? "true" : "false");
+    button.addEventListener("click",function(){
+      activeFilter=button.dataset.f || "all";
+      chips.forEach(function(chip){
+        var selected=chip===button;
+        chip.classList.toggle("on",selected);
+        chip.setAttribute("aria-pressed",selected ? "true" : "false");
+      });
+      applyFilters();
+    });
+  });
+
+  if(search){
+    search.addEventListener("input",function(){
+      searchTerm=search.value.toLowerCase().trim();
+      applyFilters();
+      if(searchTerm && location.hash!=="#projects") location.hash="#projects";
+    });
+  }
+
+  if(sort){
+    sort.addEventListener("change",function(){
+      var key=sort.value;
+      archiveCards.sort(function(a,b){
+        if(key==="team") return Number(b.dataset.team||0)-Number(a.dataset.team||0);
+        return Number(b.dataset.date||0)-Number(a.dataset.date||0);
+      });
+      archiveCards.forEach(function(card){grid.appendChild(card);});
+      applyFilters();
+    });
+  }
+
+  document.addEventListener("click",function(event){
+    var clickedImage=event.target.closest(".detail .ev img,.detail .slot img");
+    var lightbox=document.getElementById("lb");
+    if(clickedImage && lightbox){
+      lightbox.innerHTML="";
+      var image=document.createElement("img");
+      image.src=clickedImage.currentSrc || clickedImage.src;
+      image.alt=clickedImage.alt || "";
+      lightbox.appendChild(image);
+      lightbox.hidden=false;
+    } else if(lightbox && event.target.closest("#lb")){
+      lightbox.hidden=true;
+      lightbox.innerHTML="";
+    }
+  });
+
+  applyFilters();
+
+  // Optional hover video preview for desktop pointers only.
+  (function(){
+    var reducedMotion=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var canHover=window.matchMedia && window.matchMedia("(hover: hover)").matches;
+    if(reducedMotion || !canHover) return;
+    document.querySelectorAll(".banner[data-yt],.banner[data-mp4]").forEach(function(banner){
+      var timer=null,media=null;
+      function stop(){
+        if(timer) window.clearTimeout(timer);
+        timer=null;
+        if(media){media.remove();media=null;}
+      }
+      function fit(element){
+        var width=banner.clientWidth,height=banner.clientHeight;
+        var fittedWidth=Math.max(width,height*16/9);
+        element.style.width=fittedWidth+"px";
+        element.style.height=(fittedWidth*9/16)+"px";
+      }
+      function show(element){
+        element.className="bvid";
+        fit(element);
+        banner.insertBefore(element,banner.children[1]);
+        media=element;
+        window.setTimeout(function(){if(media===element) element.classList.add("on");},700);
+      }
+      function playYoutube(){
+        var frame=document.createElement("iframe"),id=banner.dataset.yt;
+        frame.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&mute=1&controls=0&loop=1&playlist="+id+"&playsinline=1&modestbranding=1&rel=0";
+        frame.allow="autoplay";
+        frame.tabIndex=-1;
+        frame.setAttribute("aria-hidden","true");
+        show(frame);
+      }
+      banner.addEventListener("mouseenter",function(){
+        timer=window.setTimeout(function(){
+          if(banner.dataset.mp4){
+            var video=document.createElement("video");
+            video.muted=true;video.loop=true;video.playsInline=true;video.autoplay=true;
+            video.src=banner.dataset.mp4;
+            video.onerror=function(){if(media===video){stop();if(banner.dataset.yt) playYoutube();}};
+            video.onplaying=function(){video.classList.add("on");};
+            show(video);
+            if(video.play) video.play().catch(function(){});
+          } else if(banner.dataset.yt){playYoutube();}
+        },350);
+      });
+      banner.addEventListener("mouseleave",stop);
+    });
+  })();
+})();
 </script></body></html>
