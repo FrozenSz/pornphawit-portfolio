@@ -5402,77 +5402,6 @@
       footer .footer-bottom { color:#d9d6b8 !important; }
 
     
-/* NATURAL ZOO — real-place photography strip */
-.nature-fieldnotes {
-  position: relative;
-  overflow: hidden;
-  padding: clamp(54px, 7vw, 96px) 0 clamp(58px, 7vw, 100px);
-  background: linear-gradient(180deg, #283618 0%, #1d2b13 100%);
-  color: #fefae0;
-}
-.nature-fieldnotes .fieldnotes-head {
-  display:flex; align-items:end; justify-content:space-between; gap:24px;
-  margin-bottom:26px;
-}
-.nature-fieldnotes .fieldnotes-kicker {
-  color:#dda15e; font-size:.72rem; letter-spacing:.22em; text-transform:uppercase;
-  margin:0 0 12px;
-}
-.nature-fieldnotes h2 {
-  color:#fefae0; margin:0; font-size:clamp(2rem,4.5vw,4rem);
-  letter-spacing:-.055em; line-height:.98; border:0;
-}
-.nature-fieldnotes .fieldnotes-intro {
-  max-width:360px; color:rgba(254,250,224,.72); font-size:.92rem; line-height:1.7; margin:0;
-}
-.fieldnotes-gallery {
-  display:grid; grid-template-columns:1.25fr 1fr 1fr; gap:14px;
-}
-.fieldnotes-card {
-  position:relative; min-height:clamp(230px,31vw,410px); overflow:hidden;
-  border:1px solid rgba(254,250,224,.18); background:#1d2b13;
-}
-.fieldnotes-card:first-child { min-height:clamp(270px,36vw,470px); }
-.fieldnotes-card img {
-  width:100%; height:100%; min-height:inherit; display:block; object-fit:cover;
-  position:absolute; inset:0; transition:transform .8s cubic-bezier(.2,.7,.2,1);
-  filter:saturate(.82) contrast(1.04);
-}
-.fieldnotes-card:hover img { transform:scale(1.045); }
-.fieldnotes-card::after {
-  content:""; position:absolute; inset:28% 0 0;
-  background:linear-gradient(180deg,transparent,rgba(18,29,12,.86));
-  pointer-events:none;
-}
-.fieldnotes-caption {
-  position:absolute; z-index:1; left:20px; right:20px; bottom:18px;
-  color:#fefae0; display:flex; align-items:end; justify-content:space-between; gap:12px;
-}
-.fieldnotes-caption strong {
-  display:block; font-family:inherit; font-size:clamp(1rem,1.6vw,1.35rem);
-  letter-spacing:-.025em; font-weight:600;
-}
-.fieldnotes-caption span {
-  color:#dda15e; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase;
-  white-space:nowrap;
-}
-.fieldnotes-credit {
-  margin:16px 0 0; color:rgba(254,250,224,.48); font-size:.68rem; letter-spacing:.04em;
-}
-.fieldnotes-credit a { color:#dda15e; text-decoration:underline; text-underline-offset:3px; }
-@media(max-width:760px) {
-  .nature-fieldnotes .fieldnotes-head { display:block; }
-  .nature-fieldnotes .fieldnotes-intro { margin-top:16px; }
-  .fieldnotes-gallery { grid-template-columns:1fr 1fr; gap:9px; }
-  .fieldnotes-card, .fieldnotes-card:first-child { min-height:230px; }
-  .fieldnotes-card:first-child { grid-column:1 / -1; min-height:290px; }
-  .fieldnotes-caption { left:13px; right:13px; bottom:13px; }
-}
-@media(max-width:420px) {
-  .fieldnotes-gallery { grid-template-columns:1fr; }
-  .fieldnotes-card, .fieldnotes-card:first-child { grid-column:auto; min-height:245px; }
-}
-
 </style>
   </head>
   <body>
@@ -5573,32 +5502,6 @@
           </div>
         </div>
 
-      <div class="nature-fieldnotes">
-        <div class="wrap">
-          <div class="fieldnotes-head">
-            <div>
-              <p class="fieldnotes-kicker">FIELD NOTES / NATURAL HABITATS</p>
-              <h2>Closer to the<br />living world.</h2>
-            </div>
-            <p class="fieldnotes-intro">A visual pause inspired by real botanical gardens and tropical landscapes — layered greenery, quiet pathways, and natural habitats.</p>
-          </div>
-          <div class="fieldnotes-gallery">
-            <figure class="fieldnotes-card">
-              <img src="https://images.pexels.com/photos/37875528/pexels-photo-37875528.jpeg?cs=srgb&amp;dl=pexels-mag-photography-1501456-37875528.jpg&amp;fm=jpg" alt="Tropical botanical garden path framed by lush palms and foliage" loading="lazy" />
-              <figcaption class="fieldnotes-caption"><strong>Through the Canopy</strong><span>01 / Pathway</span></figcaption>
-            </figure>
-            <figure class="fieldnotes-card">
-              <img src="https://images.pexels.com/photos/37875530/pexels-photo-37875530.jpeg?cs=srgb&amp;dl=pexels-mag-photography-1501456-37875530.jpg&amp;fm=jpg" alt="Naturalistic garden pond surrounded by palms and rocks" loading="lazy" />
-              <figcaption class="fieldnotes-caption"><strong>Still Waters</strong><span>02 / Wetland</span></figcaption>
-            </figure>
-            <figure class="fieldnotes-card">
-              <img src="https://images.pexels.com/photos/23499527/pexels-photo-23499527.jpeg?cs=srgb&amp;dl=pexels-ian-panelo-23499527.jpg&amp;fm=jpg" alt="Sunlit tropical forest with tall trees and dense undergrowth" loading="lazy" />
-              <figcaption class="fieldnotes-caption"><strong>Forest Layers</strong><span>03 / Canopy</span></figcaption>
-            </figure>
-          </div>
-          <p class="fieldnotes-credit">Photography: <a href="https://www.pexels.com/photo/lush-tropical-pathway-in-botanical-garden-37875528/" target="_blank" rel="noopener">MAG Photography</a> and Pexels contributors · Images used as visual references.</p>
-        </div>
-      </div>
       </section>
       <section id="skills">
         <div class="wrap">
