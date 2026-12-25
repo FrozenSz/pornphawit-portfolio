@@ -438,20 +438,22 @@ footer{
 /* Multi-depth Gecko Editorial parallax */
 html{background:#171411}
 body{background:#171411 url("assets/gecko-editorial-base.svg") center center / cover fixed no-repeat;isolation:isolate}
-body:before,body:after{content:none!important;display:none!important}\nbody > :not(.parallax-layer){position:relative;z-index:1}\nbody > .top{position:sticky;top:0;z-index:10}
-.parallax-layer{position:fixed;inset:-12vh 0;z-index:0;pointer-events:none;background-position:center top;background-repeat:repeat-y;background-size:100% 1080px;will-change:transform;transform:translate3d(0,0,0)}
-.parallax-pattern{background-image:url("assets/gecko-editorial-pattern.svg");opacity:.78}
-.parallax-mid{background-image:url("assets/gecko-editorial-mid.svg");opacity:.88}
-.parallax-orbits{background-image:url("assets/gecko-editorial-orbits.svg");opacity:.8}
-.parallax-front{background-image:url("assets/gecko-editorial-foreground.svg");opacity:.9}
-@media(max-width:700px){body{background-attachment:scroll}.parallax-layer{background-size:100% 760px;inset:-8vh 0;opacity:.58}}
+body:before,body:after{content:none!important;display:none!important}
+body > :not(.parallax-layer){position:relative;z-index:1}
+body > .top{position:sticky;top:0;z-index:10}
+.parallax-layer{position:fixed;inset:-18vh 0;z-index:0;pointer-events:none;background-position:center top;background-repeat:repeat-y;will-change:transform;transform:translate3d(0,0,0)}
+.parallax-pattern{background-image:url("assets/gecko-editorial-pattern.svg");background-size:100% 1250px;opacity:.92}
+.parallax-mid{background-image:url("assets/gecko-editorial-mid.svg");background-size:100% 1120px;opacity:.96}
+.parallax-orbits{background-image:url("assets/gecko-editorial-orbits.svg");background-size:100% 980px;opacity:1}
+.parallax-front{background-image:url("assets/gecko-editorial-foreground.svg");background-size:100% 880px;opacity:1}
+@media(max-width:700px){body{background-attachment:scroll}.parallax-layer{inset:-10vh 0;opacity:.78}}
 @media(prefers-reduced-motion:reduce){.parallax-layer{transform:none!important;will-change:auto}}
 
 </style></head><body>
-<div class="parallax-layer parallax-pattern" data-depth="0.10" aria-hidden="true"></div>
-<div class="parallax-layer parallax-mid" data-depth="0.19" aria-hidden="true"></div>
-<div class="parallax-layer parallax-orbits" data-depth="0.30" aria-hidden="true"></div>
-<div class="parallax-layer parallax-front" data-depth="0.43" aria-hidden="true"></div>
+<div class="parallax-layer parallax-pattern" data-depth="0.07" aria-hidden="true"></div>
+<div class="parallax-layer parallax-mid" data-depth="0.18" aria-hidden="true"></div>
+<div class="parallax-layer parallax-orbits" data-depth="0.36" aria-hidden="true"></div>
+<div class="parallax-layer parallax-front" data-depth="0.58" aria-hidden="true"></div>
 <div class="top"><div class="bar"><a class="logo" href="#top"><span class="logo-image-placeholder" role="img" aria-label="Logo image placeholder"><span>LOGO</span></span><span>Pornphawit<span class="logo-dot">.</span></span></a><input id="q" type="search" placeholder="Search projects…" aria-label="Search projects"><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Let’s Connect ↗</a></nav></div></div>
 <main id="top"><section class="profile" id="about">
 <div class="hero-gecko-section">
