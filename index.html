@@ -4141,6 +4141,25 @@
           margin:0 0 -8px 0 !important;
         }
       }
+
+      /* HERO — fill the available screen beneath the sticky navigation. */
+      .profile {
+        padding: 0;
+      }
+      .profile > .hero-gecko-section {
+        width: 100%;
+        height: calc(100svh - 76px);
+        min-height: 560px;
+        max-height: none;
+        margin: 0;
+      }
+      @media (max-width: 620px) {
+        .profile > .hero-gecko-section {
+          height: calc(100svh - 76px);
+          min-height: 560px;
+          max-height: none;
+        }
+      }
 </style>
   </head>
   <body>
