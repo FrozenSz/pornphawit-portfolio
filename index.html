@@ -139,6 +139,14 @@ th,td{padding:11px 12px}
 
 /* Ensure filtered cards are hidden even when layout display rules target them. */
 [hidden]{display:none !important}
+
+/* Personal detail: a quiet field-note element, not a marketplace motif. */
+.profile .bgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.field-note{border-top:1px solid var(--ac)!important;padding:12px 16px 12px 0!important}
+.field-kicker{display:block;color:var(--ac);font-size:10px;letter-spacing:.14em;font-weight:600;margin-bottom:7px}
+.field-title{display:block;color:var(--ink);font-size:14px;font-weight:600;margin-bottom:3px}
+.field-note p{color:var(--mute);font-size:13px;line-height:1.5;margin:0}
+@media(max-width:820px){.profile .bgrid{grid-template-columns:1fr}}
 </style></head><body>
 <div class="top"><div class="bar"><a class="logo" href="#top"><span>Pornphawit P.</span><small>GAME PRODUCTION / INDEX</small></a><input id="q" type="search" placeholder="Search projects, roles, workflows…" aria-label="Search projects"><nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#freelance">Freelance</a><a class="btn" href="#contact">Contact</a></nav></div></div>
 <main id="top"><section class="profile"><div class="wrap"><div class="pcard"><img src="https://framerusercontent.com/images/GnPyvo0OEUQJO8yvz5bIZXCjGo.jpeg" alt="Pornphawit"><div><p class="eyebrow">PERSONAL INDEX · GAME PRODUCTION · INTERNSHIP 2027</p><h1>Pornphawit Phueakphian</h1><p class="lead">A game development student at Silpakorn University looking for a game production or project coordination internship in 2027.</p><ul class="facts"><li><b>5</b> team projects</li><li><b>Scrum + Kanban</b> in practice</li><li><b>NSC</b> Development grant</li></ul><p>
@@ -169,6 +177,12 @@ B.Sc. in Digital Technology for Design (Game) · 2024 to present · expected 202
                     How experienced production teams plan, communicate and
                     handle real production challenges across departments.
                   </p>
+</div>
+
+<div class="field-note">
+  <span class="field-kicker">PERSONAL NOTE / 01</span>
+  <span class="field-title">Outside the production room</span>
+  <p>Reptiles have always been a personal interest — especially geckos, chameleons and bearded dragons.</p>
 </div>
 </div></div></section>
 <section id="skills"><div class="wrap"><p class="section-code">02 / CAPABILITIES</p><h2>Production capabilities</h2><p class="sub">Practical skills, with the projects where each one was applied.</p><div class="sgrid">
