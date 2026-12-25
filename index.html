@@ -899,14 +899,35 @@
         gap: 12px;
       }
       .chipl {
-        gap: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+        margin-top: 12px;
       }
       .chipl a {
-        border: 0;
-        border-radius: 0;
-        padding: 0;
-        text-decoration: underline;
-        text-underline-offset: 3px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 34px;
+        padding: 7px 12px;
+        border: 1px solid rgba(190, 137, 94, .34);
+        border-radius: 4px;
+        background: rgba(190, 137, 94, .075);
+        color: var(--ink);
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1.2;
+        text-decoration: none;
+        transition: background .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
+      }
+      .chipl a:hover,
+      .chipl a:focus-visible {
+        background: var(--ac);
+        border-color: var(--ac);
+        color: #17110d;
+        transform: translateY(-1px);
+        outline: none;
       }
       .filters {
         gap: 12px;
