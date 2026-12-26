@@ -5271,7 +5271,7 @@
               </figure>
             </div>
             <details class="tech">
-              <summary>Technical contributions (supporting)</summary>
+              <summary>Technical Work</summary>
               <div class="d">
                 <img
                   alt="Project screenshot"
@@ -5287,96 +5287,34 @@
                   src="https://framerusercontent.com/images/CKlzVCX90vRE3fQ9rhvAS4mLbtI.png"
                 />
                 <h5>Modular Outfit Customization System</h5>
-                <p>
-                  Developed a modular outfit customization system that allows
-                  character outfits to be managed through separate components
-                  using Data Tables.
-                </p>
-                <p>
-                  Each outfit component stores its configuration data in a Data
-                  Table, making outfit assets easier to organize, manage, and
-                  maintain.
-                </p>
-                <p>
-                  When applying an outfit, the system retrieves the
-                  corresponding data using predefined Row Names, allowing each
-                  component and outfit set to be accessed and configured through
-                  its assigned identifier.
-                </p>
-                <p>
-                  This approach simplifies outfit management and provides a more
-                  structured way to organize and retrieve character
-                  customization data.
-                </p>
+                <p>I set up the outfit system using Unreal Engine Data Tables. Each outfit component has its own data entry.</p>
+                <p>The system uses Row Names to find and apply the selected outfit component.</p>
+                <p>This keeps outfit data separate from the main logic, so each part can be managed on its own.</p>
+                <p>It also makes it easier to add or change outfit parts without rewriting the main system.</p>
                 <img
                   alt="Project screenshot"
                   loading="lazy"
                   src="https://framerusercontent.com/images/R9bCMHR34qnYYqVhIdFrp05bkMg.png"
                 />
                 <h5>Dynamic Capture Point &amp; Territory Control System</h5>
-                <p>
-                  Developed a team-based capture point system where players
-                  compete to control designated locations across the game map.
-                </p>
-                <p>The system features three main capture mechanics:</p>
+                <p>I implemented the capture point logic for both teams, including capture progress, contested points, and recapturing enemy-controlled points.</p>
+                <p>The system has three main rules that determine how a point changes ownership.</p>
                 <h5>1. Capture Progression</h5>
-                <p>
-                  When players from the same team occupy a capture point without
-                  enemy interference, capture progress gradually increases. Once
-                  the progress reaches its maximum, the point is successfully
-                  captured and the corresponding score is added to the team's
-                  total.
-                </p>
+                <p>When players from the same team occupy a point without enemy interference, its capture progress increases until the point is captured and the team receives a score.</p>
                 <h5>2. Contested Capture Points</h5>
-                <p>
-                  If opposing teams occupy the same capture point while it is
-                  being captured, the capture process immediately pauses.
-                  Progress only resumes when players from one team remain
-                  uncontested within the area.
-                </p>
+                <p>When players from opposing teams enter the same point, capture progress pauses. It resumes when only one team remains in the area.</p>
                 <h5>3. Point Recapture &amp; Reversal</h5>
-                <p>
-                  When an enemy team controls a capture point, the opposing team
-                  must first reduce the existing capture progress before they
-                  can begin capturing it for their own team. This creates an
-                  additional stage in the point-recapture process.
-                </p>
-                <p>
-                  This system introduces dynamic territory control and
-                  encourages teams to coordinate their movements and compete for
-                  strategic positions across the map.
-                </p>
+                <p>To take over an enemy-controlled point, the opposing team must first reduce its existing capture progress before capturing it.</p>
+                <p>These rules keep the objective logic consistent and give both teams a clear way to contest and retake points.</p>
                 <img
                   alt="Project screenshot"
                   loading="lazy"
                   src="https://framerusercontent.com/images/009xuO5KLWcLouqv9lMRrm7ju2I.png"
                 />
-                <p>
-                  Since this was an educational project, we implemented a
-                  LAN-based multiplayer system. The player who creates a room
-                  acts as the Host, managing the session and accepting
-                  connections from other players. Other players can join the
-                  session as Clients as long as they are connected to the same
-                  virtual LAN.
-                </p>
-                <p>
-                  To test the multiplayer functionality, we used Radmin VPN to
-                  simulate a LAN environment between players. The testing was
-                  successful, allowing players to connect and play together as
-                  expected.
-                </p>
-                <p>
-                  I continued using Reaper as my primary DAW for voice recording
-                  and audio processing. I applied additional audio effects to
-                  enhance the voice recordings, improve their overall quality,
-                  and create a more immersive and realistic in-game dialogue
-                  experience.
-                </p>
-                <p>
-                  Through this process, I gained further experience in voice
-                  recording, audio editing, and sound processing for game
-                  development.
-                </p>
+                <p>We set up LAN multiplayer with a Host creating the session and other players joining as Clients. Players needed to be connected to the same virtual LAN to join.</p>
+                <p>We used Radmin VPN to simulate a local network and test connections between players.</p>
+                <p>I used Reaper to record and process voice lines for the game. I added audio effects to clean up the recordings and make the dialogue fit the in-game scenes.</p>
+                <p>This was also a chance for me to get more hands-on experience with voice recording and audio editing for games.</p>
                 <img
                   alt="Project screenshot"
                   loading="lazy"
@@ -5505,7 +5443,7 @@
               </figure>
             </div>
             <details class="tech">
-              <summary>Technical contributions (supporting)</summary>
+              <summary>Technical Work</summary>
               <div class="d">
                 <div class="video-wrap">
                   <iframe
@@ -5537,78 +5475,27 @@
                   src="https://framerusercontent.com/images/zpFbPAjPHUrCLdV6ACAVwuJDJHU.png"
                 />
                 <h5>Physics-Based Vehicle Simulation</h5>
-                <p>
-                  A physics-based vehicle driving system that simulates
-                  real-world engine mechanics through calculations involving
-                  internal engine components and gear ratios. The system focuses
-                  on engine-driven performance without incorporating external
-                  environmental factors such as aerodynamic drag or road surface
-                  conditions. Instead, these factors are treated as idealized
-                  values to simplify the calculations and maintain a manageable
-                  simulation model.
-                </p>
-                <p>
-                  Each vehicle is built around a ScriptableObject-based
-                  configuration system, allowing developers to create,
-                  customize, and modify vehicle stats with ease.
-                </p>
-                <p>
-                  Each vehicle configuration contains parameters such as gear
-                  ratios, engine inertia, torque, and vehicle weight, all of
-                  which directly influence the vehicle's overall speed and
-                  performance.
-                </p>
-                <p>
-                  Developers can define vehicle specifications using calculated
-                  values or directly reference specifications from real-world
-                  vehicles, making it easier to create and balance different
-                  vehicle configurations.
-                </p>
+                <p>I built the vehicle system around engine performance rather than using a standard car controller. Each vehicle has its own ScriptableObject settings.</p>
+                <p>These settings include gear ratios, engine inertia, torque, and vehicle weight.</p>
+                <p>The values affect how the car accelerates and performs, giving each vehicle its own driving characteristics.</p>
+                <p>This setup also makes it easier to adjust vehicle specs without changing the main driving logic.</p>
                 <img
                   alt="Project screenshot"
                   loading="lazy"
                   src="https://framerusercontent.com/images/OMmkh29rZ2oqvPN8cWz4GJalc.png"
                 />
-                <p>
-                  The engine RPM system uses a point-based graph to define how
-                  vehicle acceleration changes across different engine speeds.
-                  Inspired by real-world automotive dyno graphs, this system
-                  allows developers to fine-tune engine performance by plotting
-                  and adjusting specific points along the curve.
-                </p>
-                <p>
-                  Developers can precisely control how engine performance
-                  responds at different RPM ranges, providing greater
-                  flexibility when configuring individual vehicles.
-                </p>
-                <p>
-                  This system also provides a foundation for future
-                  player-driven vehicle customization, allowing players to
-                  modify engine performance and create their own vehicle setups.
-                </p>
+                <p>I made an RPM-based performance curve using a point graph inspired by real engine dyno graphs.</p>
+                <p>By adjusting the points on the curve, I could tune how the engine responds at different RPM ranges.</p>
+                <p>This gave me a way to adjust each car's performance without rewriting the vehicle system.</p>
                 <img
                   alt="Project screenshot"
                   loading="lazy"
                   src="https://framerusercontent.com/images/IlrhY4ngMsX2kC1Pet2VfdgZMQ.png"
                 />
                 <h5>Dynamic Engine Audio &amp; RPM System</h5>
-                <p>
-                  I was responsible for designing and implementing the game's
-                  audio using Reaper and Wwise.
-                </p>
-                <p>
-                  I used Reaper as a DAW to synthesize and process engine
-                  sounds, while Wwise was used to manage and control different
-                  audio elements within the game.
-                </p>
-                <p>
-                  One of the key features was a dynamic engine audio system
-                  connected to the vehicle's RPM. As the engine RPM increased,
-                  the engine sound responded accordingly, becoming higher in
-                  pitch and faster in playback rate. This created a more dynamic
-                  and responsive engine sound that reflected the vehicle's
-                  performance during gameplay.
-                </p>
+                <p>I worked on the game's engine sounds using Reaper and Wwise. Reaper was used to create and process the audio, while Wwise handled it in the game.</p>
+                <p>I connected the engine sound to the vehicle's RPM, so its pitch and playback speed change as the engine revs up.</p>
+                <p>This makes the sound respond to what the car is doing instead of playing as a fixed loop.</p>
                 <img
                   alt="Project screenshot"
                   loading="lazy"
@@ -5739,54 +5626,19 @@
               </figure>
             </div>
             <details class="tech">
-              <summary>Technical contributions (supporting)</summary>
+              <summary>Technical Work</summary>
               <div class="d">
                 <h5>Custom Dialogue &amp; Choice System</h5>
-                <p>
-                  Developed a custom dialogue system using Scriptable Objects to
-                  store and manage dialogue data.
-                </p>
-                <p>
-                  The system organizes dialogue entries through Arrays, making
-                  dialogue content easier to edit, maintain, and manage without
-                  requiring extensive changes to the underlying code.
-                </p>
-                <p>
-                  It also supports player choices and tracks the results of
-                  their decisions by updating corresponding values in the game's
-                  backend system. These stored values can be used to determine
-                  the consequences of player decisions throughout the narrative.
-                </p>
+                <p>I created a dialogue system using ScriptableObjects to store dialogue lines and player choices in arrays.</p>
+                <p>This keeps dialogue data separate from the main code, making conversations easier to edit.</p>
+                <p>When a player selects an option, the system updates values used to track their decisions.</p>
                 <h5>Narrative Design &amp; Branching Story</h5>
-                <p>
-                  The game focuses primarily on narrative design, featuring two
-                  possible endings: a Good Ending and a Bad Ending.
-                </p>
-                <p>
-                  The ending is determined by a hidden scoring system that
-                  accumulates points based on the player's dialogue choices
-                  throughout the game. These points are tracked internally and
-                  are never revealed to the player.
-                </p>
-                <p>
-                  By keeping the score hidden, players cannot easily predict
-                  which ending they will receive. This creates uncertainty
-                  around their decisions and encourages them to consider the
-                  consequences of their choices throughout the story.
-                </p>
+                <p>The game has two endings: Good and Bad. Which ending the player gets depends on a hidden score that changes based on their dialogue choices.</p>
+                <p>The score is tracked in the background, so players won't know exactly how close they are to either ending.</p>
+                <p>This keeps the outcome uncertain and lets the choices made throughout the story determine the ending.</p>
                 <h5>Story Planning with Twine</h5>
-                <p>
-                  I designed and structured the game's narrative using Twine,
-                  mapping out dialogue branches, player choices, and their
-                  corresponding story paths before implementing them into the
-                  game.
-                </p>
-                <p>
-                  <a
-                    href="https://drive.google.com/drive/folders/1RKaNPWTd2FqVFbnRQTWJw7qWD2grsoVo?usp=sharing"
-                    >(FULL DESIGN CLICK HERE)</a
-                  >
-                </p>
+                <p>I used Twine to plan the story before implementing it in Unity. It helped me map out dialogue branches, player choices, and where each decision would lead.</p>
+                <p>(FULL DESIGN CLICK HERE)</p>
               </div>
             </details>
           </div>
@@ -5903,7 +5755,7 @@
             </table>
 
             <details class="tech">
-              <summary>Technical contributions (supporting)</summary>
+              <summary>Technical Work</summary>
               <div class="d">
                 <img
                   alt="Project screenshot"
@@ -5937,59 +5789,15 @@
                   </iframe>
                 </div>
                 <h5>Speech Recognition &amp; Voice Interaction System</h5>
-                <p>
-                  Developed a voice-based interaction system using Windows
-                  Speech-to-Text to enable direct communication between players
-                  and NPCs.
-                </p>
-                <p>
-                  During gameplay, players must activate Windows Speech-to-Text
-                  using the Windows + H shortcut to convert their speech into
-                  text. The game then uses a string-based Contains check to
-                  compare the recognized text against the NPC's expected
-                  dialogue.
-                </p>
-                <p>
-                  Players must correctly repeat the phrases spoken by NPCs to
-                  progress through the game. Incorrect responses result in a
-                  gradual loss of points, eventually leading to a game-over
-                  state if the score reaches its failure threshold.
-                </p>
-                <p>
-                  This system makes voice recognition a core gameplay mechanic,
-                  requiring players to actively listen, understand, and respond
-                  to NPC instructions.
-                </p>
-                <h5>Creative Direction &amp; Technical Decision-Making</h5>
-                <p>
-                  For this Game Jam, I challenged myself to explore a different
-                  creative direction by forming the smallest possible team,
-                  consisting of only two members.
-                </p>
-                <p>
-                  Rather than approaching the theme "Parallel" in a conventional
-                  way, I reinterpreted the traditional Thai shadow puppet
-                  performance, Nang Talung , which features projected
-                  silhouettes on a screen, into a horror experience. I also
-                  wanted to experiment with a new gameplay concept that I had
-                  never implemented before: voice-based interaction as the core
-                  gameplay mechanic.
-                </p>
-                <p>
-                  Initially, I considered integrating a third-party
-                  speech-to-text API. However, I had concerns about exposing the
-                  API credentials of the service provider and the potential
-                  security risks of unauthorized API usage. Combined with the
-                  limited development time, I decided to explore an alternative
-                  using Windows' built-in speech recognition features.
-                </p>
-                <p>
-                  By adapting the Windows Speech-to-Text functionality into the
-                  game, I was able to implement voice-based gameplay without
-                  relying on an external API integration. This decision allowed
-                  us to experiment with a new interaction mechanic while working
-                  within the project's technical and time constraints.
-                </p>
+                <p>I implemented voice interaction using Windows Speech-to-Text. Players activate speech recognition with Windows + H, and the recognized text is checked against the NPC's expected dialogue using a string Contains check.</p>
+                <p>If the input matches, the player can continue. Otherwise, they lose points, and reaching the failure threshold triggers a game over.</p>
+                <p>This made voice recognition part of the main gameplay loop, rather than just an optional input method.</p>
+                <p>For this game jam, we worked as a two-person team and wanted to try a different take on the theme "Parallel".</p>
+                <h5>Game Concept &amp; Technical Choices</h5>
+                <p>I came up with the idea of turning Nang Talung, a traditional Thai shadow puppet performance, into a horror game. I also wanted to use voice interaction as the main gameplay mechanic.</p>
+                <p>I considered using an external Speech-to-Text API, but setting it up and handling API credentials seemed unnecessary within the two-day time limit.</p>
+                <p>I decided to use Windows' built-in speech recognition instead.</p>
+                <p>This let us focus on getting the gameplay working without depending on an external API.</p>
               </div>
             </details>
           </div>
@@ -6085,7 +5893,7 @@
             </table>
 
             <details class="tech">
-              <summary>Technical contributions (supporting)</summary>
+              <summary>Technical Work</summary>
               <div class="d">
                 <img
                   alt="Project screenshot"
@@ -6097,18 +5905,8 @@
                   src="https://framerusercontent.com/images/vIFAuLXARVCnPNOFJZJkQ5vYG0.png"
                 />
                 <h5>Feeding &amp; Evolution System</h5>
-                <p>
-                  Developed a feeding-based progression system that calculates
-                  and updates the character's internal stats whenever the player
-                  provides food.
-                </p>
-                <p>
-                  The system tracks different values behind the scenes and uses
-                  specific conditions or stat thresholds to determine when the
-                  character evolves into its next form. This creates a
-                  progression mechanic where player interactions directly
-                  influence the character's development.
-                </p>
+                <p>I worked on the feeding and evolution system. Each time the player feeds the character, the system updates its internal stats based on the selected food.</p>
+                <p>The character evolves when certain stat conditions are met, so different feeding choices can lead to different forms.</p>
                 <img
                   alt="Project screenshot"
                   loading="lazy"
