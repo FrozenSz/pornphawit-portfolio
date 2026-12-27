@@ -6896,13 +6896,22 @@
         }
         function placeAt(left, top, animate) {
           var maxLeft = window.innerWidth - nav.offsetWidth - 12;
+          if (animate) {
+            // Enable the transition BEFORE changing left/top; otherwise the browser
+            // applies the new position immediately and there is nothing to animate.
+            nav.classList.remove("is-snapping");
+            void nav.offsetWidth;
+            nav.classList.add("is-snapping");
+          }
           nav.style.right = "auto";
           nav.style.bottom = "auto";
           nav.style.left = Math.max(12, Math.min(maxLeft, left)) + "px";
           nav.style.top = clampTop(top) + "px";
           if (animate) {
-            nav.classList.add("is-snapping");
-            window.setTimeout(function () { nav.classList.remove("is-snapping"); }, 850);
+            window.clearTimeout(nav._snapTimer);
+            nav._snapTimer = window.setTimeout(function () {
+              nav.classList.remove("is-snapping");
+            }, 900);
           }
         }
         trigger.addEventListener("pointerdown", function () {
@@ -6966,3 +6975,27 @@
     </script>
   </body>
 </html>
+
+
+      /* SNAP ANIMATION — keep the jelly landing visible even when reduced motion is enabled. */
+      .gecko-nav.is-snapping {
+        transition: left .72s cubic-bezier(.18,.82,.22,1), top .72s cubic-bezier(.18,.82,.22,1) !important;
+      }
+      .gecko-nav.is-snapping .gecko-nav-trigger {
+        animation: paw-soft-landing .86s cubic-bezier(.2,.8,.25,1) both !important;
+        transform-origin: center !important;
+      }
+      .gecko-nav.is-snapping .gecko-nav-ripple {
+        animation: paw-landing-ripple .86s ease-out both !important;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .gecko-nav.is-snapping {
+          transition: left .72s cubic-bezier(.18,.82,.22,1), top .72s cubic-bezier(.18,.82,.22,1) !important;
+        }
+        .gecko-nav.is-snapping .gecko-nav-trigger {
+          animation: paw-soft-landing .86s cubic-bezier(.2,.8,.25,1) both !important;
+        }
+        .gecko-nav.is-snapping .gecko-nav-ripple {
+          animation: paw-landing-ripple .86s ease-out both !important;
+        }
+      }
