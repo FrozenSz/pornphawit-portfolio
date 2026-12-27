@@ -4560,6 +4560,49 @@
 
       /* Keep the requested ambient video visible even when reduced motion is enabled. */
 
+
+      /* Gecko paw-shaped buttons for freelance links. */
+      #freelance .links {
+        align-items: center;
+        gap: 14px 10px;
+      }
+      #freelance .links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 142px;
+        min-height: 82px;
+        padding: 28px 18px 10px;
+        border: 0;
+        border-radius: 0;
+        color: #24170e;
+        text-decoration: none;
+        text-underline-offset: 0;
+        background:
+          radial-gradient(ellipse 9px 13px at 20% 19%, var(--ac) 96%, transparent 100%),
+          radial-gradient(ellipse 9px 13px at 39% 10%, var(--ac) 96%, transparent 100%),
+          radial-gradient(ellipse 9px 13px at 61% 10%, var(--ac) 96%, transparent 100%),
+          radial-gradient(ellipse 9px 13px at 80% 19%, var(--ac) 96%, transparent 100%),
+          radial-gradient(ellipse 48% 39% at 50% 64%, var(--ac) 96%, transparent 100%);
+        font-size: 14px;
+        font-weight: 700;
+        transition: filter .2s ease, transform .2s ease;
+      }
+      #freelance .links a:hover {
+        background:
+          radial-gradient(ellipse 9px 13px at 20% 19%, var(--ac) 96%, transparent 100%),
+          radial-gradient(ellipse 9px 13px at 39% 10%, var(--ac) 96%, transparent 100%),
+          radial-gradient(ellipse 9px 13px at 61% 10%, var(--ac) 96%, transparent 100%),
+          radial-gradient(ellipse 9px 13px at 80% 19%, var(--ac) 96%, transparent 100%),
+          radial-gradient(ellipse 48% 39% at 50% 64%, var(--ac) 96%, transparent 100%);
+        border: 0;
+        filter: brightness(1.12);
+        transform: translateY(-3px) rotate(-1deg);
+      }
+      #freelance .links a:focus-visible {
+        outline: 2px solid var(--ink);
+        outline-offset: 3px;
+      }
     </style>
   </head>
   <body>
