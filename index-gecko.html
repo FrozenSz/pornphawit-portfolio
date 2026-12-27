@@ -1710,6 +1710,29 @@
       .hero-cta span {
         font-size: 18px;
       }
+      .hero-actions,
+      .contact-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        margin-top: 18px;
+      }
+      .hero-actions .hero-cta,
+      .contact-actions .hero-cta {
+        margin-top: 0;
+      }
+      .hero-cta.resume-cta {
+        background: transparent;
+        color: var(--ac);
+      }
+      .contact-panel .hero-cta.resume-cta {
+        background: transparent;
+        color: var(--ac);
+      }
+      .hero-cta.resume-cta:hover {
+        background: rgba(240,160,75,.12);
+      }
       .hero-orbit {
         position: absolute;
         width: 620px;
@@ -5351,6 +5374,11 @@
           </video>
           <div class="wrap hero-content">
             <h1>Make<br /><span>ideas come true.</span></h1>
+            <div class="hero-actions">
+              <a class="hero-cta resume-cta" href="Resume.pdf" target="_blank" rel="noopener">
+                View Resume / CV <span>↗</span>
+              </a>
+            </div>
           </div>
           <div class="hero-image-placeholder">
             <img
@@ -5971,9 +5999,14 @@
             I'm open for internships, freelance, or any game-related
             opportunities.
           </p>
-          <a class="hero-cta" href="mailto:scgopen987@gmail.com"
-            >Contact Me <span>→</span></a
-          >
+          <div class="contact-actions">
+            <a class="hero-cta" href="mailto:scgopen987@gmail.com"
+              >Contact Me <span>→</span></a
+            >
+            <a class="hero-cta resume-cta" href="Resume.pdf" target="_blank" rel="noopener">
+              View Resume / CV <span>↗</span>
+            </a>
+          </div>
         </div>
         <img
           class="footer-image-placeholder"
