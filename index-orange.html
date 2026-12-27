@@ -4775,6 +4775,117 @@
       .detail .close, .detail button:not(.btn) { color: #6b5747; }
       ::selection { background: #ffd8b8; color: #34271e; }
 
+
+      /* GLOBAL READABILITY PASS — consistent contrast across every section and project detail. */
+      :root {
+        --bg: #fffaf5;
+        --card: #ffffff;
+        --line: #e8cdb7;
+        --ink: #2f241c;
+        --mute: #665548;
+        --ac: #d95f0b;
+        --acw: #ffead8;
+      }
+      body { color: #342820; background: #fffaf5; }
+      body :where(p, li, dd, td, .lead, .what, .role, .d, .cbody, .side, .contact-panel) {
+        color: #514237;
+      }
+      body :where(h1, h2, h3, h4, h5, h6, strong, .logo, .cbody h3 a, .project-metric strong, .project-metric-card strong) {
+        color: #2f241c;
+      }
+      body :where(.sub, .note, .count, .sort, .role, dt, figcaption, small,
+        .project-metric .metric-label, .project-metric-card .metric-label,
+        .project-metric small, .project-metric-card small, .what, .crumb) {
+        color: #665548;
+      }
+      body :where(.eyebrow, .section-code, .project-toolchain b, .record-tag,
+        .project-metric.role-metric strong, .project-metric-card.role-metric strong) {
+        color: #b94d08;
+      }
+      a { color: #b94d08; }
+      a:hover { color: #8f3900; }
+      .top { background: rgba(255,255,255,.98); border-color: #e8cdb7; }
+      .top nav a:not(.btn), .logo { color: #443327; }
+      .top nav a:not(.btn):hover, footer a:hover { color: #a94306; }
+      #q, input, select, textarea, .sort select {
+        background: #fff;
+        color: #342820;
+        border: 1px solid #cda98d;
+      }
+      #q::placeholder, input::placeholder, textarea::placeholder { color: #766354; opacity: 1; }
+      .chip {
+        background: #fff;
+        color: #49382b;
+        border: 1px solid #cda98d;
+      }
+      .chip:hover { background: #fff0e3; border-color: #bd6a2d; color: #342820; }
+      .chip.on, .btn, .badge.solid, .side .btn {
+        background: #d95f0b;
+        border-color: #d95f0b;
+        color: #fff !important;
+      }
+      .btn:hover, .side .btn:hover { background: #a94306; color: #fff !important; }
+      .facts li { background: #ffead8; color: #71350f; }
+      .bgrid > div, .sgrid > div, .pcard, .card, .side, .tech,
+      .project-metric, .project-metric-card, .contact-panel, .about-panel {
+        background-color: #fff;
+        border-color: #e8cdb7;
+      }
+      .card:hover { border-color: #d95f0b; }
+      .cbody h3 a { color: #2f241c; }
+      .role, .sort, .count, .note, .sub { color: #665548; }
+      .badge { background: #fff0e3; color: #8f3900; border-color: #d9a77f; }
+      .links a {
+        background: #fff;
+        color: #49382b;
+        border-color: #cda98d;
+      }
+      .links a:hover { background: #ffead8; border-color: #bd6a2d; color: #71350f; }
+      #freelance .links a {
+        color: #4a260f;
+        text-shadow: none;
+      }
+      #freelance .links a:hover { color: #351a0a; }
+      table { background: #fff; border-color: #e8cdb7; }
+      th, td { color: #49382b; border-color: #e8cdb7; }
+      thead th, tr:first-child th, .spec th {
+        background: #ffead8;
+        color: #71350f;
+      }
+      .spec td { color: #49382b; }
+      .project-toolchain { color: #665548; }
+      .project-toolchain b { color: #443327; }
+      .project-toolchain span { background: #fff; color: #49382b; border-color: #e0c5ae; }
+      .project-metric, .project-metric-card {
+        background: linear-gradient(145deg, #fff0e3, #fff);
+        border-color: #e8cdb7;
+      }
+      .project-metric.role-metric, .project-metric-card.role-metric {
+        background: linear-gradient(145deg, #ffe1c6, #fff8f1);
+      }
+      .project-metric .metric-label, .project-metric-card .metric-label,
+      .project-metric small, .project-metric-card small { color: #665548; }
+      .detail { background: #fffaf5; color: #342820; }
+      .dwrap, .main, .dgrid, .detail .side { color: #514237; }
+      .detail h1, .detail h2, .detail h3, .detail h4, .detail h5 { color: #2f241c; }
+      .detail p, .detail li, .detail td { color: #514237; }
+      .detail th { color: #71350f; }
+      .detail .crumb a, .detail .more { color: #a94306; }
+      .tech summary { color: #342820; }
+      .d h5 { color: #a94306; }
+      .detail .close, .detail button:not(.btn) { color: #49382b; }
+      footer { background: #fff; color: #665548; border-color: #e8cdb7; }
+      footer p, footer li, footer small { color: #665548; }
+      .hero-copy, .hero-note, .hero-index { color: #514237; }
+      .hero-gecko-section { color: #342820; }
+      .hero-image-placeholder::after {
+        background:
+          linear-gradient(90deg, #fff8f1 0%, rgba(255,248,241,.88) 24%, rgba(255,248,241,.24) 58%, transparent 78%),
+          linear-gradient(0deg, rgba(255,248,241,.55) 0%, transparent 34%);
+      }
+      ::selection { background: #ffd4b1; color: #2f241c; }
+      :focus-visible { outline: 3px solid #b94d08; outline-offset: 3px; }
+
     </style>
   </head>
   <body>
