@@ -5017,6 +5017,66 @@
         .gecko-nav-trigger.is-tapping, .gecko-nav.is-open .gecko-nav-trigger svg,
         .gecko-nav.is-open .gecko-nav-menu a { animation: none !important; }
       }
+
+      /* ABOUT ME BACKGROUND — soft, animated reptile-inspired atmosphere.
+         Scoped to the About Me content only; the full-screen hero is untouched. */
+      #about .about-wrap {
+        position: relative !important;
+        isolation: isolate !important;
+      }
+      #about .about-wrap::before {
+        content: "" !important;
+        position: absolute !important;
+        z-index: -2 !important;
+        top: 0 !important;
+        bottom: -1px !important;
+        left: 50% !important;
+        width: 100vw !important;
+        transform: translateX(-50%) !important;
+        pointer-events: none !important;
+        background:
+          radial-gradient(ellipse at 18% 28%, rgba(190, 116, 61, .19), transparent 34%),
+          radial-gradient(ellipse at 82% 72%, rgba(118, 79, 48, .18), transparent 38%),
+          radial-gradient(ellipse at 54% 8%, rgba(226, 166, 105, .07), transparent 42%),
+          linear-gradient(112deg, #1b1510 0%, #211810 48%, #19130f 100%) !important;
+        background-size: 150% 150%, 150% 150%, 130% 130%, 100% 100% !important;
+        animation: about-ambient-drift 22s ease-in-out infinite alternate !important;
+      }
+      #about .about-wrap::after {
+        content: "" !important;
+        position: absolute !important;
+        z-index: -1 !important;
+        top: 0 !important;
+        bottom: 0 !important;
+        left: 50% !important;
+        width: 100vw !important;
+        transform: translateX(-50%) !important;
+        pointer-events: none !important;
+        opacity: .22 !important;
+        background-image:
+          radial-gradient(ellipse 7px 10px at 18px 18px, rgba(224, 177, 132, .22) 0 48%, transparent 54%),
+          radial-gradient(ellipse 6px 9px at 42px 34px, rgba(224, 177, 132, .15) 0 45%, transparent 54%),
+          radial-gradient(ellipse 5px 8px at 62px 16px, rgba(224, 177, 132, .13) 0 45%, transparent 54%);
+        background-size: 112px 86px !important;
+        mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%) !important;
+        animation: about-scale-float 34s linear infinite !important;
+      }
+      @keyframes about-ambient-drift {
+        0% { background-position: 0% 10%, 100% 90%, 45% 0%, center; }
+        50% { background-position: 45% 55%, 55% 35%, 65% 45%, center; }
+        100% { background-position: 100% 90%, 0% 10%, 25% 100%, center; }
+      }
+      @keyframes about-scale-float {
+        from { background-position: 0 0; }
+        to { background-position: 112px 86px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #about .about-wrap::before,
+        #about .about-wrap::after {
+          animation: none !important;
+        }
+      }
+
     </style>
   </head>
   <body>
