@@ -5240,6 +5240,122 @@
         .gecko-nav-trigger, .gecko-nav-menu, .gecko-nav-menu a { transition: none; }
       }
 
+    
+      /* MAIN SITE THEME — restore the original dark brown / amber palette. */
+      :root {
+        --bg: #15110e !important;
+        --card: #211a15 !important;
+        --line: #403126 !important;
+        --ink: #f1e7dc !important;
+        --mute: #b5a18f !important;
+        --ac: #f0a04b !important;
+        --acw: #3a281b !important;
+      }
+      html, body { background: #15110e !important; color: #f1e7dc !important; }
+      body { color: #f1e7dc !important; }
+      body :where(p, li, dd, td, .lead, .what, .role, .d, .cbody, .side, .contact-panel) {
+        color: #d8c8b8 !important;
+      }
+      body :where(h1, h2, h3, h4, h5, h6, strong, .logo, .cbody h3 a, .project-metric strong, .project-metric-card strong) {
+        color: #f1e7dc !important;
+      }
+      body :where(.sub, .note, .count, .sort, dt, .eyebrow, .section-code, .metric-label, .project-metric small, .project-metric-card small, figcaption) {
+        color: #b5a18f !important;
+      }
+      a { color: #f0a04b; }
+      section:not(.detail), .profile {
+        color: #f1e7dc !important;
+        background-color: #15110e !important;
+      }
+      #skills {
+        --card: #2a2018 !important; --line: #49382b !important;
+        background: radial-gradient(ellipse at 12% 18%, rgba(151,91,48,.16), transparent 42%), radial-gradient(ellipse at 88% 82%, rgba(91,57,35,.12), transparent 38%), #241b14 !important;
+      }
+      #projects {
+        --card: #241b15 !important; --line: #403126 !important;
+        background: radial-gradient(ellipse at 86% 12%, rgba(145,83,39,.13), transparent 36%), radial-gradient(ellipse at 8% 88%, rgba(91,59,39,.10), transparent 42%), #1d1712 !important;
+      }
+      #tools {
+        --card: #211a15 !important; --line: #403126 !important;
+        background: radial-gradient(ellipse at 18% 48%, rgba(112,73,47,.13), transparent 40%), radial-gradient(ellipse at 92% 10%, rgba(82,52,34,.10), transparent 34%), #17130f !important;
+      }
+      #freelance {
+        --card: #261d16 !important; --line: #49382b !important;
+        background: radial-gradient(ellipse at 78% 24%, rgba(164,99,49,.14), transparent 38%), radial-gradient(ellipse at 10% 90%, rgba(93,60,39,.12), transparent 42%), #1d1712 !important;
+      }
+      #contact {
+        --card: #211a15 !important; --line: #403126 !important;
+        background: radial-gradient(ellipse at 78% 20%, rgba(154,91,44,.16), transparent 42%), #1b1511 !important;
+        border-top: 1px solid #403126 !important;
+      }
+      .profile { background: #15110e !important; }
+      .profile > .hero-gecko-section {
+        background: radial-gradient(ellipse at 72% 58%, rgba(240,160,75,.12), transparent 48%), linear-gradient(180deg, #1b1511, #15110e) !important;
+        color: #f1e7dc !important;
+      }
+      .hero-content h1, .hero-gecko-section h1, .hero-gecko-section h2 { color: #f1e7dc !important; }
+      .hero-copy, .hero-note, .hero-index, .hero-gecko-section p { color: #d8c8b8 !important; }
+      .hero-image-placeholder::after {
+        background: linear-gradient(270deg, rgba(21,17,14,.72) 0%, rgba(21,17,14,.38) 9%, transparent 30%), linear-gradient(90deg, rgba(21,17,14,.18) 0%, transparent 38%, transparent 84%, rgba(21,17,14,.04) 100%), linear-gradient(0deg, rgba(21,17,14,.24) 0%, transparent 28%) !important;
+      }
+      .about-panel, .card, .project-card, .project-metric, .project-metric-card, .side, .contact-panel, .bgrid > div, .sgrid > div, .pcard {
+        background-color: #211a15 !important;
+        color: #f1e7dc !important;
+        border-color: #403126 !important;
+        box-shadow: none;
+      }
+      .project-metric, .project-metric-card {
+        background: linear-gradient(145deg, rgba(190,137,94,.11), rgba(31,24,19,.48)) !important;
+        border-color: #403126 !important;
+      }
+      .project-metric.role-metric, .project-metric-card.role-metric {
+        background: linear-gradient(145deg, rgba(190,137,94,.20), rgba(31,24,19,.58)) !important;
+      }
+      .project-metric .metric-label, .project-metric-card .metric-label,
+      .project-metric small, .project-metric-card small { color: #b5a18f !important; }
+      .project-metric strong, .project-metric-card strong { color: #f1e7dc !important; }
+      .project-metric.role-metric strong, .project-metric-card.role-metric strong { color: #f0a04b !important; }
+      .detail {
+        background: radial-gradient(ellipse at 90% 5%, rgba(145,83,39,.10), transparent 38%), #100c09 !important;
+        color: #f1e7dc !important;
+      }
+      .detail::before { opacity: .12 !important; }
+      .detail .dwrap, .detail .main, .detail .dgrid, .detail .side { color: #d8c8b8 !important; }
+      .detail h1, .detail h2, .detail h3, .detail h4, .detail h5,
+      .detail strong, .detail .project-metric strong, .detail .project-metric-card strong { color: #f1e7dc !important; }
+      .detail p, .detail li, .detail td, .detail dd, .detail .what { color: #d8c8b8 !important; }
+      .detail th, .detail dt, .detail .metric-label, .detail small, .detail figcaption { color: #b5a18f !important; }
+      .detail .crumb a, .detail .more, .d h5 { color: #f0a04b !important; }
+      .tech, table { background: #211a15 !important; border-color: #403126 !important; }
+      th, td { color: #d8c8b8 !important; border-color: #403126 !important; }
+      thead th, tr:first-child th, .spec th {
+        background: #2c2119 !important; color: #b5a18f !important;
+      }
+      .spec td { color: #d8c8b8 !important; }
+      .project-toolchain { color: #b5a18f !important; }
+      .project-toolchain b { color: #f1e7dc !important; }
+      .project-toolchain span { background: rgba(255,255,255,.025) !important; color: #f1e7dc !important; border-color: #403126 !important; }
+      .links a, .chipl a, .chip, .sort select, input, select, textarea {
+        background: #211a15 !important; color: #f1e7dc !important; border-color: #403126 !important;
+      }
+      input::placeholder, textarea::placeholder { color: #b5a18f !important; }
+      .chip.on, .btn, .badge.solid { background: #f0a04b !important; color: #15110e !important; border-color: #f0a04b !important; }
+      .badge { background: #15110e !important; color: #f0a04b !important; border-color: #f0a04b !important; }
+      .cbody h3 a { color: #f1e7dc !important; }
+      .role, dt, .note { color: #b5a18f !important; }
+      footer { background: #1b1511 !important; color: #b5a18f !important; border-color: #403126 !important; }
+      footer p, footer li, footer small { color: #b5a18f !important; }
+      .gecko-nav-menu {
+        background: rgba(33,26,21,.96) !important;
+        border-color: rgba(240,160,75,.28) !important;
+        box-shadow: 0 16px 48px rgba(0,0,0,.42), 0 0 26px rgba(240,160,75,.10) !important;
+      }
+      .gecko-nav-label { color: #f0a04b !important; }
+      .gecko-nav-menu a { color: #f1e7dc !important; }
+      .gecko-nav-menu a span { color: #f0a04b !important; }
+      .gecko-nav-menu a:hover { background: #3a281b !important; color: #ffc17c !important; }
+      ::selection { background: #6f4728 !important; color: #fff4e8 !important; }
+
     </style>
   </head>
   <body>
