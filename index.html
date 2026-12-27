@@ -25,7 +25,6 @@
       }
       html {
         scroll-behavior: smooth;
-        scroll-padding-top: 72px;
       }
       body {
         font:
@@ -47,61 +46,6 @@
         max-width: 1140px;
         margin: auto;
         padding: 0 20px;
-      }
-      .top {
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        background: #1b1511;
-        border-bottom: 1px solid var(--line);
-      }
-      .bar {
-        max-width: 1140px;
-        margin: auto;
-        padding: 10px 20px;
-        display: grid;
-        grid-template-columns: minmax(180px, 1fr) auto minmax(0, 1fr);
-        gap: 20px;
-        align-items: center;
-      }
-      .logo {
-        grid-column: 2;
-        grid-row: 1;
-        justify-self: center;
-        font-weight: 700;
-        color: var(--ink);
-        text-decoration: none;
-        white-space: nowrap;
-        font-size: 18px;
-        letter-spacing: 0.01em;
-      }
-      #q {
-        grid-column: 1;
-        grid-row: 1;
-        justify-self: start;
-        width: 100%;
-        min-width: 0;
-        max-width: 280px;
-        padding: 8px 12px;
-        border: 1px solid var(--line);
-        border-radius: 6px;
-        font: inherit;
-        font-size: 15px;
-        background: #100c09;
-      }
-      nav {
-        grid-column: 3;
-        grid-row: 1;
-        justify-self: end;
-        margin-left: 0;
-        display: flex;
-        gap: 16px;
-        align-items: center;
-      }
-      nav a {
-        color: var(--ink);
-        text-decoration: none;
-        font-size: 15px;
       }
       .btn {
         display: inline-block;
@@ -4643,7 +4587,27 @@
       .gecko-nav.is-left .gecko-nav-menu { transform-origin: bottom left; }
       .gecko-nav.is-right { align-items: flex-end; }
       .gecko-nav.is-right .gecko-nav-menu { transform-origin: bottom right; }
-      .gecko-nav.is-snapping { transition: left .48s cubic-bezier(.2,.75,.2,1), top .48s cubic-bezier(.2,.75,.2,1); }
+      .gecko-nav.is-snapping { transition: left .62s cubic-bezier(.18,.82,.22,1), top .62s cubic-bezier(.18,.82,.22,1); }
+      /* A soft, jelly-like landing when the paw reaches the screen edge. */
+      .gecko-nav.is-snapping .gecko-nav-trigger {
+        animation: paw-soft-landing .82s cubic-bezier(.2,.8,.25,1) both;
+      }
+      .gecko-nav.is-snapping .gecko-nav-ripple {
+        animation: paw-landing-ripple .82s ease-out both;
+      }
+      @keyframes paw-soft-landing {
+        0%   { transform: scale(1, 1); }
+        28%  { transform: scale(1.18, .82); }
+        48%  { transform: scale(.88, 1.16); }
+        66%  { transform: scale(1.07, .94); }
+        82%  { transform: scale(.98, 1.03); }
+        100% { transform: scale(1, 1); }
+      }
+      @keyframes paw-landing-ripple {
+        0%   { transform: scale(.72); opacity: .9; }
+        55%  { transform: scale(1.38); opacity: .38; }
+        100% { transform: scale(1.8); opacity: 0; }
+      }
       .gecko-nav.is-dragging .gecko-nav-trigger {
         transform: scale(1.08);
         box-shadow: 0 14px 34px rgba(0,0,0,.42), 0 0 0 8px rgba(240,160,75,.18), 0 0 26px rgba(240,160,75,.28);
@@ -4764,29 +4728,11 @@
       }
       @media (prefers-reduced-motion: reduce) {
         #gecko-cursor.is-down, .gecko-nav-ripple { animation: none; }
-        .gecko-nav.is-snapping { transition: none; }
+        .gecko-nav.is-snapping { transition: none; }\n        .gecko-nav.is-snapping .gecko-nav-trigger { animation: none; }\n        .gecko-nav.is-snapping .gecko-nav-ripple { animation: none; }
       }
     </style>
   </head>
   <body>
-    <div class="top">
-      <div class="bar">
-        <a class="logo" href="#top"
-          >Pornphawit</a
-        ><input
-          id="q"
-          type="search"
-          placeholder="Search projects…"
-          aria-label="Search projects"
-        />
-        <nav>
-          <a href="#about">About</a><a href="#projects">Projects</a
-          ><a href="#skills">Skills</a><a href="#tools">Tools</a
-          ><a href="#freelance">Freelance</a
-          ><a class="btn" href="#contact">Let’s get in!</a>
-        </nav>
-      </div>
-    </div>
     <main id="top">
       <section class="profile" id="about">
         <div class="hero-gecko-section">
@@ -6524,7 +6470,7 @@
           nav.style.top = clampTop(top) + "px";
           if (animate) {
             nav.classList.add("is-snapping");
-            window.setTimeout(function () { nav.classList.remove("is-snapping"); }, 520);
+            window.setTimeout(function () { nav.classList.remove("is-snapping"); }, 850);
           }
         }
         trigger.addEventListener("pointerdown", function (event) {
