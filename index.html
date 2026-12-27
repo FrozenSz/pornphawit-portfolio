@@ -4709,14 +4709,40 @@
         filter: drop-shadow(0 0 5px rgba(240,160,75,.5));
       }
       #gecko-cursor svg { display:block; width:100%; height:100%; overflow:visible; }
-      #gecko-cursor .paw-shape { fill: var(--ac); stroke: #fff0dc; stroke-width: 1.25; stroke-linejoin: round; }
-      #gecko-cursor.is-down { animation: gecko-paw-tap .38s cubic-bezier(.2,.8,.25,1); }
+      #gecko-cursor .paw-shape {
+        fill: var(--ac);
+        stroke: #fff0dc;
+        stroke-width: 1.25;
+        stroke-linejoin: round;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      /* Animate the paw itself, leaving the pointer position transform untouched. */
+      #gecko-cursor.is-down .paw-shape {
+        animation: gecko-paw-tap .46s cubic-bezier(.2,.8,.25,1) both;
+      }
+      #gecko-cursor::after {
+        content: "";
+        position: absolute;
+        inset: 5px;
+        border: 2px solid rgba(255, 210, 155, .9);
+        border-radius: 50%;
+        opacity: 0;
+        pointer-events: none;
+      }
+      #gecko-cursor.is-down::after {
+        animation: gecko-paw-click-ring .46s ease-out both;
+      }
       @keyframes gecko-paw-tap {
-        0% { scale: 1; rotate: 0deg; }
-        28% { scale: .68; rotate: -13deg; }
-        62% { scale: 1.16; rotate: 7deg; }
-        82% { scale: .94; rotate: -3deg; }
-        100% { scale: 1; rotate: 0deg; }
+        0% { transform: scale(1) rotate(0deg); }
+        24% { transform: scale(.62, .72) rotate(-14deg); }
+        52% { transform: scale(1.22, 1.12) rotate(8deg); }
+        76% { transform: scale(.92, .96) rotate(-3deg); }
+        100% { transform: scale(1) rotate(0deg); }
+      }
+      @keyframes gecko-paw-click-ring {
+        0% { transform: scale(.55); opacity: .9; }
+        100% { transform: scale(1.9); opacity: 0; }
       }
       @media (pointer:fine) {
         body.gecko-cursor-ready, body.gecko-cursor-ready * { cursor: none !important; }
@@ -4727,7 +4753,7 @@
         .gecko-nav-menu { width: min(238px, calc(100vw - 32px)); }
       }
       @media (prefers-reduced-motion: reduce) {
-        #gecko-cursor.is-down, .gecko-nav-ripple { animation: none; }
+        #gecko-cursor.is-down .paw-shape, #gecko-cursor.is-down::after, .gecko-nav-ripple { animation: none; }
         .gecko-nav.is-snapping { transition: none; }\n        .gecko-nav.is-snapping .gecko-nav-trigger { animation: none; }\n        .gecko-nav.is-snapping .gecko-nav-ripple { animation: none; }
       }
     </style>
