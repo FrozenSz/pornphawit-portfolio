@@ -5230,7 +5230,62 @@
         }
       }
 
-      </style>
+      
+      /* ABOUT AMBIENT MOTION — restore the slow moving backdrop */
+      #about .about-wrap {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+      }
+      #about .about-wrap::before,
+      #about .about-wrap::after {
+        content: "";
+        position: absolute;
+        inset: -18% -12%;
+        z-index: -1;
+        pointer-events: none;
+      }
+      #about .about-wrap::before {
+        opacity: .82;
+        background:
+          radial-gradient(ellipse at 18% 42%, rgba(190, 112, 57, .20), transparent 42%),
+          radial-gradient(ellipse at 78% 28%, rgba(126, 82, 51, .18), transparent 38%),
+          radial-gradient(ellipse at 62% 88%, rgba(91, 58, 39, .20), transparent 44%);
+        background-size: 145% 145%;
+        animation: about-ambient-drift 18s ease-in-out infinite alternate;
+        will-change: background-position;
+      }
+      #about .about-wrap::after {
+        opacity: .32;
+        background-image:
+          radial-gradient(circle, rgba(218, 174, 132, .12) .8px, transparent 1px),
+          repeating-linear-gradient(128deg, transparent 0 42px, rgba(202, 151, 108, .045) 43px 44px, transparent 45px 86px);
+        background-size: 24px 24px, 180% 180%;
+        background-position: 0 0, 0 0;
+        animation: about-pattern-drift 32s linear infinite;
+        will-change: background-position;
+      }
+      #about .about-panel {
+        position: relative;
+        z-index: 1;
+      }
+      @keyframes about-ambient-drift {
+        0% { background-position: 0% 20%; }
+        50% { background-position: 55% 65%; }
+        100% { background-position: 100% 35%; }
+      }
+      @keyframes about-pattern-drift {
+        from { background-position: 0 0, 0 0; }
+        to { background-position: 24px 24px, 120px 80px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #about .about-wrap::before,
+        #about .about-wrap::after {
+          animation-duration: 90s;
+        }
+      }
+
+    </style>
   </head>
   <body>
     <main id="top">
