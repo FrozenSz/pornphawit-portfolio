@@ -5012,10 +5012,10 @@
         to { opacity: 1; transform: translateY(0) scale(1); }
       }
       @media (prefers-reduced-motion: reduce) {
-        .hero-gecko-section::before, .hero-gecko-section::after,
-        .gecko-nav-trigger, .gecko-nav-trigger:hover,
-        .gecko-nav-trigger.is-tapping, .gecko-nav.is-open .gecko-nav-trigger svg,
-        .gecko-nav.is-open .gecko-nav-menu a { animation: none !important; }
+        .hero-gecko-section::before, .hero-gecko-section::after {
+          animation: none !important;
+        }
+        /* Keep the quick-navigation interaction animations active on desktop too. */
       }
 
       /* ABOUT ME BACKGROUND — soft, animated reptile-inspired atmosphere.
@@ -5956,48 +5956,51 @@
                 <th>Method</th>
                 <td>
                   Google Sheets as the main planner. Art team on a Kanban board
-                  where members pick tasks. Programming team on a Scrum-inspired
-                  routine with sprint planning and progress reviews.
+                  (people pick tasks off the board). Programming team on a
+                  Scrum-style routine (with sprint planning and sprint reviews).
                 </td>
               </tr>
               <tr>
                 <th>Coordination</th>
                 <td>
-                  Full-team meeting every three days in the evening to review
-                  finished work, discuss ongoing tasks and plan next steps.
-                  Short morning meetings for programmers.
+                  Full team meeting every three days in the evening to look at
+                  the work that’s been completed, discuss the work in progress
+                  and plan the next stage. Morning meetings for the programmers
+                  only.
                 </td>
               </tr>
               <tr>
                 <th>Challenge</th>
                 <td>
-                  As this was the team&#x27;s first project using Unreal Engine,
-                  multiple programmers frequently modified the same files,
-                  resulting in Git merge conflicts and overwritten work.
+                  As this was the team’s first project to use Unreal Engine,
+                  there were a number of programmers editing the same files at
+                  the same time which led to Git merge conflicts and work
+                  getting overwritten.
                 </td>
               </tr>
               <tr>
                 <th>Action</th>
                 <td>
                   Added daily task descriptions and the files each programmer
-                  would touch. Introduced focused morning meetings and moved the
-                  team from GitHub Desktop to Fork for clearer commit
-                  visibility.
+                  would be touching. Introduced focused morning meetings and
+                  moved the team from GitHub Desktop to Fork for much better
+                  visibility of commits.
                 </td>
               </tr>
               <tr>
                 <th>Result</th>
                 <td>
-                  This helped reduce overlapping file changes and prevent work
-                  from being overwritten. The team delivered a playable LAN
-                  multiplayer demo, tested over Radmin VPN.
+                  This helped to reduce the amount of overlapping file changes
+                  and stop work being overwritten. The team delivered a
+                  playable LAN multiplayer demo which they tested over Radmin
+                  VPN.
                 </td>
               </tr>
               <tr>
                 <th>What I learned</th>
                 <td>
-                  Adapting each department’s workflow to its needs, and using
-                  better tools to make progress visible.
+                  Adapt each department’s workflow to meet its own needs and
+                  use better tools to make progress visible.
                 </td>
               </tr>
             </table>
