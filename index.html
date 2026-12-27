@@ -5077,6 +5077,43 @@
         }
       }
 
+      /* PROJECT DETAIL BACKGROUND FIX
+         The detail sheet's transform/filter animation was creating a containing
+         block for its fixed background layers, making the backdrop scroll/clip oddly.
+         Keep the sheet animation opacity-only so the artwork stays viewport-stable. */
+      .detail:target {
+        transform: none !important;
+        filter: none !important;
+        animation: detail-overlay-fade .48s ease-out both !important;
+        background-color: #100c09 !important;
+      }
+      @keyframes detail-overlay-fade {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .detail::before,
+      .detail::after {
+        position: fixed !important;
+        inset: 0 !important;
+        transform: none !important;
+        will-change: auto !important;
+      }
+      .detail::before {
+        background-position: center center !important;
+        background-size: cover !important;
+        background-repeat: no-repeat !important;
+      }
+      .detail .dwrap {
+        position: relative !important;
+        z-index: 2 !important;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .detail:target {
+          animation: none !important;
+          opacity: 1 !important;
+        }
+      }
+
     </style>
   </head>
   <body>
