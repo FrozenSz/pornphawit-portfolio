@@ -5031,6 +5031,37 @@
       }
       .about-copy > p:not(.section-code) { opacity: 1; }
 
+
+      /* SUBTLE GECKO IDENTITY — small editorial cues, not a mascot-heavy theme */
+      .section-code::before,
+      .eyebrow::before {
+        content: "🦎";
+        display: inline-block;
+        margin-right: 8px;
+        font-size: .95em;
+        opacity: .82;
+        transform: translateY(1px);
+      }
+      .card, .pcard, .contact-panel, .about-panel {
+        background-image:
+          radial-gradient(circle 2.5px at calc(100% - 18px) 18px, rgba(217,95,11,.18) 96%, transparent 100%),
+          radial-gradient(circle 2px at calc(100% - 27px) 29px, rgba(217,95,11,.13) 96%, transparent 100%),
+          radial-gradient(circle 2px at calc(100% - 10px) 31px, rgba(217,95,11,.13) 96%, transparent 100%);
+        background-repeat: no-repeat;
+      }
+      .project-tag {
+        border-radius: 999px;
+        letter-spacing: .035em;
+      }
+      .hero-gecko-section {
+        border-bottom: 1px solid rgba(185,77,8,.18);
+      }
+      .footer-gecko {
+        color: #d95f0b;
+        opacity: .72;
+        filter: saturate(.8);
+      }
+
     </style>
   </head>
   <body>
