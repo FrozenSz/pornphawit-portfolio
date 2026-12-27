@@ -5190,6 +5190,58 @@
           touch-action: pan-y !important;
         }
       }
+
+      /* MOBILE DETAIL SCROLL — avoid touch-scroll conflicts from transformed/sticky children. */
+      @media (max-width: 820px) {
+        .detail {
+          position: fixed !important;
+          inset: 0 !important;
+          width: 100% !important;
+          height: 100vh !important;
+          height: 100dvh !important;
+          max-height: none !important;
+          overflow-x: hidden !important;
+          overflow-y: scroll !important;
+          -webkit-overflow-scrolling: touch !important;
+          touch-action: auto !important;
+          overscroll-behavior: contain;
+        }
+        .detail:target {
+          transform: none !important;
+          filter: none !important;
+        }
+        .detail:target .dhead,
+        .detail:target .project-metrics,
+        .detail:target .project-metric-grid,
+        .detail:target .project-toolchain,
+        .detail:target .dgrid,
+        .detail:target .tech,
+        .detail:target .side {
+          animation: none !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+        .detail .dwrap {
+          min-height: 0 !important;
+          height: auto !important;
+          padding: 18px 16px calc(48px + env(safe-area-inset-bottom)) !important;
+          touch-action: auto !important;
+        }
+        .detail .dgrid,
+        .detail .main,
+        .detail .side {
+          touch-action: auto !important;
+        }
+        .detail .side {
+          position: static !important;
+          top: auto !important;
+        }
+        .detail::before,
+        .detail::after {
+          pointer-events: none !important;
+        }
+      }
+
       </style>
   </head>
   <body>
