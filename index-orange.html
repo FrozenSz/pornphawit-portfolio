@@ -4886,6 +4886,135 @@
       ::selection { background: #ffd4b1; color: #2f241c; }
       :focus-visible { outline: 3px solid #b94d08; outline-offset: 3px; }
 
+
+      /* BACKGROUND DESIGN — translate the main site's layered, warm catalogue atmosphere
+         into the orange-and-white palette without flattening sections to plain white. */
+      body {
+        background:
+          radial-gradient(ellipse at 8% 8%, rgba(244,123,32,.075), transparent 32%),
+          radial-gradient(ellipse at 92% 42%, rgba(205,133,78,.065), transparent 36%),
+          #fffaf5;
+      }
+      .top {
+        background: rgba(255,252,248,.94);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(211,166,132,.42);
+      }
+      #skills {
+        background:
+          radial-gradient(ellipse at 12% 18%, rgba(244,123,32,.105), transparent 42%),
+          radial-gradient(ellipse at 88% 82%, rgba(173,112,69,.075), transparent 38%),
+          #fff4e9;
+      }
+      #projects {
+        background:
+          radial-gradient(ellipse at 86% 12%, rgba(244,123,32,.085), transparent 36%),
+          radial-gradient(ellipse at 8% 88%, rgba(174,119,79,.065), transparent 42%),
+          #fffaf5;
+      }
+      #tools {
+        background:
+          radial-gradient(ellipse at 18% 48%, rgba(211,126,66,.085), transparent 40%),
+          radial-gradient(ellipse at 92% 10%, rgba(244,123,32,.055), transparent 34%),
+          #fff3e7;
+      }
+      #freelance {
+        background:
+          radial-gradient(ellipse at 78% 24%, rgba(244,123,32,.10), transparent 38%),
+          radial-gradient(ellipse at 10% 90%, rgba(174,119,79,.075), transparent 42%),
+          #fffaf5;
+      }
+      #contact {
+        background:
+          radial-gradient(ellipse at 78% 20%, rgba(244,123,32,.12), transparent 42%),
+          radial-gradient(ellipse at 12% 90%, rgba(174,119,79,.07), transparent 40%),
+          #fff3e8;
+        border-top: 1px solid #e8cdb7;
+      }
+      section:not(.detail) {
+        position: relative;
+        isolation: isolate;
+      }
+      section:not(.detail)::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        opacity: .46;
+        background-image:
+          radial-gradient(circle, rgba(151,94,57,.095) .75px, transparent .95px),
+          radial-gradient(circle, rgba(244,123,32,.055) .65px, transparent .9px);
+        background-size: 22px 22px, 22px 22px;
+        background-position: 0 0, 11px 11px;
+        mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent);
+      }
+      .profile {
+        background:
+          radial-gradient(ellipse at 78% 46%, rgba(244,123,32,.12), transparent 42%),
+          linear-gradient(110deg, #fff8f0 0%, #fffaf5 54%, #f8e9dc 100%);
+      }
+      .hero-gecko-section {
+        background:
+          radial-gradient(ellipse at 78% 48%, rgba(244,123,32,.16), transparent 43%),
+          linear-gradient(105deg, #fff7ef 0%, #fff0e2 54%, #f5dfcd 100%);
+      }
+      .hero-image-placeholder {
+        background:
+          radial-gradient(ellipse at 62% 48%, rgba(226,139,76,.14), transparent 55%);
+      }
+      .hero-image-placeholder::after {
+        background:
+          linear-gradient(90deg, #fff7ef 0%, rgba(255,247,239,.86) 10%, rgba(255,247,239,.22) 36%, transparent 58%),
+          linear-gradient(0deg, rgba(255,247,239,.58) 0%, transparent 24%, transparent 82%, rgba(255,247,239,.22) 100%);
+      }
+      .hero-ambient-video {
+        filter: saturate(.72) contrast(1.02) brightness(1.16);
+        opacity: .24;
+      }
+      .hero-gecko-image {
+        filter: drop-shadow(0 18px 34px rgba(108,64,34,.16)) saturate(.88) contrast(1.02) !important;
+      }
+      .pcard, .bgrid > div, .sgrid > div, .card, .side, .tech,
+      .project-metric, .project-metric-card, .contact-panel {
+        box-shadow: 0 12px 34px rgba(119,75,42,.055);
+      }
+      .card:hover, .bgrid > div:hover, .sgrid > div:hover {
+        box-shadow: 0 16px 36px rgba(119,75,42,.10);
+      }
+      .detail {
+        background:
+          radial-gradient(ellipse at 90% 5%, rgba(244,123,32,.075), transparent 38%),
+          #fffaf5;
+      }
+      .detail::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        pointer-events: none;
+        opacity: .22;
+        background-image: radial-gradient(circle, rgba(151,94,57,.10) .7px, transparent .9px);
+        background-size: 22px 22px;
+      }
+      footer {
+        background:
+          radial-gradient(ellipse at 80% 20%, rgba(244,123,32,.075), transparent 42%),
+          #fffdfb;
+      }
+      @media (max-width: 620px) {
+        .profile {
+          background:
+            radial-gradient(ellipse at 72% 72%, rgba(244,123,32,.10), transparent 42%),
+            linear-gradient(180deg, #fff8f0, #fffaf5);
+        }
+        .hero-gecko-section {
+          background:
+            radial-gradient(ellipse at 72% 58%, rgba(244,123,32,.14), transparent 48%),
+            linear-gradient(180deg, #fff7ef, #fffaf5);
+        }
+      }
+
     </style>
   </head>
   <body>
