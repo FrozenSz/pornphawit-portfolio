@@ -451,6 +451,52 @@
       }
       .detail:target {
         display: block;
+        transform-origin: 50% 100%;
+        animation: detail-sheet-in .78s cubic-bezier(.16, 1, .3, 1) both;
+      }
+      .detail:target .dhead {
+        animation: detail-content-in .62s .12s cubic-bezier(.16, 1, .3, 1) both;
+      }
+      .detail:target .project-metrics,
+      .detail:target .project-metric-grid,
+      .detail:target .project-toolchain,
+      .detail:target .dgrid,
+      .detail:target .tech {
+        animation: detail-content-in .7s .2s cubic-bezier(.16, 1, .3, 1) both;
+      }
+      .detail:target .side {
+        animation: detail-side-in .78s .34s cubic-bezier(.16, 1, .3, 1) both;
+      }
+      @keyframes detail-sheet-in {
+        0% { opacity: 0; transform: translate3d(0, 9vh, 0) scale(.985); filter: blur(12px); }
+        62% { opacity: 1; filter: blur(0); }
+        78% { transform: translate3d(0, -1.2vh, 0) scale(1.003); }
+        100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); filter: blur(0); }
+      }
+      @keyframes detail-content-in {
+        from { opacity: 0; transform: translate3d(0, 22px, 0); }
+        to { opacity: 1; transform: translate3d(0, 0, 0); }
+      }
+      @keyframes detail-side-in {
+        0% { opacity: 0; transform: translate3d(24px, 12px, 0) scale(.97); }
+        70% { opacity: 1; transform: translate3d(-3px, 0, 0) scale(1.01); }
+        100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+      }
+      section[id] { scroll-margin-top: 18px; }
+      section.nav-arrive h2 {
+        animation: section-heading-pop .82s cubic-bezier(.16, 1, .3, 1) both;
+      }
+      section.nav-arrive {
+        animation: section-arrive-glow 1.15s ease-out both;
+      }
+      @keyframes section-heading-pop {
+        0% { opacity: .45; transform: translate3d(0, 16px, 0) scale(.985); }
+        62% { opacity: 1; transform: translate3d(0, -3px, 0) scale(1.012); }
+        100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+      }
+      @keyframes section-arrive-glow {
+        0% { box-shadow: inset 0 0 0 999px rgba(240,160,75,.10); }
+        100% { box-shadow: inset 0 0 0 999px rgba(240,160,75,0); }
       }
       .dwrap {
         max-width: 1140px;
@@ -6513,6 +6559,32 @@
             element.style.transitionDelay = (index % 4) * 65 + "ms";
             observer.observe(element);
           });
+        })();
+
+        // Give hash navigation a soft landing animation after smooth scrolling.
+        (function () {
+          function animateHashDestination() {
+            var id = decodeURIComponent(location.hash.slice(1));
+            if (!id) return;
+            var target = document.getElementById(id);
+            if (!target || target.classList.contains("detail")) return;
+            target.classList.remove("nav-arrive");
+            void target.offsetWidth;
+            target.classList.add("nav-arrive");
+            window.setTimeout(function () {
+              target.classList.remove("nav-arrive");
+            }, 1250);
+          }
+          window.addEventListener("hashchange", animateHashDestination);
+          document.querySelectorAll('#geckoNavMenu a[href^="#"]').forEach(function (link) {
+            link.addEventListener("click", function () {
+              var id = decodeURIComponent((link.getAttribute("href") || "").slice(1));
+              var target = document.getElementById(id);
+              if (!target || target.classList.contains("detail")) return;
+              window.setTimeout(animateHashDestination, 80);
+            });
+          });
+          if (location.hash) window.setTimeout(animateHashDestination, 180);
         })();
 
         // Optional hover video preview for desktop pointers only.
