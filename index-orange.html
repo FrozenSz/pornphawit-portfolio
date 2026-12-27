@@ -5062,6 +5062,39 @@
         filter: saturate(.8);
       }
 
+    
+      /* Minimal top bar: keep the brand and project search, remove section tabs. */
+      .bar {
+        grid-template-columns: 1fr auto;
+        gap: 18px;
+      }
+      .logo {
+        grid-column: 1;
+        justify-self: start;
+      }
+      #q {
+        grid-column: 2;
+        justify-self: end;
+        max-width: 260px;
+      }
+      .bar nav {
+        display: none !important;
+      }
+      @media (max-width: 820px) {
+        .bar {
+          grid-template-columns: auto minmax(0, 1fr);
+          gap: 12px;
+        }
+        .logo {
+          grid-column: 1;
+        }
+        #q {
+          grid-column: 2;
+          width: 100%;
+          max-width: none;
+        }
+      }
+
     </style>
   </head>
   <body>
