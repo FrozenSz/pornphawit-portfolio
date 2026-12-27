@@ -1710,6 +1710,29 @@
       .hero-cta span {
         font-size: 18px;
       }
+      .hero-actions,
+      .contact-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        margin-top: 18px;
+      }
+      .hero-actions .hero-cta,
+      .contact-actions .hero-cta {
+        margin-top: 0;
+      }
+      .hero-cta.resume-cta {
+        background: transparent;
+        color: var(--ac);
+      }
+      .contact-panel .hero-cta.resume-cta {
+        background: transparent;
+        color: var(--ac);
+      }
+      .hero-cta.resume-cta:hover {
+        background: rgba(240,160,75,.12);
+      }
       .hero-orbit {
         position: absolute;
         width: 620px;
@@ -5285,7 +5308,8 @@
         }
       }
 
-    /* Organic root systems grow inward from each section edge — integrated into the background, not floating stickers. */
+    
+      /* Organic root systems grow inward from each section edge — integrated into the background, not floating stickers. */
       .section-gecko-art {
         position:absolute;
         inset:0;
@@ -5319,7 +5343,25 @@
         .section-gecko-art { opacity:.11; }
         #skills .section-gecko-art,#other-work .section-gecko-art { opacity:.12; }
       }
-    </style>
+
+    
+      /* Slow ambient movement for the oversized paw-print page texture. */
+      body::after {
+        background-position: 0 0 !important;
+        animation:
+          page-paws-drift 48s linear infinite,
+          page-paws-breathe 9s ease-in-out infinite !important;
+        will-change: background-position, opacity;
+      }
+      @keyframes page-paws-drift {
+        from { background-position: 0 0; }
+        to { background-position: 260px -260px; }
+      }
+      @keyframes page-paws-breathe {
+        0%, 100% { opacity: .055; }
+        50% { opacity: .095; }
+      }
+</style>
   </head>
   <body>
     <main id="top">
@@ -5339,6 +5381,11 @@
           </video>
           <div class="wrap hero-content">
             <h1>Make<br /><span>ideas come true.</span></h1>
+            <div class="hero-actions">
+              <a class="hero-cta resume-cta" href="Resume.pdf" target="_blank" rel="noopener">
+                View Resume / CV <span>↗</span>
+              </a>
+            </div>
           </div>
           <div class="hero-image-placeholder">
             <img
@@ -5795,6 +5842,16 @@
                 Tree approach, with Tank, Fighter and Scout roles designed to
                 support different combat behaviours and work together.
               </p>
+              <div class="project-video" style="margin:10px 0 4px">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/bBKsMhGGi9o"
+                  title="AI Behaviour Tree Test"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
               <p class="note">
                 Focus: AI behaviour logic, role-based decision-making and
                 cooperative enemy design.
@@ -5808,6 +5865,16 @@
                 <i>POSSESSORS</i>, exploring timing, layering, ambience and
                 sound contrast to strengthen each scene's atmosphere.
               </p>
+              <div class="project-video" style="margin:10px 0 4px">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/ogxvMAUcfuI"
+                  title="Sound Redesign — Two Audio Pieces"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
               <p class="note">
                 Focus: cinematic/gameplay sound, spatial depth, ambience and
                 emotional impact.
@@ -5974,9 +6041,14 @@
             I'm open for internships, freelance, or any game-related
             opportunities.
           </p>
-          <a class="hero-cta" href="mailto:scgopen987@gmail.com"
-            >Contact Me <span>→</span></a
-          >
+          <div class="contact-actions">
+            <a class="hero-cta" href="mailto:scgopen987@gmail.com"
+              >Contact Me <span>→</span></a
+            >
+            <a class="hero-cta resume-cta" href="Resume.pdf" target="_blank" rel="noopener">
+              View Resume / CV <span>↗</span>
+            </a>
+          </div>
         </div>
         <img
           class="footer-image-placeholder"
