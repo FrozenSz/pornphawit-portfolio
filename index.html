@@ -4756,7 +4756,89 @@
         #gecko-cursor.is-down .paw-shape, #gecko-cursor.is-down::after, .gecko-nav-ripple { animation: none; }
         .gecko-nav.is-snapping { transition: none; }\n        .gecko-nav.is-snapping .gecko-nav-trigger { animation: none; }\n        .gecko-nav.is-snapping .gecko-nav-ripple { animation: none; }
       }
-    </style>
+    
+      /* FINAL FIX — reliable pointer feedback and a true viewport-height hero. */
+      #about.profile {
+        padding: 0 !important;
+      }
+      .hero-gecko-section {
+        position: relative !important;
+        display: flex !important;
+        align-items: center !important;
+        width: 100% !important;
+        height: 100vh !important;
+        height: 100svh !important;
+        min-height: 100vh !important;
+        min-height: 100svh !important;
+        max-height: none !important;
+        overflow: hidden !important;
+      }
+      .hero-content {
+        position: relative !important;
+        z-index: 4 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: flex-start !important;
+        width: min(100%, 1180px) !important;
+        min-height: 100% !important;
+        margin: 0 auto !important;
+        padding: clamp(100px, 15vh, 170px) 28px !important;
+      }
+      .hero-image-placeholder {
+        z-index: 1 !important;
+        overflow: hidden !important;
+      }
+      .hero-ambient-video {
+        position: absolute !important;
+        z-index: 0 !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        pointer-events: none !important;
+      }
+      #gecko-cursor {
+        display: block !important;
+        position: fixed !important;
+        z-index: 2147483647 !important;
+        width: 38px !important;
+        height: 38px !important;
+        opacity: 0;
+        visibility: visible !important;
+        pointer-events: none !important;
+        will-change: transform, opacity;
+      }
+      #gecko-cursor svg {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+      }
+      #gecko-cursor .paw-shape {
+        fill: #f0a04b !important;
+        stroke: #fff0dc !important;
+        stroke-width: 1.4;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      #gecko-cursor.is-down .paw-shape {
+        animation: gecko-paw-tap .46s cubic-bezier(.2,.8,.25,1) both !important;
+      }
+      #gecko-cursor.is-down::after {
+        animation: gecko-paw-click-ring .46s ease-out both !important;
+      }
+      @media (max-width: 620px) {
+        .hero-gecko-section {
+          height: 100vh !important;
+          height: 100svh !important;
+          min-height: 100vh !important;
+          min-height: 100svh !important;
+        }
+        .hero-content {
+          padding: 100px 22px 70px !important;
+        }
+      }
+\n    </style>
   </head>
   <body>
     <main id="top">
@@ -6453,23 +6535,30 @@
           var moveFrame = 0;
           document.addEventListener("pointermove", function (event) {
             if (event.pointerType === "touch") return;
-            var x = event.clientX - 10, y = event.clientY - 10;
+            var x = event.clientX - 18, y = event.clientY - 18;
+            cursor.style.opacity = "1";
             if (moveFrame) cancelAnimationFrame(moveFrame);
             moveFrame = requestAnimationFrame(function () {
               cursor.style.transform = "translate3d(" + x + "px," + y + "px,0)";
               moveFrame = 0;
             });
           }, { passive: true });
+          var clickReset = null;
           document.addEventListener("pointerdown", function (event) {
-            if (event.pointerType === "touch") return;
+            if (event.pointerType === "touch" || (event.pointerType === "mouse" && event.button !== 0)) return;
+            cursor.style.opacity = "1";
             cursor.classList.remove("is-down");
             void cursor.offsetWidth;
             cursor.classList.add("is-down");
+            if (clickReset) window.clearTimeout(clickReset);
+            clickReset = window.setTimeout(function () {
+              cursor.classList.remove("is-down");
+              clickReset = null;
+            }, 520);
           }, { passive: true });
-          cursor.addEventListener("animationend", function () { cursor.classList.remove("is-down"); });
           document.addEventListener("pointerleave", function () { cursor.style.opacity = "0"; });
           document.addEventListener("pointerenter", function (event) {
-            if (event.pointerType !== "touch") cursor.style.opacity = "";
+            if (event.pointerType !== "touch") cursor.style.opacity = "1";
           });
         })();
 
