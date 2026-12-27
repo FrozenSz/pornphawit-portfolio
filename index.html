@@ -4603,6 +4603,28 @@
         outline: 2px solid var(--ink);
         outline-offset: 3px;
       }
+
+      .project-video {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        margin: 0 0 26px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #080605;
+      }
+      .project-video iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+      @media (max-width: 620px) {
+        .project-video {
+          margin-bottom: 20px;
+          border-radius: 6px;
+        }
+      }
     </style>
   </head>
   <body>
@@ -5245,6 +5267,16 @@
               src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png"
               alt="ThisOrder (Multiplayer)"
             />
+            <div class="project-video">
+              <iframe
+                src="https://www.youtube.com/embed/0UIErUUaD3Y"
+                title="ThisOrder project video"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
             <h2>Production summary</h2>
             <table class="spec">
               <tr>
