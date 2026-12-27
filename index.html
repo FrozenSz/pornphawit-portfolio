@@ -5136,6 +5136,33 @@
           animation: paw-landing-ripple .86s ease-out both !important;
         }
       }
+
+      /* ABOUT PORTRAIT — keep the profile photo visible on tablets and phones. */
+      @media (max-width: 900px) {
+        #about .about-photo {
+          display: block !important;
+          grid-column: 1 / -1 !important;
+          width: min(100%, 360px) !important;
+          justify-self: center !important;
+        }
+        #about .about-photo img {
+          display: block !important;
+          width: 100% !important;
+          height: clamp(190px, 28vw, 240px) !important;
+          object-fit: cover !important;
+          object-position: center 35% !important;
+        }
+      }
+      @media (max-width: 620px) {
+        #about .about-photo {
+          grid-column: 1 !important;
+          width: 100% !important;
+        }
+        #about .about-photo img {
+          height: 220px !important;
+          object-position: center 35% !important;
+        }
+      }
       </style>
   </head>
   <body>
