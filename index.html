@@ -961,12 +961,16 @@
       .banner[hidden] {
         display: none;
       }
-      .banner > img {
+      .banner > img,
+      .banner > video.banner-cover-video {
         position: absolute;
         inset: 0;
         width: 100%;
         height: 100%;
         object-fit: cover;
+      }
+      .banner > video.banner-cover-video {
+        pointer-events: none;
       }
       .banner::before {
         content: "";
@@ -4755,13 +4759,20 @@
               data-date="202608"
               data-team="5"
               data-text="thisorder (multiplayer) a team-based multiplayer strategy game inspired by army-management games, with capture points and territory control. played over lan with one host and several clients. scrum kanban google sheets"
-              data-yt="0UIErUUaD3Y"
             >
-              <img
-                loading="lazy"
-                src="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png"
-                alt=""
-              />
+              <video
+                class="banner-cover-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="https://framerusercontent.com/images/GF1Zvyh6AkivMRwaNiJqb569GTw.png"
+                aria-hidden="true"
+                tabindex="-1"
+              >
+                <source src="assets/thisorder-ambient.mp4" type="video/mp4" />
+              </video>
               <div class="bn">
                 <div class="in">
                   <p class="kick">01 / Most complete coordination example</p>
@@ -4799,13 +4810,20 @@
               data-date="202601"
               data-team="5"
               data-text="date my cars! a racing and dating game with physics-based vehicle driving. released as a free playable demo on itch.io. google sheets"
-              data-yt="2gb4G9-d3I8"
             >
-              <img
-                loading="lazy"
-                src="https://framerusercontent.com/images/juYWSj36ojGLnAZe3eO6MSBzzUE.png"
-                alt=""
-              />
+              <video
+                class="banner-cover-video"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="https://framerusercontent.com/images/juYWSj36ojGLnAZe3eO6MSBzzUE.png"
+                aria-hidden="true"
+                tabindex="-1"
+              >
+                <source src="assets/hero-ambient.mp4" type="video/mp4" />
+              </video>
               <div class="bn">
                 <div class="in">
                   <p class="kick">02 / NSC development grant</p>
