@@ -5095,6 +5095,43 @@
         }
       }
 
+    
+      /* FULL VIEWPORT HERO — the navigation bar has been removed, so use the entire screen. */
+      .profile {
+        padding: 0 !important;
+      }
+      .profile > .hero-gecko-section {
+        width: 100%;
+        height: 100vh !important;
+        height: 100svh !important;
+        min-height: 100vh !important;
+        min-height: 100svh !important;
+        max-height: none !important;
+        margin: 0;
+      }
+      @media (max-width: 620px) {
+        .profile > .hero-gecko-section {
+          height: 100vh !important;
+          height: 100svh !important;
+          min-height: 100vh !important;
+          min-height: 100svh !important;
+        }
+      }
+
+      /* CUSTOM GECKO PAW CURSOR — warm orange glow, with a clear pointer hotspot. */
+      :root {
+        --paw-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cdefs%3E%3Cfilter id='g' x='-100%25' y='-100%25' width='300%25' height='300%25'%3E%3CfeGaussianBlur stdDeviation='2.2' result='b'/%3E%3CfeMerge%3E%3CfeMergeNode in='b'/%3E%3CfeMergeNode in='SourceGraphic'/%3E%3C/feMerge%3E%3C/filter%3E%3C/defs%3E%3Cg fill='%23f47b20' stroke='%23fff1e3' stroke-width='1.1' filter='url(%23g)'%3E%3Cellipse cx='20' cy='25' rx='8.2' ry='6.6'/%3E%3Cellipse cx='9.5' cy='16.5' rx='3.5' ry='4.4' transform='rotate(-24 9.5 16.5)'/%3E%3Cellipse cx='17.2' cy='10.2' rx='3.4' ry='4.3' transform='rotate(-8 17.2 10.2)'/%3E%3Cellipse cx='25.2' cy='10.8' rx='3.4' ry='4.3' transform='rotate(12 25.2 10.8)'/%3E%3Cellipse cx='32' cy='17.5' rx='3.3' ry='4.2' transform='rotate(27 32 17.5)'/%3E%3C/g%3E%3C/svg%3E") 9 9;
+      }
+      html, body, body * {
+        cursor: var(--paw-cursor), auto;
+      }
+      a, button, input, select, summary, [role="button"], .chip, .cimg, #lb {
+        cursor: var(--paw-cursor), pointer !important;
+      }
+      input[type="text"], input[type="search"], textarea {
+        cursor: text !important;
+      }
+
     </style>
   </head>
   <body>
