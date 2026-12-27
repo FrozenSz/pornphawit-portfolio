@@ -5308,12 +5308,13 @@
       .section-gecko-art path {
         vector-effect:non-scaling-stroke;
       }
-      #about .section-gecko-art { opacity:.17; }
-      #skills .section-gecko-art { transform:scaleX(-1); opacity:.15; }
-      #projects .section-gecko-art { transform:rotate(180deg); opacity:.14; }
-      #other-work .section-gecko-art { transform:scaleX(-1); opacity:.17; }
-      #tools .section-gecko-art { transform:rotate(180deg) scaleX(-1); opacity:.13; }
-      #freelance .section-gecko-art { opacity:.16; }
+      /* Each section gets a different asymmetrical root cluster; some grow from one edge only. */
+      #about .section-gecko-art { opacity:.22; }
+      #skills .section-gecko-art { opacity:.19; }
+      #projects .section-gecko-art { opacity:.21; }
+      #other-work .section-gecko-art { opacity:.20; }
+      #tools .section-gecko-art { opacity:.18; }
+      #freelance .section-gecko-art { opacity:.21; }
       section:not(.detail) > .wrap { position:relative; z-index:1; }
       @media (max-width:640px) {
         .section-gecko-art { opacity:.11; }
@@ -5342,23 +5343,7 @@
   <body>
     <main id="top">
       <section class="profile" id="about">
-      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 320C48 302 75 285 103 254C128 226 145 205 190 194C225 185 246 165 268 139" stroke-width="3.2"/>
-    <path d="M83 268C65 246 51 225 48 199C46 177 35 160 18 145" stroke-width="1.8"/>
-    <path d="M111 247C145 244 165 229 180 207C195 185 218 177 244 176" stroke-width="1.7"/>
-    <path d="M148 218C139 192 145 173 162 153C176 137 180 119 175 99" stroke-width="1.45"/>
-    <path d="M190 194C205 211 229 222 255 219C279 216 294 204 308 188" stroke-width="1.45"/>
-    <path d="M48 299C34 282 20 269 0 262" stroke-width="1.5"/>
-    <path d="M0 320C31 313 58 309 83 298C112 285 130 268 144 246" stroke-width="1.25" opacity=".8"/>
-    <path d="M1440 320C1392 302 1365 285 1337 254C1312 226 1295 205 1250 194C1215 185 1194 165 1172 139" stroke-width="3.2"/>
-    <path d="M1357 268C1375 246 1389 225 1392 199C1394 177 1405 160 1422 145" stroke-width="1.8"/>
-    <path d="M1329 247C1295 244 1275 229 1260 207C1245 185 1222 177 1196 176" stroke-width="1.7"/>
-    <path d="M1292 218C1301 192 1295 173 1278 153C1264 137 1260 119 1265 99" stroke-width="1.45"/>
-    <path d="M1250 194C1235 211 1211 222 1185 219C1161 216 1146 204 1132 188" stroke-width="1.45"/>
-    <path d="M1392 299C1406 282 1420 269 1440 262" stroke-width="1.5"/>
-  </g>
-</svg></span>
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M-25 335C55 305 105 282 145 242C183 204 208 176 260 163C318 149 348 111 375 55" stroke-width="12"/><path d="M92 285C65 250 52 218 62 184C69 158 55 132 26 105" stroke-width="7"/><path d="M145 244C194 246 225 226 247 194C269 161 300 151 344 157" stroke-width="6"/><path d="M210 195C205 158 222 128 252 104C279 83 288 53 281 20" stroke-width="5"/><path d="M260 163C300 186 343 191 380 174C410 161 429 139 447 110" stroke-width="4"/><path d="M18 317C44 294 69 282 97 273" stroke-width="4"/></g></svg></span>
         <div class="hero-gecko-section">
           <!-- Replace this file with your own seamless ambient loop: assets/hero-ambient.mp4 -->
           <video class="hero-ambient-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
@@ -5434,23 +5419,7 @@
         </div>
       </section>
       <section id="skills">
-      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 320C48 302 75 285 103 254C128 226 145 205 190 194C225 185 246 165 268 139" stroke-width="3.2"/>
-    <path d="M83 268C65 246 51 225 48 199C46 177 35 160 18 145" stroke-width="1.8"/>
-    <path d="M111 247C145 244 165 229 180 207C195 185 218 177 244 176" stroke-width="1.7"/>
-    <path d="M148 218C139 192 145 173 162 153C176 137 180 119 175 99" stroke-width="1.45"/>
-    <path d="M190 194C205 211 229 222 255 219C279 216 294 204 308 188" stroke-width="1.45"/>
-    <path d="M48 299C34 282 20 269 0 262" stroke-width="1.5"/>
-    <path d="M0 320C31 313 58 309 83 298C112 285 130 268 144 246" stroke-width="1.25" opacity=".8"/>
-    <path d="M1440 320C1392 302 1365 285 1337 254C1312 226 1295 205 1250 194C1215 185 1194 165 1172 139" stroke-width="3.2"/>
-    <path d="M1357 268C1375 246 1389 225 1392 199C1394 177 1405 160 1422 145" stroke-width="1.8"/>
-    <path d="M1329 247C1295 244 1275 229 1260 207C1245 185 1222 177 1196 176" stroke-width="1.7"/>
-    <path d="M1292 218C1301 192 1295 173 1278 153C1264 137 1260 119 1265 99" stroke-width="1.45"/>
-    <path d="M1250 194C1235 211 1211 222 1185 219C1161 216 1146 204 1132 188" stroke-width="1.45"/>
-    <path d="M1392 299C1406 282 1420 269 1440 262" stroke-width="1.5"/>
-  </g>
-</svg></span>
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M1465 340C1392 302 1352 278 1315 238C1279 199 1254 179 1204 171C1151 162 1121 126 1105 77" stroke-width="13"/><path d="M1367 292C1395 257 1406 222 1391 188C1380 162 1390 133 1421 104" stroke-width="7"/><path d="M1317 239C1274 250 1235 237 1207 207C1180 179 1149 170 1108 184" stroke-width="6"/><path d="M1255 181C1263 143 1247 112 1218 87C1190 63 1184 34 1195 2" stroke-width="5"/><path d="M1204 171C1166 196 1126 207 1088 191C1057 178 1038 155 1022 124" stroke-width="4"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">02 / CAPABILITIES</p>
           <h2>Production capabilities</h2>
@@ -5538,23 +5507,7 @@
         </div>
       </section>
       <section id="projects">
-      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 320C48 302 75 285 103 254C128 226 145 205 190 194C225 185 246 165 268 139" stroke-width="3.2"/>
-    <path d="M83 268C65 246 51 225 48 199C46 177 35 160 18 145" stroke-width="1.8"/>
-    <path d="M111 247C145 244 165 229 180 207C195 185 218 177 244 176" stroke-width="1.7"/>
-    <path d="M148 218C139 192 145 173 162 153C176 137 180 119 175 99" stroke-width="1.45"/>
-    <path d="M190 194C205 211 229 222 255 219C279 216 294 204 308 188" stroke-width="1.45"/>
-    <path d="M48 299C34 282 20 269 0 262" stroke-width="1.5"/>
-    <path d="M0 320C31 313 58 309 83 298C112 285 130 268 144 246" stroke-width="1.25" opacity=".8"/>
-    <path d="M1440 320C1392 302 1365 285 1337 254C1312 226 1295 205 1250 194C1215 185 1194 165 1172 139" stroke-width="3.2"/>
-    <path d="M1357 268C1375 246 1389 225 1392 199C1394 177 1405 160 1422 145" stroke-width="1.8"/>
-    <path d="M1329 247C1295 244 1275 229 1260 207C1245 185 1222 177 1196 176" stroke-width="1.7"/>
-    <path d="M1292 218C1301 192 1295 173 1278 153C1264 137 1260 119 1265 99" stroke-width="1.45"/>
-    <path d="M1250 194C1235 211 1211 222 1185 219C1161 216 1146 204 1132 188" stroke-width="1.45"/>
-    <path d="M1392 299C1406 282 1420 269 1440 262" stroke-width="1.5"/>
-  </g>
-</svg></span>
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M-30 330C42 292 94 280 153 292C215 305 251 275 276 232C303 185 336 169 392 174C447 180 482 152 501 108" stroke-width="12"/><path d="M120 286C96 254 92 220 109 190C126 162 119 137 91 111" stroke-width="7"/><path d="M274 236C236 215 211 185 210 150C209 122 191 101 163 87" stroke-width="5"/><path d="M337 174C353 210 384 229 423 224C455 220 480 201 499 173" stroke-width="6"/><path d="M397 174C414 141 415 109 397 80C381 55 384 29 403 2" stroke-width="4"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">01 / SELECTED WORK</p>
           <h2>Project catalogue</h2>
@@ -5816,23 +5769,7 @@
         </div>
       </section>
       <section id="other-work">
-      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 320C48 302 75 285 103 254C128 226 145 205 190 194C225 185 246 165 268 139" stroke-width="3.2"/>
-    <path d="M83 268C65 246 51 225 48 199C46 177 35 160 18 145" stroke-width="1.8"/>
-    <path d="M111 247C145 244 165 229 180 207C195 185 218 177 244 176" stroke-width="1.7"/>
-    <path d="M148 218C139 192 145 173 162 153C176 137 180 119 175 99" stroke-width="1.45"/>
-    <path d="M190 194C205 211 229 222 255 219C279 216 294 204 308 188" stroke-width="1.45"/>
-    <path d="M48 299C34 282 20 269 0 262" stroke-width="1.5"/>
-    <path d="M0 320C31 313 58 309 83 298C112 285 130 268 144 246" stroke-width="1.25" opacity=".8"/>
-    <path d="M1440 320C1392 302 1365 285 1337 254C1312 226 1295 205 1250 194C1215 185 1194 165 1172 139" stroke-width="3.2"/>
-    <path d="M1357 268C1375 246 1389 225 1392 199C1394 177 1405 160 1422 145" stroke-width="1.8"/>
-    <path d="M1329 247C1295 244 1275 229 1260 207C1245 185 1222 177 1196 176" stroke-width="1.7"/>
-    <path d="M1292 218C1301 192 1295 173 1278 153C1264 137 1260 119 1265 99" stroke-width="1.45"/>
-    <path d="M1250 194C1235 211 1211 222 1185 219C1161 216 1146 204 1132 188" stroke-width="1.45"/>
-    <path d="M1392 299C1406 282 1420 269 1440 262" stroke-width="1.5"/>
-  </g>
-</svg></span>
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M1470 338C1398 307 1350 281 1324 244C1291 198 1255 177 1204 186C1152 196 1110 172 1082 127C1059 91 1028 75 985 79" stroke-width="14"/><path d="M1360 292C1388 258 1394 225 1377 194C1360 164 1372 137 1405 111" stroke-width="7"/><path d="M1320 241C1277 258 1241 254 1208 228C1177 204 1143 204 1111 220" stroke-width="5"/><path d="M1203 186C1224 149 1219 119 1190 91C1166 67 1162 38 1177 9" stroke-width="5"/><path d="M1083 128C1048 145 1013 143 983 123C958 106 941 82 933 52" stroke-width="4"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">02 / ADDITIONAL WORK</p>
           <h2>Other Work</h2>
@@ -5891,23 +5828,7 @@
         </div>
       </section>
       <section id="tools">
-      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 320C48 302 75 285 103 254C128 226 145 205 190 194C225 185 246 165 268 139" stroke-width="3.2"/>
-    <path d="M83 268C65 246 51 225 48 199C46 177 35 160 18 145" stroke-width="1.8"/>
-    <path d="M111 247C145 244 165 229 180 207C195 185 218 177 244 176" stroke-width="1.7"/>
-    <path d="M148 218C139 192 145 173 162 153C176 137 180 119 175 99" stroke-width="1.45"/>
-    <path d="M190 194C205 211 229 222 255 219C279 216 294 204 308 188" stroke-width="1.45"/>
-    <path d="M48 299C34 282 20 269 0 262" stroke-width="1.5"/>
-    <path d="M0 320C31 313 58 309 83 298C112 285 130 268 144 246" stroke-width="1.25" opacity=".8"/>
-    <path d="M1440 320C1392 302 1365 285 1337 254C1312 226 1295 205 1250 194C1215 185 1194 165 1172 139" stroke-width="3.2"/>
-    <path d="M1357 268C1375 246 1389 225 1392 199C1394 177 1405 160 1422 145" stroke-width="1.8"/>
-    <path d="M1329 247C1295 244 1275 229 1260 207C1245 185 1222 177 1196 176" stroke-width="1.7"/>
-    <path d="M1292 218C1301 192 1295 173 1278 153C1264 137 1260 119 1265 99" stroke-width="1.45"/>
-    <path d="M1250 194C1235 211 1211 222 1185 219C1161 216 1146 204 1132 188" stroke-width="1.45"/>
-    <path d="M1392 299C1406 282 1420 269 1440 262" stroke-width="1.5"/>
-  </g>
-</svg></span>
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M-35 338C48 310 92 278 131 238C170 198 206 184 250 194C298 205 339 187 365 148C393 105 427 89 477 97" stroke-width="13"/><path d="M100 272C72 239 68 204 86 174C101 148 95 121 68 94" stroke-width="7"/><path d="M132 238C177 249 209 239 233 211C256 184 285 178 322 190" stroke-width="6"/><path d="M249 194C264 157 255 126 229 100C205 77 202 48 217 18" stroke-width="5"/><path d="M365 148C401 168 437 165 467 141C490 122 505 94 510 63" stroke-width="4"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">03 / WORKING ENVIRONMENT</p>
           <h2>Tools and game development skills</h2>
@@ -5987,23 +5908,7 @@
         </div>
       </section>
       <section id="freelance">
-      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 320C48 302 75 285 103 254C128 226 145 205 190 194C225 185 246 165 268 139" stroke-width="3.2"/>
-    <path d="M83 268C65 246 51 225 48 199C46 177 35 160 18 145" stroke-width="1.8"/>
-    <path d="M111 247C145 244 165 229 180 207C195 185 218 177 244 176" stroke-width="1.7"/>
-    <path d="M148 218C139 192 145 173 162 153C176 137 180 119 175 99" stroke-width="1.45"/>
-    <path d="M190 194C205 211 229 222 255 219C279 216 294 204 308 188" stroke-width="1.45"/>
-    <path d="M48 299C34 282 20 269 0 262" stroke-width="1.5"/>
-    <path d="M0 320C31 313 58 309 83 298C112 285 130 268 144 246" stroke-width="1.25" opacity=".8"/>
-    <path d="M1440 320C1392 302 1365 285 1337 254C1312 226 1295 205 1250 194C1215 185 1194 165 1172 139" stroke-width="3.2"/>
-    <path d="M1357 268C1375 246 1389 225 1392 199C1394 177 1405 160 1422 145" stroke-width="1.8"/>
-    <path d="M1329 247C1295 244 1275 229 1260 207C1245 185 1222 177 1196 176" stroke-width="1.7"/>
-    <path d="M1292 218C1301 192 1295 173 1278 153C1264 137 1260 119 1265 99" stroke-width="1.45"/>
-    <path d="M1250 194C1235 211 1211 222 1185 219C1161 216 1146 204 1132 188" stroke-width="1.45"/>
-    <path d="M1392 299C1406 282 1420 269 1440 262" stroke-width="1.5"/>
-  </g>
-</svg></span>
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M1475 340C1400 300 1365 270 1330 229C1293 186 1254 166 1204 158C1151 149 1119 119 1094 75" stroke-width="12"/><path d="M1370 288C1399 252 1407 218 1387 184C1370 156 1382 126 1417 98" stroke-width="7"/><path d="M1330 230C1289 245 1250 235 1220 205C1190 176 1156 166 1117 180" stroke-width="5"/><path d="M1205 158C1226 125 1223 94 1198 66C1176 42 1175 17 1192 -8" stroke-width="5"/><path d="M1094 75C1060 93 1024 91 995 70C971 52 958 29 955 0" stroke-width="4"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">04 / CLIENT WORK</p>
           <h2>Freelance experience</h2>
