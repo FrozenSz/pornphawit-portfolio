@@ -5144,6 +5144,14 @@
         align-items: flex-end;
         gap: 14px;
       }
+      .gecko-nav.is-dragging .gecko-nav-trigger { cursor: grabbing !important; }
+      .gecko-nav-trigger { touch-action: none; user-select: none; -webkit-user-select: none; }
+      .gecko-nav.is-left { align-items: flex-start; }
+      .gecko-nav.is-left .gecko-nav-menu { transform-origin: bottom left; }
+      .gecko-nav.is-right { align-items: flex-end; }
+      .gecko-nav.is-right .gecko-nav-menu { transform-origin: bottom right; }
+      .gecko-nav.is-snapping { transition: left .48s cubic-bezier(.2,.75,.2,1), top .48s cubic-bezier(.2,.75,.2,1); }
+      .gecko-nav.is-dragging .gecko-nav-trigger { transform: scale(1.08); box-shadow: 0 14px 34px rgba(111,54,17,.34), 0 0 0 8px rgba(244,123,32,.18), 0 0 26px rgba(244,123,32,.35); }
       .gecko-nav-trigger {
         position: relative;
         display: grid;
@@ -7120,13 +7128,62 @@
         var trigger = document.getElementById("geckoNavTrigger");
         var menu = document.getElementById("geckoNavMenu");
         if (!nav || !trigger || !menu) return;
+        var drag = null, dragged = false, suppressClick = false;
         function setOpen(open) {
           nav.classList.toggle("is-open", open);
           trigger.setAttribute("aria-expanded", String(open));
           trigger.setAttribute("aria-label", open ? "Close quick navigation" : "Open quick navigation");
           menu.setAttribute("aria-hidden", String(!open));
         }
+        function clampTop(top) {
+          return Math.max(14, Math.min(window.innerHeight - nav.offsetHeight - 14, top));
+        }
+        function placeAt(left, top, animate) {
+          var maxLeft = window.innerWidth - nav.offsetWidth - 12;
+          nav.style.right = "auto";
+          nav.style.bottom = "auto";
+          nav.style.left = Math.max(12, Math.min(maxLeft, left)) + "px";
+          nav.style.top = clampTop(top) + "px";
+          if (animate) {
+            nav.classList.add("is-snapping");
+            window.setTimeout(function () { nav.classList.remove("is-snapping"); }, 520);
+          }
+        }
+        trigger.addEventListener("pointerdown", function (event) {
+          if (event.pointerType === "mouse" && event.button !== 0) return;
+          drag = { id: event.pointerId, x: event.clientX, y: event.clientY,
+            left: nav.getBoundingClientRect().left, top: nav.getBoundingClientRect().top };
+          dragged = false;
+          trigger.setPointerCapture(event.pointerId);
+        });
+        trigger.addEventListener("pointermove", function (event) {
+          if (!drag || event.pointerId !== drag.id) return;
+          var dx = event.clientX - drag.x, dy = event.clientY - drag.y;
+          if (!dragged && Math.hypot(dx, dy) > 7) {
+            dragged = true;
+            setOpen(false);
+            nav.classList.add("is-dragging");
+          }
+          if (dragged) placeAt(drag.left + dx, drag.top + dy, false);
+        });
+        function finishDrag(event) {
+          if (!drag || event.pointerId !== drag.id) return;
+          if (dragged) {
+            var rect = nav.getBoundingClientRect();
+            var leftSide = (event.clientX < window.innerWidth / 2);
+            nav.classList.toggle("is-left", leftSide);
+            nav.classList.toggle("is-right", !leftSide);
+            placeAt(leftSide ? 12 : window.innerWidth - nav.offsetWidth - 12, rect.top, true);
+            suppressClick = true;
+            window.setTimeout(function () { suppressClick = false; }, 350);
+          }
+          nav.classList.remove("is-dragging");
+          drag = null;
+        }
+        trigger.addEventListener("pointerup", finishDrag);
+        trigger.addEventListener("pointercancel", finishDrag);
         trigger.addEventListener("click", function () {
+          if (suppressClick) return;
           setOpen(!nav.classList.contains("is-open"));
         });
         menu.querySelectorAll("a").forEach(function (link) {
@@ -7140,6 +7197,11 @@
             setOpen(false);
             trigger.focus();
           }
+        });
+        window.addEventListener("resize", function () {
+          if (!nav.style.left) return;
+          var leftSide = nav.classList.contains("is-left");
+          placeAt(leftSide ? 12 : window.innerWidth - nav.offsetWidth - 12, nav.getBoundingClientRect().top, true);
         });
       })();
     </script>
