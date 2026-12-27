@@ -5285,11 +5285,53 @@
         }
       }
 
+    /* Organic root systems grow inward from each section edge — integrated into the background, not floating stickers. */
+      .section-gecko-art {
+        position:absolute;
+        inset:0;
+        z-index:0;
+        display:block;
+        width:100%;
+        height:100%;
+        overflow:hidden;
+        color:#c58b58;
+        opacity:.19;
+        pointer-events:none;
+      }
+      .section-gecko-art svg {
+        display:block;
+        width:100%;
+        height:100%;
+        overflow:hidden;
+      }
+      .section-gecko-art path {
+        vector-effect:non-scaling-stroke;
+      }
+      /* Each section gets a different asymmetrical root cluster; some grow from one edge only. */
+      #about .section-gecko-art { opacity:.22; }
+      #skills .section-gecko-art { opacity:.19; }
+      #projects .section-gecko-art { opacity:.21; }
+      #other-work .section-gecko-art { opacity:.20; }
+      #tools .section-gecko-art { opacity:.18; }
+      #freelance .section-gecko-art { opacity:.21; }
+      section:not(.detail) > .wrap { position:relative; z-index:1; }
+      @media (max-width:640px) {
+        .section-gecko-art { opacity:.11; }
+        #skills .section-gecko-art,#other-work .section-gecko-art { opacity:.12; }
+      }
     </style>
   </head>
   <body>
     <main id="top">
       <section class="profile" id="about">
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="15" d="M-22 342C34 310 76 284 112 248S171 183 194 139 238 76 269 13"/>
+<path stroke-width="8" d="M109 252C83 224 68 194 67 160M142 214C172 190 190 165 202 135M194 142C181 112 181 83 194 55M230 87C257 74 275 51 284 23"/>
+<path stroke-width="5" d="M77 185C52 167 39 143 36 119M89 206C112 192 125 173 130 151M161 191C151 164 153 143 166 121M204 134C226 119 240 98 245 75M255 49C249 28 252 10 265 -7"/>
+<path stroke-width="3.2" d="M36 120C21 105 16 88 19 70M130 151C148 136 156 119 156 101M166 121C183 108 190 91 189 75M245 75C263 63 273 45 276 31"/>
+</g>
+<g fill="currentColor" opacity=".82"><path d="M66 162C44 153 34 135 39 116C59 121 71 140 66 162Z"/><path d="M129 176C109 169 99 151 104 134C123 139 134 157 129 176Z"/><path d="M165 127C147 111 148 91 160 77C177 91 179 111 165 127Z"/><path d="M203 143C207 122 223 111 241 116C235 135 220 146 203 143Z"/><path d="M245 79C232 61 237 42 252 32C265 49 262 68 245 79Z"/><path d="M280 38C267 22 271 5 285 -5C297 10 294 27 280 38Z"/></g></svg></span>
         <div class="hero-gecko-section">
           <!-- Replace this file with your own seamless ambient loop: assets/hero-ambient.mp4 -->
           <video class="hero-ambient-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1">
@@ -5365,6 +5407,14 @@
         </div>
       </section>
       <section id="skills">
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="15" d="M1464 342C1410 309 1372 278 1338 240S1280 174 1236 148 1171 92 1147 34"/>
+<path stroke-width="8" d="M1338 241C1361 211 1375 181 1374 148M1284 191C1248 187 1218 170 1195 143M1236 149C1247 119 1243 91 1227 65M1174 99C1146 91 1124 69 1114 42"/>
+<path stroke-width="5" d="M1370 163C1391 141 1398 115 1393 91M1350 219C1325 201 1312 179 1311 153M1210 154C1184 151 1163 136 1150 113M1237 105C1216 84 1208 61 1212 38M1147 54C1128 34 1119 12 1124 -8"/>
+<path stroke-width="3.2" d="M1393 91C1405 74 1407 56 1400 39M1311 153C1294 134 1288 115 1291 96M1150 113C1128 106 1114 90 1108 70M1212 38C1202 19 1202 2 1210 -14"/>
+</g>
+<g fill="currentColor" opacity=".82"><path d="M1374 151C1364 131 1371 111 1388 103C1398 123 1392 142 1374 151Z"/><path d="M1313 166C1292 161 1282 144 1289 127C1309 133 1318 149 1313 166Z"/><path d="M1195 144C1175 140 1164 124 1169 106C1189 111 1200 127 1195 144Z"/><path d="M1229 75C1210 64 1206 45 1218 31C1236 44 1240 62 1229 75Z"/><path d="M1148 58C1128 54 1117 38 1123 21C1142 26 1153 42 1148 58Z"/><path d="M1400 52C1382 43 1377 26 1387 13C1404 24 1409 40 1400 52Z"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">02 / CAPABILITIES</p>
           <h2>Production capabilities</h2>
@@ -5452,6 +5502,14 @@
         </div>
       </section>
       <section id="projects">
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="14" d="M-26 343C34 316 78 286 117 251S190 204 235 193 316 151 352 105 421 59 474 38"/>
+<path stroke-width="7.5" d="M116 251C91 224 80 194 84 164M165 219C174 188 193 164 220 147M235 193C227 160 235 132 256 109M352 105C347 75 359 49 381 30"/>
+<path stroke-width="4.5" d="M85 166C65 147 56 123 59 98M220 147C247 143 267 126 279 101M256 109C252 82 261 59 280 41M381 30C395 9 418 -4 442 -7M307 165C328 145 339 121 338 96"/>
+<path stroke-width="3" d="M59 98C48 81 48 63 56 47M279 101C298 86 310 66 310 46M338 96C356 81 365 63 363 44M442 -7C460 -15 478 -13 491 -3"/>
+</g>
+<g fill="currentColor" opacity=".82"><path d="M84 168C62 159 53 141 60 122C79 130 89 148 84 168Z"/><path d="M169 204C151 191 149 172 161 158C178 172 181 190 169 204Z"/><path d="M223 150C220 129 233 112 252 111C254 131 242 147 223 150Z"/><path d="M277 107C261 91 263 71 278 59C293 75 292 94 277 107Z"/><path d="M383 37C370 18 376 0 393 -9C405 10 401 28 383 37Z"/><path d="M337 124C333 104 345 87 363 84C367 104 357 120 337 124Z"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">01 / SELECTED WORK</p>
           <h2>Project catalogue</h2>
@@ -5713,6 +5771,14 @@
         </div>
       </section>
       <section id="other-work">
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="15" d="M1472 343C1415 310 1374 282 1338 245S1270 190 1224 183 1140 160 1104 119 1047 73 1000 55"/>
+<path stroke-width="8" d="M1338 245C1362 216 1373 185 1367 153M1280 204C1247 219 1214 215 1187 197M1224 183C1236 153 1233 125 1217 99M1104 119C1080 92 1068 63 1072 34"/>
+<path stroke-width="5" d="M1367 153C1388 134 1397 110 1393 86M1187 197C1160 192 1139 174 1128 150M1217 99C1194 84 1181 62 1180 38M1072 34C1062 13 1065 -8 1077 -25M1147 169C1137 144 1140 121 1155 101"/>
+<path stroke-width="3.2" d="M1393 86C1406 68 1408 48 1400 30M1128 150C1108 140 1096 122 1094 102M1180 38C1164 20 1159 1 1165 -17M1155 101C1172 85 1180 67 1177 49"/>
+</g>
+<g fill="currentColor" opacity=".82"><path d="M1368 158C1350 144 1349 124 1362 110C1379 125 1382 143 1368 158Z"/><path d="M1281 206C1262 193 1260 174 1273 160C1291 174 1294 192 1281 206Z"/><path d="M1189 196C1168 202 1151 190 1149 171C1170 165 1185 176 1189 196Z"/><path d="M1217 105C1197 98 1189 80 1197 63C1216 72 1224 89 1217 105Z"/><path d="M1074 42C1054 31 1049 13 1061 -1C1079 10 1084 28 1074 42Z"/><path d="M1151 123C1132 116 1124 99 1132 83C1150 91 1158 107 1151 123Z"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">02 / ADDITIONAL WORK</p>
           <h2>Other Work</h2>
@@ -5751,6 +5817,14 @@
         </div>
       </section>
       <section id="tools">
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="14" d="M-28 344C31 316 77 287 115 251S183 202 232 201 309 177 344 139 399 85 448 78"/>
+<path stroke-width="7.5" d="M115 251C91 226 82 198 88 169M169 218C174 190 192 166 218 151M232 201C222 171 228 143 247 119M344 139C340 109 352 82 375 63"/>
+<path stroke-width="4.5" d="M88 169C68 153 59 131 62 108M218 151C243 143 261 123 270 98M247 119C243 94 251 72 270 54M375 63C392 43 416 31 440 31M300 183C320 164 330 141 328 116"/>
+<path stroke-width="3" d="M62 108C50 91 50 73 58 57M270 98C287 82 297 63 295 44M328 116C346 99 354 80 351 61M440 31C459 24 476 29 488 42"/>
+</g>
+<g fill="currentColor" opacity=".82"><path d="M88 174C67 166 58 148 65 129C84 136 94 154 88 174Z"/><path d="M171 211C152 198 151 179 164 165C181 178 183 196 171 211Z"/><path d="M231 205C210 198 201 180 208 162C228 169 238 187 231 205Z"/><path d="M269 104C252 89 254 69 269 57C285 72 284 91 269 104Z"/><path d="M376 70C363 51 370 33 387 24C399 43 394 61 376 70Z"/><path d="M328 145C311 133 310 115 322 102C338 115 340 132 328 145Z"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">03 / WORKING ENVIRONMENT</p>
           <h2>Tools and game development skills</h2>
@@ -5830,6 +5904,14 @@
         </div>
       </section>
       <section id="freelance">
+      <span class="section-gecko-art" aria-hidden="true"><svg viewBox="0 0 1440 320" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="15" d="M1480 343C1420 309 1377 278 1340 241S1273 176 1228 158 1160 117 1135 72 1075 28 1028 18"/>
+<path stroke-width="8" d="M1340 241C1365 211 1378 181 1371 149M1282 193C1248 197 1218 184 1195 159M1228 158C1242 129 1240 101 1223 75M1135 72C1110 49 1099 21 1104 -7"/>
+<path stroke-width="5" d="M1371 149C1393 130 1401 105 1396 81M1195 159C1170 152 1151 134 1143 110M1223 75C1201 56 1190 33 1192 9M1104 -7C1098 -29 1104 -48 1119 -63M1157 128C1150 103 1156 80 1173 63"/>
+<path stroke-width="3.2" d="M1396 81C1409 63 1411 44 1403 26M1143 110C1122 99 1112 80 1113 60M1192 9C1177 -9 1174 -28 1182 -45M1173 63C1190 48 1197 30 1193 12"/>
+</g>
+<g fill="currentColor" opacity=".82"><path d="M1372 155C1353 142 1352 122 1366 108C1383 123 1385 141 1372 155Z"/><path d="M1284 194C1264 183 1260 164 1272 149C1291 161 1296 179 1284 194Z"/><path d="M1196 163C1176 170 1159 160 1155 141C1175 133 1191 144 1196 163Z"/><path d="M1225 81C1205 73 1197 55 1206 38C1224 47 1232 64 1225 81Z"/><path d="M1107 0C1088 -10 1084 -28 1096 -42C1114 -32 1119 -15 1107 0Z"/><path d="M1170 86C1151 77 1145 59 1155 44C1172 54 1178 71 1170 86Z"/></g></svg></span>
         <div class="wrap">
           <p class="section-code">04 / CLIENT WORK</p>
           <h2>Freelance experience</h2>
