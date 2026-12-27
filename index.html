@@ -473,13 +473,24 @@
         margin: 10px 0;
       }
       .links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
         border: 1px solid var(--line);
         background: var(--card);
+        color: var(--ink);
         border-radius: 6px;
-        padding: 5px 12px;
+        padding: 7px 16px;
         text-decoration: none;
         font-size: 14px;
         font-weight: 600;
+        transition: background .2s ease, border-color .2s ease, transform .2s ease;
+      }
+      .links a:hover {
+        background: var(--acw);
+        border-color: var(--ac);
+        transform: translateY(-2px);
       }
       footer {
         background: #1b1511;
@@ -5126,13 +5137,11 @@
               src="https://framerusercontent.com/images/YcJQrbqPTLyuDMJXT5uCpGNBr4M.png"
             />
           </div>
-          <p class="links">
-            <a href="https://fastwork.co/user/stamp_ccc/sound-effect-13504918"
-              >Fastwork</a
-            ><a href="https://www.facebook.com/stamp.pornphawit.2025/"
-              >Facebook</a
-            ><a href="https://naruchas.framer.website/">Website</a>
-          </p>
+          <div class="links" aria-label="Freelance links">
+            <a href="https://fastwork.co/user/stamp_ccc/sound-effect-13504918" target="_blank" rel="noopener noreferrer">Fastwork</a>
+            <a href="https://www.facebook.com/stamp.pornphawit.2025/" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://naruchas.framer.website/" target="_blank" rel="noopener noreferrer">Website</a>
+          </div>
         </div>
       </section>
     </main>
