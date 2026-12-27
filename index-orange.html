@@ -4669,6 +4669,78 @@
       .side { background: #24170f; }
       .detail { background: #100a06; }
 
+
+      /* ORANGE + WHITE PALETTE — light version */
+      :root {
+        --bg: #fffaf5;
+        --card: #ffffff;
+        --line: #f0d7c2;
+        --ink: #30251d;
+        --mute: #806f61;
+        --ac: #f47b20;
+        --acw: #fff0e2;
+      }
+      body { background: #fffaf5; color: #30251d; }
+      .top { background: rgba(255,255,255,.94); border-bottom: 1px solid #f0dfd1; }
+      .top nav a { color: #594536; }
+      .top nav a:hover, .logo { color: #e96d16; }
+      footer { background: #fff; color: #806f61; border-top: 1px solid #f0d7c2; }
+      #skills, #projects, #tools, #freelance, #contact {
+        background: #fffaf5;
+        color: #30251d;
+        --card: #ffffff;
+        --line: #f0d7c2;
+      }
+      #projects, #freelance { background: #fff; }
+      #skills, #tools { background: #fff8f1; }
+      #contact { background: linear-gradient(135deg, #fff4e9, #ffffff 72%); }
+      .about-panel, .card, .project-card, .project-metric, .project-metric-card,
+      .side, .detail, .contact-panel, .bgrid > div, .sgrid > div {
+        background-color: #fff;
+        color: #30251d;
+        border-color: #f0d7c2;
+      }
+      .about-panel, .contact-panel { box-shadow: 0 18px 48px rgba(135,75,31,.07); }
+      h1, h2, h3, h4, p, li, label, .section-code, .eyebrow { color: inherit; }
+      .section-code, .eyebrow, .badge, .project-tag { color: #e96d16; }
+      a { color: #df6816; }
+      .btn, .hero-cta, button, .filter-btn.active {
+        background: #f47b20;
+        color: #fff;
+        border-color: #f47b20;
+      }
+      .btn:hover, .hero-cta:hover, button:hover { background: #df6816; color: #fff; }
+      input, select, textarea {
+        background: #fff;
+        color: #30251d;
+        border-color: #e9cdb5;
+      }
+      input::placeholder, textarea::placeholder { color: #a28d7b; }
+      .badge { background: #fff0e2; border-color: #f4d2b6; }
+      .cimg, .dcover { background: #fff0e2; }
+      .project-metric, .project-metric-card {
+        background: linear-gradient(145deg, #fff0e2, #ffffff);
+        border-color: #f2d5bd;
+      }
+      .project-metric.role-metric, .project-metric-card.role-metric {
+        background: linear-gradient(145deg, #ffe1c5, #fff7ef);
+      }
+      .spec th, thead th, tr:first-child th { background: #fff0e2; color: #684329; }
+      .detail { background: #fffaf5; }
+      .side { background: #fff; }
+      .project-video { border-color: #f0d7c2; }
+      .hero-gecko-section { background-color: #fff8f1; }
+      .hero-gecko-section::before { opacity: .35; }
+      .hero-copy, .hero-note, .hero-index { color: #6f5b4b; }
+      .hero-image-placeholder::after {
+        background: linear-gradient(270deg, rgba(255,250,245,.10) 0%, rgba(255,250,245,.18) 12%, transparent 34%),
+                    linear-gradient(90deg, #fff8f1 0%, rgba(255,248,241,.72) 32%, transparent 72%),
+                    linear-gradient(0deg, rgba(255,248,241,.42) 0%, transparent 30%);
+      }
+      .hero-gecko-image { opacity: .78 !important; }
+      .freelance-link, #freelance .links a { color: #df6816; }
+      ::selection { background: #ffd8b8; color: #30251d; }
+
     </style>
   </head>
   <body>
