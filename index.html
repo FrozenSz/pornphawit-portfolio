@@ -4838,7 +4838,98 @@
           padding: 100px 22px 70px !important;
         }
       }
-\n    </style>
+\n
+      /* PLAYFUL MOTION — drifting paw-print atmosphere in the hero. */
+      .hero-gecko-section::before {
+        content: "";
+        position: absolute;
+        z-index: 1;
+        inset: -18%;
+        pointer-events: none;
+        opacity: .17;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='%23f3a45e'%3E%3Cellipse cx='90' cy='111' rx='25' ry='19'/%3E%3Cellipse cx='55' cy='76' rx='10' ry='15' transform='rotate(-25 55 76)'/%3E%3Cellipse cx='82' cy='55' rx='10' ry='15' transform='rotate(-8 82 55)'/%3E%3Cellipse cx='111' cy='58' rx='10' ry='15' transform='rotate(10 111 58)'/%3E%3Cellipse cx='137' cy='80' rx='10' ry='15' transform='rotate(25 137 80)'/%3E%3C/g%3E%3C/svg%3E");
+        background-size: 180px 180px;
+        background-position: 0 0;
+        animation: hero-paws-drift 34s linear infinite, hero-paws-breathe 7s ease-in-out infinite;
+        mix-blend-mode: screen;
+      }
+      .hero-gecko-section::after {
+        content: "";
+        position: absolute;
+        z-index: 1;
+        inset: 0;
+        pointer-events: none;
+        background: radial-gradient(ellipse at 76% 54%, rgba(243,154,69,.13), transparent 42%);
+        animation: hero-warm-glow 9s ease-in-out infinite alternate;
+      }
+      @keyframes hero-paws-drift {
+        from { background-position: 0 0; }
+        to { background-position: 360px -180px; }
+      }
+      @keyframes hero-paws-breathe {
+        0%,100% { opacity: .10; }
+        50% { opacity: .23; }
+      }
+      @keyframes hero-warm-glow {
+        from { opacity: .45; transform: scale(1); }
+        to { opacity: 1; transform: scale(1.08); }
+      }
+      /* The floating AssistiveTouch paw should visibly idle, react, and bounce. */
+      .gecko-nav-trigger {
+        animation: gecko-button-float 3.2s ease-in-out infinite;
+        transform-origin: center;
+      }
+      @keyframes gecko-button-float {
+        0%,100% { transform: translateY(0) rotate(0deg); }
+        35% { transform: translateY(-5px) rotate(-3deg); }
+        68% { transform: translateY(1px) rotate(2deg); }
+      }
+      .gecko-nav-trigger:hover {
+        animation: gecko-button-hover .48s cubic-bezier(.2,.8,.25,1) both;
+      }
+      @keyframes gecko-button-hover {
+        0% { transform: translateY(-3px) scale(1.045) rotate(0); }
+        45% { transform: translateY(-6px) scale(1.12) rotate(-7deg); }
+        75% { transform: translateY(-2px) scale(1.02) rotate(4deg); }
+        100% { transform: translateY(-3px) scale(1.045) rotate(0); }
+      }
+      .gecko-nav-trigger.is-tapping {
+        animation: gecko-button-tap .52s cubic-bezier(.2,.8,.25,1) both !important;
+      }
+      @keyframes gecko-button-tap {
+        0% { transform: scale(1) rotate(0); }
+        22% { transform: scale(.82,.76) rotate(-9deg); }
+        48% { transform: scale(1.16,1.12) rotate(7deg); }
+        72% { transform: scale(.96,1.02) rotate(-3deg); }
+        100% { transform: scale(1) rotate(0); }
+      }
+      .gecko-nav.is-open .gecko-nav-trigger svg {
+        animation: gecko-paw-turn .42s cubic-bezier(.2,.8,.25,1) both;
+      }
+      @keyframes gecko-paw-turn {
+        0% { transform: rotate(0) scale(1); }
+        45% { transform: rotate(-16deg) scale(1.15); }
+        100% { transform: rotate(0) scale(1); }
+      }
+      .gecko-nav.is-open .gecko-nav-menu a {
+        animation: gecko-menu-pop .34s both;
+      }
+      .gecko-nav.is-open .gecko-nav-menu a:nth-of-type(2) { animation-delay: .035s; }
+      .gecko-nav.is-open .gecko-nav-menu a:nth-of-type(3) { animation-delay: .07s; }
+      .gecko-nav.is-open .gecko-nav-menu a:nth-of-type(4) { animation-delay: .105s; }
+      .gecko-nav.is-open .gecko-nav-menu a:nth-of-type(5) { animation-delay: .14s; }
+      .gecko-nav.is-open .gecko-nav-menu a:nth-of-type(6) { animation-delay: .175s; }
+      @keyframes gecko-menu-pop {
+        from { opacity: 0; transform: translateY(7px) scale(.97); }
+        to { opacity: 1; transform: translateY(0) scale(1); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-gecko-section::before, .hero-gecko-section::after,
+        .gecko-nav-trigger, .gecko-nav-trigger:hover,
+        .gecko-nav-trigger.is-tapping, .gecko-nav.is-open .gecko-nav-trigger svg,
+        .gecko-nav.is-open .gecko-nav-menu a { animation: none !important; }
+      }
+    </style>
   </head>
   <body>
     <main id="top">
@@ -6588,6 +6679,12 @@
             window.setTimeout(function () { nav.classList.remove("is-snapping"); }, 850);
           }
         }
+        trigger.addEventListener("pointerdown", function () {
+          trigger.classList.remove("is-tapping");
+          void trigger.offsetWidth;
+          trigger.classList.add("is-tapping");
+          window.setTimeout(function () { trigger.classList.remove("is-tapping"); }, 560);
+        }, { passive: true });
         trigger.addEventListener("pointerdown", function (event) {
           if (event.pointerType === "mouse" && event.button !== 0) return;
           drag = { id: event.pointerId, x: event.clientX, y: event.clientY,
