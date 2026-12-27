@@ -5163,6 +5163,33 @@
           object-position: center 35% !important;
         }
       }
+
+      /* MOBILE PROJECT DETAIL — restore reliable vertical touch scrolling. */
+      .detail {
+        -webkit-overflow-scrolling: touch !important;
+        overscroll-behavior-y: contain;
+        touch-action: pan-y !important;
+        overflow-x: hidden !important;
+        overflow-y: auto !important;
+      }
+      .detail:target {
+        height: 100vh !important;
+        height: 100dvh !important;
+        max-height: 100vh !important;
+        max-height: 100dvh !important;
+      }
+      @media (max-width: 820px) {
+        .detail .dwrap {
+          min-height: 100%;
+          padding: 18px 16px calc(36px + env(safe-area-inset-bottom)) !important;
+          touch-action: pan-y !important;
+        }
+        .detail .dgrid,
+        .detail .main,
+        .detail .side {
+          touch-action: pan-y !important;
+        }
+      }
       </style>
   </head>
   <body>
